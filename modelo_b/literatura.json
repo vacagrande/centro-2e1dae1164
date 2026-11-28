@@ -1,0 +1,303 @@
+{
+ "fuentes": {
+  "rcophth2012": {
+   "corta": "RCOphth 2012",
+   "tipo": "guia",
+   "estado": "leido",
+   "cita": "Royal College of Ophthalmologists. Ophthalmic Services Guidance: Ophthalmic Outpatient Department. 2012/PROF/172.",
+   "url": "https://curriculum.rcophth.ac.uk/2012_prof_172_ophthalmic-outpatiemt-department"
+  },
+  "rcophth2018": {
+   "corta": "RCOphth 2018",
+   "tipo": "guia",
+   "estado": "resumen",
+   "cita": "Royal College of Ophthalmologists. Ophthalmic Services Guidance: Theatre facilities and equipment. 2018.",
+   "url": "https://www.rcophth.ac.uk/guidance-resources/"
+  },
+  "hbn0004": {
+   "corta": "NHS HBN 00-04",
+   "tipo": "guia",
+   "estado": "leido",
+   "cita": "NHS England / Department of Health. Health Building Note 00-04: Circulation and communication spaces. 2013.",
+   "url": "https://www.england.nhs.uk/publication/designing-stairways-lifts-and-corridors-in-healthcare-buildings-hbn-00-04/"
+  },
+  "hbn1002": {
+   "corta": "NHS HBN 10-02",
+   "tipo": "guia",
+   "estado": "resumen",
+   "cita": "Department of Health. Health Building Note 10-02: Day surgery facilities. 2007.",
+   "url": "https://www.england.nhs.uk/publication/facilities-for-day-surgery-units-hbn-10-02/"
+  },
+  "fgi": {
+   "corta": "FGI 2018/2022",
+   "tipo": "guia",
+   "estado": "resumen",
+   "cita": "Facility Guidelines Institute. Guidelines for Design and Construction of Outpatient Facilities. 2018 y 2022.",
+   "url": "https://fgiguidelines.org/"
+  },
+  "aorn": {
+   "corta": "AORN",
+   "tipo": "guia",
+   "estado": "resumen",
+   "cita": "Association of periOperative Registered Nurses. Guideline for Design and Maintenance of the Surgical Suite; Traffic patterns.",
+   "url": "https://www.aorn.org/article/2019-10-09-Guideline-on-OR-Design-and-Maintenance"
+  },
+  "inen2247": {
+   "corta": "NEC-HS-AU / INEN 2247",
+   "tipo": "guia",
+   "estado": "resumen",
+   "cita": "Ecuador. Norma Ecuatoriana de la Construcción, capítulo Accesibilidad Universal (NEC-HS-AU, 2019); NTE INEN 2247, corredores y pasillos.",
+   "url": ""
+  },
+  "oneill1991": {
+   "corta": "O'Neill 1991",
+   "tipo": "estudio",
+   "estado": "leido",
+   "cita": "O'Neill MJ. Effects of signage and floor plan configuration on wayfinding accuracy. Environment and Behavior. 1991;23(5):553–574.",
+   "url": "https://journals.sagepub.com/doi/10.1177/0013916591235002"
+  },
+  "baskaya2004": {
+   "corta": "Baskaya 2004",
+   "tipo": "estudio",
+   "estado": "resumen",
+   "cita": "Baskaya A, Wilson C, Özcan YZ. Wayfinding in an unfamiliar environment: different spatial settings of two polyclinics. Environment and Behavior. 2004;36(6):839–867.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287692"
+  },
+  "devlin2014": {
+   "corta": "Devlin 2014",
+   "tipo": "estudio",
+   "estado": "leido",
+   "cita": "Devlin AS. Wayfinding in healthcare facilities: contributions from environmental psychology. Behavioral Sciences. 2014;4(4):423–436.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287692"
+  },
+  "freihoefer2018": {
+   "corta": "Freihoefer 2018",
+   "tipo": "estudio",
+   "estado": "leido",
+   "cita": "Freihoefer K, Kaiser L, Vonasek D, Bayramzadeh S. Setting the Stage: a comparative analysis of an onstage/offstage and a linear clinic module. HERD. 2018;11(2):89–103.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28952365/"
+  },
+  "kam2021": {
+   "corta": "Kam 2021",
+   "tipo": "estudio",
+   "estado": "resumen",
+   "cita": "Kam AW, et al. Using Lean Six Sigma techniques to improve efficiency in outpatient ophthalmology clinics. BMC Health Services Research. 2021;21:38.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7792026"
+  },
+  "zhang2024": {
+   "corta": "Zhang 2024",
+   "tipo": "estudio",
+   "estado": "leido",
+   "cita": "Zhang E, Zhao W, Mei Z, et al. Experimental study on the universal design of signage size and brightness contrast for low vision individuals. Buildings. 2024;14(7):2063.",
+   "url": "https://www.mdpi.com/2075-5309/14/7/2063"
+  },
+  "ulrich2008": {
+   "corta": "Ulrich 2008",
+   "tipo": "estudio",
+   "estado": "memoria",
+   "cita": "Ulrich RS, Zimring C, Zhu X, et al. A review of the research literature on evidence-based healthcare design. HERD. 2008;1(3):61–125.",
+   "url": "https://repository.gatech.edu/entities/publication/216db6ae-488e-4548-a81f-f3a3daed6669"
+  },
+  "srivastava2012": {
+   "corta": "Srivastava 2012",
+   "tipo": "practica",
+   "estado": "leido",
+   "cita": "Srivastava J. How to make an eye clinic more accessible for people with low vision. Community Eye Health. 2012;25(77):13.",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404441/"
+  }
+ },
+ "decisiones": [
+  {
+   "titulo": "Una sola sala: todas las puertas a la vista",
+   "fuerza": "estudio",
+   "fuentes": [
+    "oneill1991",
+    "devlin2014"
+   ],
+   "texto": "Los cinco consultorios, exámenes, los baños y el acceso a cirugía se abren a una misma sala. Cuanto más simple es la planta, menos se pierde la gente; los rótulos ayudan, pero no arreglan una planta enredada."
+  },
+  {
+   "titulo": "La recepción, de frente a la puerta",
+   "fuerza": "guia",
+   "fuentes": [
+    "rcophth2012"
+   ],
+   "texto": "Mostrador en isla a menos de cuatro metros de la entrada: es lo primero que se ve. La guía pide que, al llegar, el paciente sea dirigido a una recepción claramente señalizada."
+  },
+  {
+   "titulo": "Números grandes, alto contraste y líneas en el piso",
+   "fuerza": "estudio",
+   "fuentes": [
+    "zhang2024",
+    "srivastava2012",
+    "hbn0004",
+    "rcophth2012"
+   ],
+   "texto": "Número de consultorio de casi 70 cm (legible hasta unos 10 m con baja visión, según la regla del 7 % de la distancia), blanco sobre fondo oscuro, y líneas de color en el piso: azul a recepción, verde a exámenes, naranja a cirugía."
+  },
+  {
+   "titulo": "Cada lado de la sala se distingue",
+   "fuerza": "estudio",
+   "fuentes": [
+    "baskaya2004",
+    "devlin2014"
+   ],
+   "texto": "Ventanas al norte, tira de ojos junto a la entrada, cuadro de iris entre los consultorios 3 y 4, rótulo naranja de cirugía. En una policlínica repetitiva el 63 % de los recién llegados se sintió perdido; en otra con hitos, el 6,5 %."
+  },
+  {
+   "titulo": "Esperar con luz natural, sin deslumbrar",
+   "fuerza": "guia",
+   "fuentes": [
+    "hbn0004",
+    "ulrich2008"
+   ],
+   "texto": "La sala da a las ventanas del norte. Las bancas más cercanas al vidrio le dan la espalda, para no deslumbrar a quien tiene las pupilas dilatadas."
+  },
+  {
+   "titulo": "Exámenes y preconsulta dentro de la misma sala",
+   "fuerza": "guia",
+   "fuentes": [
+    "rcophth2012",
+    "kam2021"
+   ],
+   "texto": "La toma de visión y presión y los exámenes especiales comparten un ambiente con puerta a la sala. En una clínica oftalmológica estudiada, más del 70 % del tiempo del paciente era espera entre un paso y otro."
+  },
+  {
+   "titulo": "El personal circula por detrás",
+   "fuerza": "estudio",
+   "fuentes": [
+    "freihoefer2018"
+   ],
+   "texto": "Un pasillo propio une por atrás los consultorios del doctor, los vestidores y la administración. Donde se separó así, bajaron los recorridos del personal y el tiempo total del paciente."
+  },
+  {
+   "titulo": "Cirugía con acceso propio y en línea",
+   "fuerza": "guia",
+   "fuentes": [
+    "rcophth2012",
+    "rcophth2018",
+    "hbn1002"
+   ],
+   "texto": "Admisión, vestidor, preparación y recuperación quedan juntos, frente a las ventanas del sur, y el paciente camina en línea recta a su quirófano. A cambio camina más que en el plano del arquitecto: las cifras están en la tabla."
+  },
+  {
+   "titulo": "Tres zonas y un solo sentido en el área quirúrgica",
+   "fuerza": "guia",
+   "fuentes": [
+    "aorn"
+   ],
+   "texto": "Sala (libre), pasillo quirúrgico (semirrestringido) y quirófanos con corredor limpio (restringido). El personal entra por los vestidores; lo estéril llega por el corredor limpio y lo usado sale por el otro lado, al lavado."
+  },
+  {
+   "titulo": "Quirófanos de más de 23,7 m²",
+   "fuerza": "guia",
+   "fuentes": [
+    "fgi"
+   ],
+   "texto": "Los dos pasan de 25 m² (en el plano, 22,6 y 23,5). La cifra de 23,7 m² la vi citada en una revista y en la versión de un estado de EE. UU., no en el libro de la guía, que es de pago."
+  },
+  {
+   "titulo": "Anchos de paso",
+   "fuerza": "guia",
+   "fuentes": [
+    "hbn0004",
+    "inen2247"
+   ],
+   "texto": "Pasillo quirúrgico de 2,05 m (la guía británica pide 2,15 m con camillas). El acceso a cirugía mide 1,70 m, y 1,40 m junto a una columna: cumple el mínimo ecuatoriano de 1,20 m, pero no los 1,80 m recomendados con tránsito."
+  },
+  {
+   "titulo": "Baños a la vista",
+   "fuerza": "guia",
+   "fuentes": [
+    "rcophth2012"
+   ],
+   "texto": "Dos baños con puerta a la sala, uno accesible, con su rótulo."
+  }
+ ],
+ "limites": [
+  "Es una propuesta conceptual para conversar con el arquitecto. No es un plano de obra.",
+  "No revisé las normas del MSP ni de ACESS para el permiso de funcionamiento; esas mandan sobre todo lo demás.",
+  "No moví nada del edificio: contorno, fachadas, columnas, escalera, ascensores, baños del piso y hall. Tomé como estructura los muros gruesos del plano; si alguno no lo es, hay más libertad.",
+  "La Óptica y la Administración quedan como en el plano, porque ya están bien puestas: una frente al hall y la otra junto a las ventanas.",
+  "En cirugía el paciente camina más que en el plano: es el costo de dejar los cinco consultorios sobre la sala y la recuperación frente a las ventanas.",
+  "Los consultorios abren a la sala de espera: necesitan puerta maciza con burlete para que no se oiga la consulta.",
+  "Los consultorios 3, 4 y 5 ya no se comunican por dentro: se unen por el pasillo del personal.",
+  "La oficina de Natalia, el Laboratorio, el Archivo y el Útil pasan a la zona del personal. Sumé la preconsulta a Exámenes y añadí el lavado de instrumental y un segundo baño en la sala.",
+  "De los cuatro cuartos de aire acondicionado del plano, dos siguen en su sitio y los otros dos se juntan en uno en el ala este. Hay que confirmarlo con quien diseñe el aire.",
+  "El tamaño de los rótulos sale de un estudio hecho en simulación; conviene probarlos con pacientes antes de fabricarlos.",
+  "Alturas, muebles y acabados son ilustrativos, igual que en la otra pestaña."
+ ],
+ "comparacion": [
+  {
+   "que": "De la puerta al mostrador de recepción",
+   "a": "6 m",
+   "b": "4 m"
+  },
+  {
+   "que": "De la recepción a un consultorio, en promedio",
+   "a": "18 m",
+   "b": "8 m"
+  },
+  {
+   "que": "De la recepción al consultorio más lejano",
+   "a": "22 m",
+   "b": "11 m"
+  },
+  {
+   "que": "Vueltas en ese camino",
+   "a": "3",
+   "b": "2"
+  },
+  {
+   "que": "De un consultorio a exámenes especiales, en promedio",
+   "a": "23 m",
+   "b": "13 m"
+  },
+  {
+   "que": "Puertas de consultorio que se ven desde algún asiento de espera",
+   "a": "0 de 5",
+   "b": "5 de 5"
+  },
+  {
+   "que": "Asientos de espera",
+   "a": "28",
+   "b": "29"
+  },
+  {
+   "que": "Sala de espera con ventana a la calle",
+   "a": "No",
+   "b": "Sí"
+  },
+  {
+   "que": "De la recepción al puesto de pre operatorio",
+   "a": "7 m",
+   "b": "17 m"
+  },
+  {
+   "que": "Del puesto de pre operatorio al quirófano más lejano",
+   "a": "17 m",
+   "b": "22 m"
+  },
+  {
+   "que": "Consultorios (suma de los cinco)",
+   "a": "73,8 m²",
+   "b": "75,6 m²"
+  },
+  {
+   "que": "Exámenes especiales",
+   "a": "22,6 m²",
+   "b": "27,8 m²"
+  },
+  {
+   "que": "Quirófano 1 · Quirófano 2",
+   "a": "22,6 · 23,5 m²",
+   "b": "25,7 · 26,7 m²"
+  },
+  {
+   "que": "Sala de espera y recepción",
+   "a": "74,7 m²",
+   "b": "103,4 m²"
+  }
+ ],
+ "metodo": "Distancias: camino más corto a pie sobre cada planta, medido por computadora con las puertas del personal cerradas. Áreas: las del modelo. «Se ven»: línea recta sin muros entre un asiento y la puerta."
+}

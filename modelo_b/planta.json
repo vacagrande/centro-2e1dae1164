@@ -1,0 +1,4678 @@
+{
+ "alto": 2.7,
+ "puerta_alto": 2.1,
+ "antepecho": 0.9,
+ "dintel_ventana": 2.4,
+ "limites": [
+  0,
+  0,
+  41.52,
+  20.85
+ ],
+ "muros": [
+  [
+   0,
+   0,
+   0.3,
+   8.98,
+   "F"
+  ],
+  [
+   0,
+   11.95,
+   0.3,
+   20.85,
+   "F"
+  ],
+  [
+   0,
+   0,
+   1.85,
+   0.5,
+   "F"
+  ],
+  [
+   0,
+   20.3,
+   1.8,
+   20.85,
+   "F"
+  ],
+  [
+   36.92,
+   0,
+   38.7,
+   0.5,
+   "F"
+  ],
+  [
+   38.3,
+   0,
+   38.7,
+   2.2,
+   "F"
+  ],
+  [
+   36.92,
+   20.3,
+   38.7,
+   20.85,
+   "F"
+  ],
+  [
+   38.3,
+   18.6,
+   38.7,
+   20.85,
+   "F"
+  ],
+  [
+   14.67,
+   5.6,
+   15.05,
+   9.0,
+   "F"
+  ],
+  [
+   14.67,
+   12.0,
+   15.05,
+   15.92,
+   "F"
+  ],
+  [
+   14.67,
+   15.92,
+   14.85,
+   20.6,
+   "F"
+  ],
+  [
+   5.85,
+   0.5,
+   6.12,
+   4.0,
+   "N"
+  ],
+  [
+   0.3,
+   3.95,
+   3.6,
+   4.05,
+   "N"
+  ],
+  [
+   3.6,
+   4.0,
+   10.55,
+   4.2,
+   "N"
+  ],
+  [
+   3.55,
+   2.03,
+   5.85,
+   2.12,
+   "N"
+  ],
+  [
+   5.2,
+   2.12,
+   5.27,
+   3.95,
+   "N"
+  ],
+  [
+   5.3,
+   2.12,
+   5.85,
+   3.95,
+   "N"
+  ],
+  [
+   2.45,
+   4.05,
+   2.55,
+   6.2,
+   "N"
+  ],
+  [
+   0.3,
+   6.2,
+   3.55,
+   6.35,
+   "N"
+  ],
+  [
+   3.55,
+   4.2,
+   3.85,
+   8.98,
+   "N"
+  ],
+  [
+   0.3,
+   8.8,
+   8.75,
+   8.98,
+   "N"
+  ],
+  [
+   3.85,
+   7.3,
+   8.75,
+   7.5,
+   "N"
+  ],
+  [
+   3.85,
+   7.5,
+   8.2,
+   8.8,
+   "N"
+  ],
+  [
+   10.25,
+   4.2,
+   10.55,
+   8.98,
+   "N"
+  ],
+  [
+   8.75,
+   7.38,
+   10.25,
+   7.5,
+   "N"
+  ],
+  [
+   0.3,
+   11.95,
+   10.3,
+   12.1,
+   "N"
+  ],
+  [
+   0.3,
+   12.1,
+   10.3,
+   16.6,
+   "N"
+  ],
+  [
+   0.3,
+   16.6,
+   6.1,
+   16.72,
+   "N"
+  ],
+  [
+   5.85,
+   16.72,
+   6.1,
+   20.6,
+   "N"
+  ],
+  [
+   6.1,
+   16.6,
+   10.3,
+   17.24,
+   "N"
+  ],
+  [
+   3.6,
+   18.5,
+   5.85,
+   18.6,
+   "N"
+  ],
+  [
+   5.2,
+   16.72,
+   5.27,
+   18.5,
+   "N"
+  ],
+  [
+   5.3,
+   16.72,
+   5.85,
+   18.5,
+   "N"
+  ],
+  [
+   10.3,
+   12.1,
+   10.5,
+   17.25,
+   "M"
+  ],
+  [
+   10.5,
+   17.1,
+   10.72,
+   17.25,
+   "M"
+  ],
+  [
+   10.58,
+   17.25,
+   10.72,
+   20.6,
+   "M"
+  ],
+  [
+   10.72,
+   18.45,
+   14.67,
+   18.65,
+   "M"
+  ],
+  [
+   10.3,
+   11.95,
+   10.5,
+   12.1,
+   "M"
+  ],
+  [
+   38.4,
+   2.2,
+   38.55,
+   10.12,
+   "M"
+  ],
+  [
+   38.4,
+   7.3,
+   39.7,
+   8.6,
+   "M"
+  ],
+  [
+   39.7,
+   8.48,
+   41.4,
+   8.6,
+   "M"
+  ],
+  [
+   12.18,
+   6.57,
+   13.3,
+   7.97,
+   "M"
+  ],
+  [
+   13.3,
+   7.25,
+   14.67,
+   7.32,
+   "M"
+  ],
+  [
+   11.8,
+   8.85,
+   15.05,
+   8.98,
+   "M"
+  ],
+  [
+   10.55,
+   8.85,
+   10.9,
+   8.98,
+   "M"
+  ],
+  [
+   12.03,
+   2.2,
+   12.18,
+   8.98,
+   "M"
+  ],
+  [
+   10.55,
+   4.0,
+   12.03,
+   4.15,
+   "M"
+  ],
+  [
+   12.03,
+   2.2,
+   15.05,
+   2.35,
+   "M"
+  ],
+  [
+   12.18,
+   3.8,
+   15.05,
+   3.95,
+   "M"
+  ],
+  [
+   12.18,
+   5.6,
+   15.05,
+   5.75,
+   "M"
+  ],
+  [
+   14.9,
+   0.25,
+   15.05,
+   5.6,
+   "M"
+  ],
+  [
+   23.85,
+   0.25,
+   24.0,
+   20.6,
+   "M"
+  ],
+  [
+   24.0,
+   3.45,
+   28.9,
+   3.6,
+   "M"
+  ],
+  [
+   24.0,
+   6.8,
+   28.9,
+   6.95,
+   "M"
+  ],
+  [
+   24.0,
+   10.15,
+   28.9,
+   10.3,
+   "M"
+  ],
+  [
+   28.9,
+   0.25,
+   29.05,
+   10.3,
+   "M"
+  ],
+  [
+   30.55,
+   0.25,
+   30.7,
+   7.45,
+   "M"
+  ],
+  [
+   30.55,
+   9.05,
+   30.7,
+   11.65,
+   "M"
+  ],
+  [
+   30.7,
+   4.3,
+   34.85,
+   4.45,
+   "M"
+  ],
+  [
+   34.7,
+   0.25,
+   34.85,
+   7.3,
+   "M"
+  ],
+  [
+   34.85,
+   4.9,
+   38.4,
+   5.05,
+   "M"
+  ],
+  [
+   33.2,
+   4.45,
+   33.35,
+   7.3,
+   "M"
+  ],
+  [
+   36.75,
+   5.05,
+   36.9,
+   7.3,
+   "M"
+  ],
+  [
+   30.7,
+   7.3,
+   36.9,
+   7.45,
+   "M"
+  ],
+  [
+   30.7,
+   9.05,
+   36.6,
+   9.2,
+   "M"
+  ],
+  [
+   34.5,
+   9.2,
+   34.65,
+   11.65,
+   "M"
+  ],
+  [
+   36.45,
+   9.2,
+   36.6,
+   11.65,
+   "M"
+  ],
+  [
+   36.6,
+   10.1,
+   38.4,
+   10.25,
+   "M"
+  ],
+  [
+   24.0,
+   11.65,
+   38.4,
+   11.8,
+   "M"
+  ],
+  [
+   27.15,
+   11.8,
+   27.3,
+   18.4,
+   "M"
+  ],
+  [
+   27.3,
+   13.35,
+   38.4,
+   13.5,
+   "M"
+  ],
+  [
+   32.55,
+   13.35,
+   32.95,
+   18.55,
+   "M"
+  ],
+  [
+   24.0,
+   18.4,
+   38.4,
+   18.55,
+   "M"
+  ],
+  [
+   24.0,
+   16.05,
+   27.15,
+   16.2,
+   "M"
+  ],
+  [
+   38.4,
+   10.12,
+   38.55,
+   18.6,
+   "M"
+  ],
+  [
+   38.55,
+   10.12,
+   41.35,
+   10.22,
+   "M"
+  ],
+  [
+   38.55,
+   13.5,
+   41.35,
+   13.65,
+   "M"
+  ],
+  [
+   38.55,
+   15.2,
+   41.35,
+   18.55,
+   "M"
+  ],
+  [
+   15.05,
+   12.0,
+   22.15,
+   12.15,
+   "M"
+  ],
+  [
+   18.45,
+   12.15,
+   18.6,
+   16.35,
+   "M"
+  ],
+  [
+   22.0,
+   12.15,
+   22.15,
+   16.35,
+   "M"
+  ],
+  [
+   15.05,
+   16.35,
+   23.85,
+   16.5,
+   "M"
+  ],
+  [
+   15.05,
+   18.7,
+   16.85,
+   18.85,
+   "M"
+  ],
+  [
+   16.7,
+   18.85,
+   16.85,
+   20.6,
+   "M"
+  ]
+ ],
+ "vanos": [
+  [
+   11.855,
+   5.8,
+   12.355,
+   6.55
+  ],
+  [
+   11.855,
+   7.97,
+   12.355,
+   8.72
+  ],
+  [
+   10.9,
+   8.665,
+   11.8,
+   9.165
+  ],
+  [
+   14.76,
+   9.65,
+   15.26,
+   11.2
+  ],
+  [
+   12.0,
+   11.77,
+   13.5,
+   12.27
+  ],
+  [
+   38.225,
+   8.9,
+   38.725,
+   9.87
+  ],
+  [
+   39.75,
+   8.29,
+   40.6,
+   8.79
+  ],
+  [
+   10.4,
+   17.3,
+   10.9,
+   18.15
+  ],
+  [
+   10.4,
+   19.3,
+   10.9,
+   20.15
+  ],
+  [
+   8.95,
+   7.19,
+   9.9,
+   7.69
+  ],
+  [
+   14.725,
+   0.6,
+   15.225,
+   1.5
+  ],
+  [
+   10.85,
+   3.825,
+   11.7,
+   4.325
+  ],
+  [
+   14.725,
+   2.65,
+   15.225,
+   3.45
+  ],
+  [
+   14.725,
+   4.35,
+   15.225,
+   5.25
+  ],
+  [
+   23.675,
+   0.9,
+   24.175,
+   1.8
+  ],
+  [
+   23.675,
+   4.25,
+   24.175,
+   5.15
+  ],
+  [
+   23.675,
+   7.6000000000000005,
+   24.175,
+   8.5
+  ],
+  [
+   28.725,
+   0.55,
+   29.225,
+   1.35
+  ],
+  [
+   28.725,
+   3.9,
+   29.225,
+   4.7
+  ],
+  [
+   28.725,
+   7.25,
+   29.225,
+   8.05
+  ],
+  [
+   17.25,
+   11.825,
+   18.15,
+   12.325
+  ],
+  [
+   18.9,
+   11.825,
+   19.8,
+   12.325
+  ],
+  [
+   23.675,
+   10.5,
+   24.175,
+   11.4
+  ],
+  [
+   30.375,
+   2.0,
+   30.875,
+   2.9
+  ],
+  [
+   37.2,
+   4.725,
+   38.1,
+   5.225
+  ],
+  [
+   31.5,
+   7.125,
+   32.4,
+   7.625
+  ],
+  [
+   33.6,
+   7.125,
+   34.4,
+   7.625
+  ],
+  [
+   35.4,
+   7.125,
+   36.2,
+   7.625
+  ],
+  [
+   31.4,
+   8.875,
+   32.2,
+   9.375
+  ],
+  [
+   31.4,
+   11.475,
+   32.2,
+   11.975
+  ],
+  [
+   34.325,
+   9.9,
+   34.825,
+   10.6
+  ],
+  [
+   37.05,
+   9.925,
+   37.9,
+   10.425
+  ],
+  [
+   39.6,
+   9.92,
+   40.5,
+   10.42
+  ],
+  [
+   38.225,
+   12.0,
+   38.725,
+   12.8
+  ],
+  [
+   39.3,
+   13.325,
+   40.1,
+   13.825
+  ],
+  [
+   26.975,
+   12.1,
+   27.475,
+   13.0
+  ],
+  [
+   29.4,
+   13.175,
+   30.5,
+   13.675
+  ],
+  [
+   35.1,
+   13.175,
+   36.2,
+   13.675
+  ],
+  [
+   27.7,
+   18.225,
+   28.9,
+   18.725
+  ],
+  [
+   33.35,
+   18.225,
+   34.55,
+   18.725
+  ],
+  [
+   25.1,
+   18.225,
+   26.0,
+   18.725
+  ],
+  [
+   23.675,
+   18.85,
+   24.175,
+   20.25
+  ],
+  [
+   22.35,
+   16.175,
+   23.65,
+   16.675
+  ],
+  [
+   15.5,
+   18.525,
+   16.3,
+   19.025
+  ]
+ ],
+ "pasos": [],
+ "puertas": [
+  {
+   "id": "bano_sala_1",
+   "eje": "V",
+   "a": 5.8,
+   "b": 6.55,
+   "c": 12.105,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "bano_sala_2",
+   "eje": "V",
+   "a": 7.97,
+   "b": 8.72,
+   "c": 12.105,
+   "bisagra": "b",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "personal",
+   "eje": "H",
+   "a": 10.9,
+   "b": 11.8,
+   "c": 8.915,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "sala",
+   "eje": "V",
+   "a": 9.65,
+   "b": 11.2,
+   "c": 15.01,
+   "bisagra": "ab",
+   "abre": "E",
+   "tipo": "doble_vidrio"
+  },
+  {
+   "id": "optica",
+   "eje": "H",
+   "a": 12.0,
+   "b": 13.5,
+   "c": 12.02,
+   "bisagra": "ab",
+   "abre": "S",
+   "tipo": "doble_vidrio"
+  },
+  {
+   "id": "hall_admin",
+   "eje": "V",
+   "a": 8.9,
+   "b": 9.87,
+   "c": 38.475,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "administracion",
+   "eje": "H",
+   "a": 39.75,
+   "b": 40.6,
+   "c": 8.54,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "optica_examenes",
+   "eje": "V",
+   "a": 17.3,
+   "b": 18.15,
+   "c": 10.65,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "trabajo",
+   "eje": "V",
+   "a": 19.3,
+   "b": 20.15,
+   "c": 10.65,
+   "bisagra": "b",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "escalera",
+   "eje": "H",
+   "a": 8.95,
+   "b": 9.9,
+   "c": 7.44,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "cerrada"
+  },
+  {
+   "id": "examenes_esp",
+   "eje": "V",
+   "a": 0.6,
+   "b": 1.5,
+   "c": 14.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "examenes_personal",
+   "eje": "H",
+   "a": 10.85,
+   "b": 11.7,
+   "c": 4.075,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "bano_publico",
+   "eje": "V",
+   "a": 2.65,
+   "b": 3.45,
+   "c": 14.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "bano_disc",
+   "eje": "V",
+   "a": 4.35,
+   "b": 5.25,
+   "c": 14.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "c3",
+   "eje": "V",
+   "a": 0.9,
+   "b": 1.8,
+   "c": 23.925,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "c4",
+   "eje": "V",
+   "a": 4.25,
+   "b": 5.15,
+   "c": 23.925,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "c5",
+   "eje": "V",
+   "a": 7.6000000000000005,
+   "b": 8.5,
+   "c": 23.925,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "c3_personal",
+   "eje": "V",
+   "a": 0.55,
+   "b": 1.35,
+   "c": 28.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "c4_personal",
+   "eje": "V",
+   "a": 3.9,
+   "b": 4.7,
+   "c": 28.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "c5_personal",
+   "eje": "V",
+   "a": 7.25,
+   "b": 8.05,
+   "c": 28.975,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "c1",
+   "eje": "H",
+   "a": 17.25,
+   "b": 18.15,
+   "c": 12.075,
+   "bisagra": "b",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "c2",
+   "eje": "H",
+   "a": 18.9,
+   "b": 19.8,
+   "c": 12.075,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "nucleo_personal",
+   "eje": "V",
+   "a": 10.5,
+   "b": 11.4,
+   "c": 23.925,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "natalia",
+   "eje": "V",
+   "a": 2.0,
+   "b": 2.9,
+   "c": 30.625,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "estar",
+   "eje": "H",
+   "a": 37.2,
+   "b": 38.1,
+   "c": 4.975,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "laboratorio",
+   "eje": "H",
+   "a": 31.5,
+   "b": 32.4,
+   "c": 7.375,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "archivo",
+   "eje": "H",
+   "a": 33.6,
+   "b": 34.4,
+   "c": 7.375,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "util",
+   "eje": "H",
+   "a": 35.4,
+   "b": 36.2,
+   "c": 7.375,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "madera"
+  },
+  {
+   "id": "vest_medico_n",
+   "eje": "H",
+   "a": 31.4,
+   "b": 32.2,
+   "c": 9.125,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "vest_medico_s",
+   "eje": "H",
+   "a": 31.4,
+   "b": 32.2,
+   "c": 11.725,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "bano_medicos",
+   "eje": "V",
+   "a": 9.9,
+   "b": 10.6,
+   "c": 34.575,
+   "bisagra": "a",
+   "abre": "E",
+   "tipo": "madera"
+  },
+  {
+   "id": "limpieza",
+   "eje": "H",
+   "a": 37.05,
+   "b": 37.9,
+   "c": 10.175,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "vest_enfermeras_n",
+   "eje": "H",
+   "a": 39.6,
+   "b": 40.5,
+   "c": 10.17,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "vest_enfermeras_limpio",
+   "eje": "V",
+   "a": 12.0,
+   "b": 12.8,
+   "c": 38.475,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "madera"
+  },
+  {
+   "id": "bano_enfermeras",
+   "eje": "H",
+   "a": 39.3,
+   "b": 40.1,
+   "c": 13.575,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  },
+  {
+   "id": "insumos",
+   "eje": "V",
+   "a": 12.1,
+   "b": 13.0,
+   "c": 27.225,
+   "bisagra": "a",
+   "abre": "O",
+   "tipo": "acero"
+  },
+  {
+   "id": "q1_limpio",
+   "eje": "H",
+   "a": 29.4,
+   "b": 30.5,
+   "c": 13.425,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "acero"
+  },
+  {
+   "id": "q2_limpio",
+   "eje": "H",
+   "a": 35.1,
+   "b": 36.2,
+   "c": 13.425,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "acero"
+  },
+  {
+   "id": "q1_pacientes",
+   "eje": "H",
+   "a": 27.7,
+   "b": 28.9,
+   "c": 18.475,
+   "bisagra": "b",
+   "abre": "N",
+   "tipo": "acero"
+  },
+  {
+   "id": "q2_pacientes",
+   "eje": "H",
+   "a": 33.35,
+   "b": 34.55,
+   "c": 18.475,
+   "bisagra": "b",
+   "abre": "N",
+   "tipo": "acero"
+  },
+  {
+   "id": "lavado",
+   "eje": "H",
+   "a": 25.1,
+   "b": 26.0,
+   "c": 18.475,
+   "bisagra": "a",
+   "abre": "N",
+   "tipo": "acero"
+  },
+  {
+   "id": "zona_quirurgica",
+   "eje": "V",
+   "a": 18.85,
+   "b": 20.25,
+   "c": 23.925,
+   "bisagra": "ab",
+   "abre": "E",
+   "tipo": "doble_vidrio"
+  },
+  {
+   "id": "cirugia",
+   "eje": "H",
+   "a": 22.35,
+   "b": 23.65,
+   "c": 16.425,
+   "bisagra": "ab",
+   "abre": "S",
+   "tipo": "doble_vidrio"
+  },
+  {
+   "id": "vestidor_pac",
+   "eje": "H",
+   "a": 15.5,
+   "b": 16.3,
+   "c": 18.775,
+   "bisagra": "a",
+   "abre": "S",
+   "tipo": "madera"
+  }
+ ],
+ "mamparas": [
+  [
+   14.99,
+   9.0,
+   15.03,
+   9.65
+  ],
+  [
+   14.99,
+   11.2,
+   15.03,
+   12.0
+  ],
+  [
+   10.5,
+   12.0,
+   12.0,
+   12.04
+  ],
+  [
+   13.5,
+   12.0,
+   14.67,
+   12.04
+  ]
+ ],
+ "cortinas": [
+  [
+   16.9,
+   16.6,
+   16.9,
+   18.6
+  ],
+  [
+   19.05,
+   18.35,
+   19.05,
+   20.5
+  ],
+  [
+   21.25,
+   18.35,
+   21.25,
+   20.5
+  ]
+ ],
+ "columnas": [
+  [
+   5.575,
+   0.05,
+   6.325,
+   0.5
+  ],
+  [
+   10.05,
+   0.05,
+   10.8,
+   0.5
+  ],
+  [
+   14.524999999999999,
+   0.05,
+   15.274999999999999,
+   0.5
+  ],
+  [
+   19.0,
+   0.05,
+   19.75,
+   0.5
+  ],
+  [
+   23.474999999999998,
+   0.05,
+   24.224999999999998,
+   0.5
+  ],
+  [
+   27.95,
+   0.05,
+   28.7,
+   0.5
+  ],
+  [
+   32.425,
+   0.05,
+   33.175,
+   0.5
+  ],
+  [
+   5.575,
+   20.3,
+   6.325,
+   20.8
+  ],
+  [
+   10.05,
+   20.3,
+   10.8,
+   20.8
+  ],
+  [
+   14.524999999999999,
+   20.3,
+   15.274999999999999,
+   20.8
+  ],
+  [
+   19.0,
+   20.3,
+   19.75,
+   20.8
+  ],
+  [
+   23.474999999999998,
+   20.3,
+   24.224999999999998,
+   20.8
+  ],
+  [
+   27.95,
+   20.3,
+   28.7,
+   20.8
+  ],
+  [
+   32.425,
+   20.3,
+   33.175,
+   20.8
+  ],
+  [
+   23.6,
+   6.87,
+   24.0,
+   7.45
+  ],
+  [
+   23.55,
+   13.45,
+   23.95,
+   13.95
+  ],
+  [
+   32.55,
+   6.8,
+   33.0,
+   7.4
+  ],
+  [
+   32.55,
+   13.4,
+   32.95,
+   14.0
+  ],
+  [
+   38.15,
+   6.8,
+   38.5,
+   7.42
+  ],
+  [
+   38.1,
+   13.4,
+   38.5,
+   14.0
+  ]
+ ],
+ "fachadas": [
+  [
+   1.85,
+   0.05,
+   36.92,
+   0.25,
+   "S"
+  ],
+  [
+   1.8,
+   20.6,
+   36.92,
+   20.8,
+   "N"
+  ],
+  [
+   38.7,
+   2.13,
+   41.52,
+   2.3,
+   "S"
+  ],
+  [
+   41.35,
+   2.13,
+   41.52,
+   18.72,
+   "O"
+  ],
+  [
+   38.7,
+   18.55,
+   41.52,
+   18.72,
+   "N"
+  ],
+  [
+   0.05,
+   8.98,
+   0.25,
+   11.95,
+   "E"
+  ]
+ ],
+ "ejes": [
+  5.95,
+  10.425,
+  14.899999999999999,
+  19.375,
+  23.849999999999998,
+  28.325,
+  32.8
+ ],
+ "ambientes": [
+  {
+   "id": "sala",
+   "nombre": "Sala de espera y recepción",
+   "medidas": "8,80 × 11,75 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     15.05,
+     0.25,
+     23.85,
+     12.0
+    ]
+   ]
+  },
+  {
+   "id": "examenes_esp",
+   "nombre": "Exámenes y preconsulta",
+   "medidas": "5,90 × 3,75 m + entrada",
+   "zona": "clinica",
+   "rects": [
+    [
+     6.12,
+     0.25,
+     12.03,
+     4.0
+    ],
+    [
+     12.03,
+     0.25,
+     14.9,
+     2.2
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "nombre": "Consultorio 3 · JMV",
+   "medidas": "4,90 × 3,20 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     24.0,
+     0.25,
+     28.9,
+     3.45
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "nombre": "Consultorio 4 · JMV",
+   "medidas": "4,90 × 3,20 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     24.0,
+     3.6,
+     28.9,
+     6.800000000000001
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "nombre": "Consultorio 5 · JMV",
+   "medidas": "4,90 × 3,20 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     24.0,
+     6.95,
+     28.9,
+     10.15
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "nombre": "Consultorio 1",
+   "medidas": "3,40 × 4,20 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     15.05,
+     12.15,
+     18.45,
+     16.35
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "nombre": "Consultorio 2",
+   "medidas": "3,40 × 4,20 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     18.6,
+     12.15,
+     22.0,
+     16.35
+    ]
+   ]
+  },
+  {
+   "id": "natalia",
+   "nombre": "Natalia",
+   "medidas": "4,00 × 4,05 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     30.7,
+     0.25,
+     34.7,
+     4.3
+    ]
+   ]
+  },
+  {
+   "id": "administracion",
+   "nombre": "Administración",
+   "medidas": "2,90 × 5,10–6,30 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     38.55,
+     2.3,
+     41.35,
+     7.3
+    ],
+    [
+     39.7,
+     7.3,
+     41.35,
+     8.48
+    ]
+   ]
+  },
+  {
+   "id": "estar",
+   "nombre": "Estar médico",
+   "medidas": "3,55 × 4,65 m",
+   "zona": "clinica",
+   "rects": [
+    [
+     34.85,
+     0.25,
+     38.4,
+     4.9
+    ]
+   ]
+  },
+  {
+   "id": "laboratorio",
+   "nombre": "Laboratorio",
+   "medidas": "2,50 × 2,85 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     30.7,
+     4.45,
+     33.2,
+     7.3
+    ]
+   ]
+  },
+  {
+   "id": "archivo",
+   "nombre": "Archivo",
+   "medidas": "1,35 × 2,85 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     33.35,
+     4.45,
+     34.7,
+     7.3
+    ]
+   ]
+  },
+  {
+   "id": "util",
+   "nombre": "Útil",
+   "medidas": "1,90 × 2,25 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     34.85,
+     5.05,
+     36.75,
+     7.3
+    ]
+   ]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Limpieza",
+   "medidas": "1,80 × 1,40 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     36.6,
+     10.25,
+     38.4,
+     11.65
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "nombre": "Quirófano 1",
+   "medidas": "5,25 × 4,90 m",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     27.3,
+     13.5,
+     32.55,
+     18.4
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "nombre": "Quirófano 2",
+   "medidas": "5,45 × 4,90 m",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     32.95,
+     13.5,
+     38.4,
+     18.4
+    ]
+   ]
+  },
+  {
+   "id": "limpio",
+   "nombre": "Corredor limpio",
+   "medidas": "",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     27.3,
+     11.8,
+     38.4,
+     13.35
+    ]
+   ]
+  },
+  {
+   "id": "insumos",
+   "nombre": "Insumos estériles",
+   "medidas": "3,15 × 4,25 m",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     24.0,
+     11.8,
+     27.15,
+     16.05
+    ]
+   ]
+  },
+  {
+   "id": "lavado",
+   "nombre": "Lavado de instrumental",
+   "medidas": "3,15 × 2,20 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     24.0,
+     16.2,
+     27.15,
+     18.4
+    ]
+   ]
+  },
+  {
+   "id": "vest_medico",
+   "nombre": "Vestidor médico",
+   "medidas": "3,80 × 2,45 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     30.7,
+     9.2,
+     34.5,
+     11.65
+    ]
+   ]
+  },
+  {
+   "id": "bano_medicos",
+   "nombre": "Baño",
+   "medidas": "",
+   "zona": "humeda",
+   "rects": [
+    [
+     34.65,
+     9.2,
+     36.45,
+     11.65
+    ]
+   ]
+  },
+  {
+   "id": "vest_enfermeras",
+   "nombre": "Vestidor enfermeras",
+   "medidas": "2,80 × 3,30 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     38.55,
+     10.22,
+     41.35,
+     13.5
+    ]
+   ]
+  },
+  {
+   "id": "bano_enfermeras",
+   "nombre": "Baño",
+   "medidas": "",
+   "zona": "humeda",
+   "rects": [
+    [
+     38.55,
+     13.65,
+     41.35,
+     15.2
+    ]
+   ]
+  },
+  {
+   "id": "pre_op",
+   "nombre": "Pre operatorio",
+   "medidas": "4,40 × 2,30 m",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     16.85,
+     18.3,
+     21.25,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "post_op",
+   "nombre": "Post operatorio",
+   "medidas": "1,85 × 2,20 m",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     15.05,
+     16.5,
+     16.9,
+     18.7
+    ]
+   ]
+  },
+  {
+   "id": "vestidor_pac",
+   "nombre": "Vestidor",
+   "medidas": "1,65 × 1,75 m",
+   "zona": "servicio",
+   "rects": [
+    [
+     15.05,
+     18.85,
+     16.7,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "admision_qx",
+   "nombre": "Admisión de cirugía",
+   "medidas": "",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     16.9,
+     16.5,
+     23.85,
+     18.3
+    ],
+    [
+     21.25,
+     18.3,
+     23.85,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "bano_disc",
+   "nombre": "Baño accesible",
+   "medidas": "2,70 × 1,65 m",
+   "zona": "humeda",
+   "rects": [
+    [
+     12.18,
+     3.95,
+     14.9,
+     5.6
+    ]
+   ]
+  },
+  {
+   "id": "bano_publico",
+   "nombre": "Baño",
+   "medidas": "",
+   "zona": "humeda",
+   "rects": [
+    [
+     12.18,
+     2.35,
+     14.9,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "optica",
+   "nombre": "Óptica",
+   "medidas": "4,15 × 6,55 m",
+   "zona": "optica",
+   "rects": [
+    [
+     10.5,
+     12.04,
+     14.67,
+     18.45
+    ]
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo",
+   "medidas": "3,95 × 2,00 m",
+   "zona": "optica",
+   "rects": [
+    [
+     10.72,
+     18.65,
+     14.67,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "examenes",
+   "nombre": "Exámenes",
+   "medidas": "4,55 × 3,10 m",
+   "zona": "optica",
+   "rects": [
+    [
+     6.1,
+     17.24,
+     10.58,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "bano_sala_1",
+   "nombre": "Baño",
+   "medidas": "",
+   "zona": "humeda",
+   "rects": [
+    [
+     12.18,
+     5.75,
+     14.67,
+     6.57
+    ],
+    [
+     13.3,
+     6.57,
+     14.67,
+     7.25
+    ]
+   ]
+  },
+  {
+   "id": "bano_sala_2",
+   "nombre": "Baño",
+   "medidas": "",
+   "zona": "humeda",
+   "rects": [
+    [
+     13.3,
+     7.32,
+     14.67,
+     7.97
+    ],
+    [
+     12.18,
+     7.97,
+     14.67,
+     8.85
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "nombre": "Hall de ascensores",
+   "medidas": "",
+   "zona": "comun",
+   "rects": [
+    [
+     0.3,
+     8.98,
+     14.99,
+     11.95
+    ]
+   ]
+  },
+  {
+   "id": "calle_sur",
+   "nombre": "Acceso a cirugía",
+   "medidas": "",
+   "zona": "clinica",
+   "rects": [
+    [
+     22.15,
+     12.0,
+     23.85,
+     16.35
+    ]
+   ]
+  },
+  {
+   "id": "pasillo_personal",
+   "nombre": "Pasillo del personal",
+   "medidas": "",
+   "zona": "clinica",
+   "rects": [
+    [
+     29.05,
+     0.25,
+     30.55,
+     11.65
+    ],
+    [
+     30.55,
+     7.45,
+     38.4,
+     9.05
+    ],
+    [
+     24.0,
+     10.3,
+     29.05,
+     11.65
+    ],
+    [
+     36.6,
+     9.05,
+     38.4,
+     10.1
+    ],
+    [
+     36.9,
+     5.05,
+     38.4,
+     7.45
+    ]
+   ]
+  },
+  {
+   "id": "pasillo_qx",
+   "nombre": "Pasillo quirúrgico",
+   "medidas": "",
+   "zona": "quirurgica",
+   "rects": [
+    [
+     24.0,
+     18.55,
+     38.3,
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "pasillo_oeste",
+   "nombre": "Vestíbulo del personal",
+   "medidas": "",
+   "zona": "clinica",
+   "rects": [
+    [
+     10.55,
+     4.15,
+     12.03,
+     8.85
+    ]
+   ]
+  },
+  {
+   "id": "hall_admin",
+   "nombre": "Pasillo",
+   "medidas": "",
+   "zona": "clinica",
+   "rects": [
+    [
+     38.55,
+     8.6,
+     41.35,
+     10.12
+    ]
+   ]
+  },
+  {
+   "id": "banos_piso_n",
+   "nombre": "Baños del piso",
+   "medidas": "",
+   "zona": "comun",
+   "rects": [
+    [
+     0.3,
+     0.5,
+     5.85,
+     3.95
+    ]
+   ]
+  },
+  {
+   "id": "banos_piso_s",
+   "nombre": "Baños del piso",
+   "medidas": "",
+   "zona": "comun",
+   "rects": [
+    [
+     0.3,
+     16.72,
+     5.85,
+     20.3
+    ]
+   ]
+  },
+  {
+   "id": "escalera",
+   "nombre": "Escalera",
+   "medidas": "",
+   "zona": "comun",
+   "rects": [
+    [
+     3.85,
+     4.2,
+     10.25,
+     7.38
+    ],
+    [
+     8.2,
+     7.5,
+     10.25,
+     8.98
+    ]
+   ]
+  },
+  {
+   "id": "nucleo_no",
+   "nombre": "",
+   "medidas": "",
+   "zona": "comun",
+   "rects": [
+    [
+     0.3,
+     4.05,
+     3.55,
+     8.8
+    ]
+   ]
+  }
+ ],
+ "muebles": [
+  {
+   "tipo": "planta",
+   "x": 14.4,
+   "y": 9.35,
+   "mira": "S"
+  },
+  {
+   "tipo": "planta",
+   "x": 0.75,
+   "y": 9.4,
+   "mira": "S"
+  },
+  {
+   "tipo": "mostrador_l",
+   "x": 38.9,
+   "y": 5.125,
+   "mira": "E",
+   "largo": 4.35,
+   "fondo": 0.7
+  },
+  {
+   "tipo": "mostrador_l",
+   "x": 40.0,
+   "y": 2.625,
+   "mira": "S",
+   "largo": 2.75,
+   "fondo": 0.65
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 40.62,
+   "y": 3.42,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 39.72,
+   "y": 4.75,
+   "mira": "O"
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 39.72,
+   "y": 6.35,
+   "mira": "O"
+  },
+  {
+   "tipo": "mueble_bajo",
+   "x": 41.13,
+   "y": 7.05,
+   "mira": "O",
+   "largo": 2.8,
+   "fondo": 0.45,
+   "madera": "caoba"
+  },
+  {
+   "tipo": "mesa_optica",
+   "x": 12.55,
+   "y": 16.6,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 12.1,
+   "y": 15.85,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 13.0,
+   "y": 15.85,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 12.55,
+   "y": 17.42,
+   "mira": "N"
+  },
+  {
+   "tipo": "vitrina_optica",
+   "x": 10.72,
+   "y": 14.7,
+   "mira": "E",
+   "largo": 4.6
+  },
+  {
+   "tipo": "vitrina_optica",
+   "x": 14.47,
+   "y": 13.75,
+   "mira": "O",
+   "largo": 2.9
+  },
+  {
+   "tipo": "vitrina_optica",
+   "x": 14.47,
+   "y": 17.2,
+   "mira": "O",
+   "largo": 2.3
+  },
+  {
+   "tipo": "vitrina_optica",
+   "x": 12.6,
+   "y": 18.33,
+   "mira": "N",
+   "largo": 3.2,
+   "fondo": 0.22
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 8.6,
+   "y": 18.9,
+   "mira": "O"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 7.85,
+   "y": 18.9,
+   "mira": "O"
+  },
+  {
+   "tipo": "taburete",
+   "x": 7.25,
+   "y": 18.9,
+   "mira": "E"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 7.3,
+   "y": 17.62,
+   "mira": "S",
+   "largo": 1.4,
+   "fondo": 0.6
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 7.3,
+   "y": 18.1,
+   "mira": "N"
+  },
+  {
+   "tipo": "mueble_bajo",
+   "x": 8.9,
+   "y": 20.3,
+   "mira": "N",
+   "largo": 1.6,
+   "fondo": 0.45,
+   "madera": "roble"
+  },
+  {
+   "tipo": "banco_trabajo",
+   "x": 12.4,
+   "y": 18.93,
+   "mira": "S",
+   "largo": 3.2,
+   "fondo": 0.55
+  },
+  {
+   "tipo": "banco_trabajo",
+   "x": 14.34,
+   "y": 19.6,
+   "mira": "O",
+   "largo": 1.3,
+   "fondo": 0.62
+  },
+  {
+   "tipo": "taburete",
+   "x": 12.2,
+   "y": 19.6,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 13.3,
+   "y": 19.6,
+   "mira": "N"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 14.32,
+   "y": 6.12,
+   "mira": "O"
+  },
+  {
+   "tipo": "lavabo",
+   "x": 13.68,
+   "y": 6.98,
+   "mira": "N"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 14.32,
+   "y": 8.5,
+   "mira": "O"
+  },
+  {
+   "tipo": "lavabo",
+   "x": 13.68,
+   "y": 7.6,
+   "mira": "S"
+  },
+  {
+   "tipo": "lavabo_triple",
+   "x": 0.62,
+   "y": 2.2,
+   "mira": "E"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 4.84,
+   "y": 2.6,
+   "mira": "O"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 4.84,
+   "y": 3.5,
+   "mira": "O"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 5.5,
+   "y": 1.5,
+   "mira": "S"
+  },
+  {
+   "tipo": "lavabo_triple",
+   "x": 0.62,
+   "y": 18.5,
+   "mira": "E"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 4.84,
+   "y": 17.15,
+   "mira": "O"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 4.84,
+   "y": 18.05,
+   "mira": "O"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 5.5,
+   "y": 19.2,
+   "mira": "O"
+  },
+  {
+   "tipo": "recepcion",
+   "x": 19.2,
+   "y": 7.9,
+   "mira": "O",
+   "largo": 2.95
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 20.25,
+   "y": 7.3,
+   "mira": "O"
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 20.25,
+   "y": 8.5,
+   "mira": "O"
+  },
+  {
+   "tipo": "mueble_bajo",
+   "x": 21.25,
+   "y": 7.9,
+   "mira": "O",
+   "largo": 2.6,
+   "fondo": 0.4,
+   "madera": "roble"
+  },
+  {
+   "tipo": "banca",
+   "x": 18.0,
+   "y": 0.62,
+   "mira": "S",
+   "n": 3,
+   "color": "beige"
+  },
+  {
+   "tipo": "banca",
+   "x": 21.6,
+   "y": 0.62,
+   "mira": "S",
+   "n": 4,
+   "color": "cafe"
+  },
+  {
+   "tipo": "banca",
+   "x": 18.0,
+   "y": 3.0,
+   "mira": "N",
+   "n": 3,
+   "color": "naranja"
+  },
+  {
+   "tipo": "banca",
+   "x": 18.0,
+   "y": 3.66,
+   "mira": "S",
+   "n": 3,
+   "color": "naranja"
+  },
+  {
+   "tipo": "banca",
+   "x": 21.35,
+   "y": 3.0,
+   "mira": "N",
+   "n": 4,
+   "color": "cafe"
+  },
+  {
+   "tipo": "banca",
+   "x": 21.35,
+   "y": 3.66,
+   "mira": "S",
+   "n": 4,
+   "color": "cafe"
+  },
+  {
+   "tipo": "banca",
+   "x": 15.42,
+   "y": 7.4,
+   "mira": "E",
+   "n": 4,
+   "color": "beige"
+  },
+  {
+   "tipo": "banca",
+   "x": 23.5,
+   "y": 3.45,
+   "mira": "O",
+   "n": 2,
+   "color": "beige"
+  },
+  {
+   "tipo": "banca",
+   "x": 21.4,
+   "y": 11.62,
+   "mira": "N",
+   "n": 2,
+   "color": "naranja"
+  },
+  {
+   "tipo": "mesita",
+   "x": 19.5,
+   "y": 3.33,
+   "mira": "S",
+   "flores": true
+  },
+  {
+   "tipo": "planta",
+   "x": 15.5,
+   "y": 5.95,
+   "mira": "S"
+  },
+  {
+   "tipo": "planta",
+   "x": 15.55,
+   "y": 11.55,
+   "mira": "S"
+  },
+  {
+   "tipo": "planta",
+   "x": 23.4,
+   "y": 9.75,
+   "mira": "S"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 13.0,
+   "y": 1.85,
+   "mira": "N",
+   "largo": 1.2,
+   "fondo": 0.55
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 13.0,
+   "y": 1.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "mesa_equipo",
+   "x": 7.3,
+   "y": 2.3,
+   "mira": "N",
+   "equipo": "campimetro"
+  },
+  {
+   "tipo": "mesa_equipo",
+   "x": 8.9,
+   "y": 2.3,
+   "mira": "N",
+   "equipo": "oct"
+  },
+  {
+   "tipo": "mesa_equipo",
+   "x": 10.5,
+   "y": 2.3,
+   "mira": "N",
+   "equipo": "topografo"
+  },
+  {
+   "tipo": "taburete",
+   "x": 7.3,
+   "y": 3.05,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 8.9,
+   "y": 3.05,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 10.5,
+   "y": 3.05,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 7.3,
+   "y": 1.63,
+   "mira": "S"
+  },
+  {
+   "tipo": "taburete",
+   "x": 8.9,
+   "y": 1.63,
+   "mira": "S"
+  },
+  {
+   "tipo": "taburete",
+   "x": 10.5,
+   "y": 1.63,
+   "mira": "S"
+  },
+  {
+   "tipo": "sofa",
+   "x": 6.58,
+   "y": 2.1,
+   "mira": "E",
+   "largo": 1.6
+  },
+  {
+   "tipo": "inodoro",
+   "x": 12.6,
+   "y": 3.05,
+   "mira": "E"
+  },
+  {
+   "tipo": "lavabo",
+   "x": 13.7,
+   "y": 2.62,
+   "mira": "S"
+  },
+  {
+   "tipo": "inodoro",
+   "x": 12.6,
+   "y": 4.9,
+   "mira": "E",
+   "barras": true
+  },
+  {
+   "tipo": "lavabo",
+   "x": 13.7,
+   "y": 4.22,
+   "mira": "S"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 32.7,
+   "y": 2.2,
+   "mira": "S",
+   "largo": 1.6,
+   "fondo": 0.7
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 32.7,
+   "y": 2.85,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 32.3,
+   "y": 1.4,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 33.1,
+   "y": 1.4,
+   "mira": "S"
+  },
+  {
+   "tipo": "mueble_alto",
+   "x": 32.6,
+   "y": 4.0,
+   "mira": "N",
+   "largo": 3.4,
+   "fondo": 0.55
+  },
+  {
+   "tipo": "mueble_bajo",
+   "x": 34.4,
+   "y": 1.6,
+   "mira": "O",
+   "largo": 1.9,
+   "fondo": 0.55,
+   "madera": "caoba"
+  },
+  {
+   "tipo": "planta",
+   "x": 31.1,
+   "y": 0.7,
+   "mira": "S"
+  },
+  {
+   "tipo": "cocineta",
+   "x": 35.15,
+   "y": 3.0,
+   "mira": "E",
+   "largo": 1.63
+  },
+  {
+   "tipo": "refrigerador",
+   "x": 35.2,
+   "y": 4.5,
+   "mira": "E"
+  },
+  {
+   "tipo": "mesa_comedor",
+   "x": 36.9,
+   "y": 1.9,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 36.5,
+   "y": 1.08,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 37.3,
+   "y": 1.08,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 36.5,
+   "y": 2.72,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 37.3,
+   "y": 2.72,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 35.8,
+   "y": 1.9,
+   "mira": "E"
+  },
+  {
+   "tipo": "silla_comedor",
+   "x": 38.0,
+   "y": 1.9,
+   "mira": "O"
+  },
+  {
+   "tipo": "sofa",
+   "x": 36.2,
+   "y": 4.45,
+   "mira": "N",
+   "largo": 1.45
+  },
+  {
+   "tipo": "meson_lab",
+   "x": 31.95,
+   "y": 4.77,
+   "mira": "S",
+   "largo": 2.4
+  },
+  {
+   "tipo": "meson_lab",
+   "x": 31.02,
+   "y": 6.2,
+   "mira": "E",
+   "largo": 1.4
+  },
+  {
+   "tipo": "cajonera",
+   "x": 34.44,
+   "y": 5.5,
+   "mira": "O",
+   "largo": 1.9,
+   "fondo": 0.5
+  },
+  {
+   "tipo": "estanteria",
+   "x": 35.8,
+   "y": 5.3,
+   "mira": "S",
+   "largo": 1.8,
+   "fondo": 0.45,
+   "clase": "blanca"
+  },
+  {
+   "tipo": "estanteria",
+   "x": 38.15,
+   "y": 10.95,
+   "mira": "O",
+   "largo": 1.3,
+   "fondo": 0.45,
+   "clase": "blanca"
+  },
+  {
+   "tipo": "vertedero",
+   "x": 36.9,
+   "y": 11.3,
+   "mira": "N"
+  },
+  {
+   "tipo": "lockers",
+   "x": 33.6,
+   "y": 9.44,
+   "mira": "S",
+   "largo": 1.7,
+   "fondo": 0.45
+  },
+  {
+   "tipo": "lockers",
+   "x": 30.94,
+   "y": 10.4,
+   "mira": "E",
+   "largo": 2.0,
+   "fondo": 0.45
+  },
+  {
+   "tipo": "banco",
+   "x": 33.2,
+   "y": 10.95,
+   "mira": "N",
+   "largo": 1.4
+  },
+  {
+   "tipo": "inodoro",
+   "x": 35.9,
+   "y": 11.25,
+   "mira": "N"
+  },
+  {
+   "tipo": "lavabo",
+   "x": 35.3,
+   "y": 9.46,
+   "mira": "S"
+  },
+  {
+   "tipo": "lockers",
+   "x": 41.12,
+   "y": 11.9,
+   "mira": "O",
+   "largo": 2.6,
+   "fondo": 0.4
+  },
+  {
+   "tipo": "banco",
+   "x": 39.9,
+   "y": 13.2,
+   "mira": "N",
+   "largo": 1.3
+  },
+  {
+   "tipo": "inodoro",
+   "x": 40.9,
+   "y": 14.8,
+   "mira": "N"
+  },
+  {
+   "tipo": "lavabo",
+   "x": 39.0,
+   "y": 14.92,
+   "mira": "N"
+  },
+  {
+   "tipo": "mueble_bajo",
+   "x": 20.2,
+   "y": 16.77,
+   "mira": "S",
+   "largo": 2.0,
+   "fondo": 0.5,
+   "madera": "blanco"
+  },
+  {
+   "tipo": "taburete",
+   "x": 20.2,
+   "y": 17.35,
+   "mira": "N"
+  },
+  {
+   "tipo": "sillon_reclinable",
+   "x": 15.75,
+   "y": 17.6,
+   "mira": "E"
+  },
+  {
+   "tipo": "camilla",
+   "x": 17.95,
+   "y": 19.5,
+   "mira": "N"
+  },
+  {
+   "tipo": "portasuero",
+   "x": 18.7,
+   "y": 20.05,
+   "mira": "S"
+  },
+  {
+   "tipo": "camilla",
+   "x": 20.15,
+   "y": 19.5,
+   "mira": "N"
+  },
+  {
+   "tipo": "portasuero",
+   "x": 20.9,
+   "y": 20.2,
+   "mira": "S"
+  },
+  {
+   "tipo": "banco",
+   "x": 16.45,
+   "y": 19.9,
+   "mira": "O",
+   "largo": 1.0
+  },
+  {
+   "tipo": "lockers",
+   "x": 15.25,
+   "y": 19.75,
+   "mira": "E",
+   "largo": 1.1,
+   "fondo": 0.36
+  },
+  {
+   "tipo": "mesa_qx",
+   "x": 29.82,
+   "y": 16.05,
+   "mira": "E"
+  },
+  {
+   "tipo": "microscopio_qx",
+   "x": 30.84,
+   "y": 17.25,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 31.37,
+   "y": 16.05,
+   "mira": "O"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 31.77,
+   "y": 15.35,
+   "mira": "O",
+   "clase": "faco"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 28.62,
+   "y": 15.0,
+   "mira": "S",
+   "clase": "anestesia"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 27.92,
+   "y": 16.95,
+   "mira": "E",
+   "clase": "monitor"
+  },
+  {
+   "tipo": "mesa_mayo",
+   "x": 31.17,
+   "y": 15.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "mesa_qx",
+   "x": 35.57,
+   "y": 16.05,
+   "mira": "E"
+  },
+  {
+   "tipo": "microscopio_qx",
+   "x": 36.59,
+   "y": 17.25,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 37.12,
+   "y": 16.05,
+   "mira": "O"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 37.52,
+   "y": 15.35,
+   "mira": "O",
+   "clase": "faco"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 34.37,
+   "y": 15.0,
+   "mira": "S",
+   "clase": "anestesia"
+  },
+  {
+   "tipo": "carro_equipo",
+   "x": 33.67,
+   "y": 16.95,
+   "mira": "E",
+   "clase": "monitor"
+  },
+  {
+   "tipo": "mesa_mayo",
+   "x": 36.92,
+   "y": 15.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "lavamanos_qx",
+   "x": 30.0,
+   "y": 12.08,
+   "mira": "S"
+  },
+  {
+   "tipo": "lavamanos_qx",
+   "x": 36.9,
+   "y": 12.08,
+   "mira": "S"
+  },
+  {
+   "tipo": "estanteria",
+   "x": 24.25,
+   "y": 13.95,
+   "mira": "E",
+   "largo": 3.8,
+   "fondo": 0.46,
+   "clase": "acero"
+  },
+  {
+   "tipo": "estanteria",
+   "x": 26.9,
+   "y": 14.75,
+   "mira": "O",
+   "largo": 2.4,
+   "fondo": 0.46,
+   "clase": "acero"
+  },
+  {
+   "tipo": "mesa_acero",
+   "x": 25.6,
+   "y": 15.7,
+   "mira": "N",
+   "largo": 1.4
+  },
+  {
+   "tipo": "mesa_acero",
+   "x": 26.0,
+   "y": 16.52,
+   "mira": "S",
+   "largo": 1.6
+  },
+  {
+   "tipo": "vertedero",
+   "x": 24.3,
+   "y": 16.5,
+   "mira": "S"
+  },
+  {
+   "tipo": "estanteria",
+   "x": 24.25,
+   "y": 17.6,
+   "mira": "E",
+   "largo": 1.4,
+   "fondo": 0.45,
+   "clase": "blanca"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 25.9,
+   "y": 1.3,
+   "mira": "N",
+   "largo": 1.5
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 25.9,
+   "y": 0.6699999999999999,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 25.55,
+   "y": 2.05,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 26.25,
+   "y": 2.05,
+   "mira": "N"
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 28.1,
+   "y": 2.8,
+   "mira": "O"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 27.35,
+   "y": 2.8,
+   "mira": "O"
+  },
+  {
+   "tipo": "taburete",
+   "x": 26.75,
+   "y": 2.8,
+   "mira": "E"
+  },
+  {
+   "tipo": "librero",
+   "x": 25.0,
+   "y": 3.27,
+   "mira": "N",
+   "largo": 1.6
+  },
+  {
+   "tipo": "lavabo",
+   "x": 27.6,
+   "y": 0.55,
+   "mira": "S"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 25.9,
+   "y": 4.65,
+   "mira": "N",
+   "largo": 1.5
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 25.9,
+   "y": 4.0200000000000005,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 25.55,
+   "y": 5.4,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 26.25,
+   "y": 5.4,
+   "mira": "N"
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 28.1,
+   "y": 6.15,
+   "mira": "O"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 27.35,
+   "y": 6.15,
+   "mira": "O"
+  },
+  {
+   "tipo": "taburete",
+   "x": 26.75,
+   "y": 6.15,
+   "mira": "E"
+  },
+  {
+   "tipo": "librero",
+   "x": 25.0,
+   "y": 6.62,
+   "mira": "N",
+   "largo": 1.6
+  },
+  {
+   "tipo": "lavabo",
+   "x": 27.6,
+   "y": 3.9,
+   "mira": "S"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 25.9,
+   "y": 8.0,
+   "mira": "N",
+   "largo": 1.5
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 25.9,
+   "y": 7.37,
+   "mira": "S"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 25.55,
+   "y": 8.75,
+   "mira": "N"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 26.25,
+   "y": 8.75,
+   "mira": "N"
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 28.1,
+   "y": 9.5,
+   "mira": "O"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 27.35,
+   "y": 9.5,
+   "mira": "O"
+  },
+  {
+   "tipo": "taburete",
+   "x": 26.75,
+   "y": 9.5,
+   "mira": "E"
+  },
+  {
+   "tipo": "librero",
+   "x": 25.0,
+   "y": 9.97,
+   "mira": "N",
+   "largo": 1.6
+  },
+  {
+   "tipo": "lavabo",
+   "x": 27.6,
+   "y": 7.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 17.4,
+   "y": 14.0,
+   "mira": "E",
+   "largo": 1.5
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 18.03,
+   "y": 14.0,
+   "mira": "O"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 16.65,
+   "y": 13.65,
+   "mira": "E"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 16.65,
+   "y": 14.35,
+   "mira": "E"
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 15.7,
+   "y": 15.6,
+   "mira": "N"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 15.7,
+   "y": 14.85,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 15.7,
+   "y": 14.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "librero",
+   "x": 18.27,
+   "y": 15.45,
+   "mira": "O",
+   "largo": 1.4
+  },
+  {
+   "tipo": "lavabo",
+   "x": 17.3,
+   "y": 16.07,
+   "mira": "N"
+  },
+  {
+   "tipo": "escritorio",
+   "x": 19.65,
+   "y": 14.0,
+   "mira": "O",
+   "largo": 1.5
+  },
+  {
+   "tipo": "silla_oficina",
+   "x": 19.02,
+   "y": 14.0,
+   "mira": "E"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 20.4,
+   "y": 13.65,
+   "mira": "O"
+  },
+  {
+   "tipo": "silla_visita",
+   "x": 20.4,
+   "y": 14.35,
+   "mira": "O"
+  },
+  {
+   "tipo": "unidad_refraccion",
+   "x": 21.35,
+   "y": 15.6,
+   "mira": "N"
+  },
+  {
+   "tipo": "lampara_hendidura",
+   "x": 21.35,
+   "y": 14.85,
+   "mira": "N"
+  },
+  {
+   "tipo": "taburete",
+   "x": 21.35,
+   "y": 14.25,
+   "mira": "S"
+  },
+  {
+   "tipo": "librero",
+   "x": 18.78,
+   "y": 15.45,
+   "mira": "E",
+   "largo": 1.4
+  },
+  {
+   "tipo": "lavabo",
+   "x": 19.75,
+   "y": 16.07,
+   "mira": "N"
+  }
+ ],
+ "huellas": {
+  "banca": [
+   0.67,
+   0.62
+  ],
+  "mesita": [
+   0.5,
+   0.5
+  ],
+  "planta": [
+   0.5,
+   0.5
+  ],
+  "recepcion": [
+   2.95,
+   1.0
+  ],
+  "silla_oficina": [
+   0.6,
+   0.6
+  ],
+  "silla_visita": [
+   0.52,
+   0.55
+  ],
+  "silla_comedor": [
+   0.45,
+   0.5
+  ],
+  "escritorio": [
+   1.6,
+   0.75
+  ],
+  "librero": [
+   1.8,
+   0.35
+  ],
+  "unidad_refraccion": [
+   0.7,
+   1.1
+  ],
+  "lampara_hendidura": [
+   0.6,
+   0.45
+  ],
+  "taburete": [
+   0.38,
+   0.38
+  ],
+  "mueble_bajo": [
+   1.0,
+   0.45
+  ],
+  "mueble_alto": [
+   1.0,
+   0.55
+  ],
+  "mostrador_l": [
+   1.0,
+   0.7
+  ],
+  "mesa_optica": [
+   1.7,
+   0.9
+  ],
+  "vitrina_optica": [
+   1.0,
+   0.4
+  ],
+  "banco_trabajo": [
+   1.0,
+   0.55
+  ],
+  "cocineta": [
+   1.63,
+   0.6
+  ],
+  "refrigerador": [
+   0.65,
+   0.65
+  ],
+  "mesa_comedor": [
+   1.65,
+   1.1
+  ],
+  "sofa": [
+   1.5,
+   0.85
+  ],
+  "camilla": [
+   0.68,
+   1.95
+  ],
+  "portasuero": [
+   0.3,
+   0.3
+  ],
+  "sillon_reclinable": [
+   0.8,
+   0.9
+  ],
+  "banco": [
+   1.0,
+   0.4
+  ],
+  "lockers": [
+   1.0,
+   0.45
+  ],
+  "mesa_qx": [
+   0.6,
+   1.9
+  ],
+  "microscopio_qx": [
+   0.6,
+   0.6
+  ],
+  "carro_equipo": [
+   0.5,
+   0.6
+  ],
+  "mesa_mayo": [
+   0.6,
+   0.4
+  ],
+  "lavamanos_qx": [
+   1.2,
+   0.5
+  ],
+  "estanteria": [
+   1.0,
+   0.45
+  ],
+  "mesa_acero": [
+   1.4,
+   0.6
+  ],
+  "vertedero": [
+   0.5,
+   0.5
+  ],
+  "cajonera": [
+   1.0,
+   0.5
+  ],
+  "meson_lab": [
+   1.0,
+   0.6
+  ],
+  "mesa_equipo": [
+   0.55,
+   0.9
+  ],
+  "inodoro": [
+   0.4,
+   0.68
+  ],
+  "lavabo": [
+   0.6,
+   0.48
+  ],
+  "lavabo_doble": [
+   1.68,
+   0.6
+  ],
+  "lavabo_triple": [
+   2.7,
+   0.55
+  ]
+ },
+ "decor": {
+  "cielo": {
+   "borde": [
+    [
+     15.05,
+     0.25
+    ],
+    [
+     23.85,
+     0.25
+    ],
+    [
+     23.85,
+     12.0
+    ],
+    [
+     15.05,
+     12.0
+    ]
+   ],
+   "rects": [
+    [
+     15.05,
+     0.25,
+     23.85,
+     12.0
+    ]
+   ],
+   "bandeja": [
+    16.4,
+    1.7,
+    22.5,
+    10.5
+   ],
+   "radio": 1.15
+  },
+  "sin_rejilla": [
+   "sala",
+   "q1",
+   "q2",
+   "optica",
+   "nucleo_no"
+  ],
+  "luces": [
+   {
+    "tipo": "ojo",
+    "x": 15.9,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 17.4,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 18.9,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 20.4,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 21.9,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.2,
+    "y": 0.95,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.9,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 17.4,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 18.9,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 20.4,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 21.9,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.2,
+    "y": 11.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 1.7,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 3.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 4.9,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 6.5,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 8.1,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 15.7,
+    "y": 9.7,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 1.7,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 3.3,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 4.9,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 6.5,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 8.1,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "ojo",
+    "x": 23.25,
+    "y": 9.7,
+    "z": 2.42,
+    "w": 11,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 18.0,
+    "y": 3.2,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 18.0,
+    "y": 6.1,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 18.0,
+    "y": 9.0,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 20.9,
+    "y": 3.2,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 20.9,
+    "y": 6.1,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "plafon",
+    "x": 20.9,
+    "y": 9.0,
+    "w": 30,
+    "clave": "sala"
+   },
+   {
+    "tipo": "panel",
+    "x": 28.9,
+    "y": 15.0,
+    "w": 24,
+    "clave": "q1",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 28.9,
+    "y": 16.9,
+    "w": 24,
+    "clave": "q1",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 31.0,
+    "y": 15.0,
+    "w": 24,
+    "clave": "q1",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 31.0,
+    "y": 16.9,
+    "w": 24,
+    "clave": "q1",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 34.6,
+    "y": 15.0,
+    "w": 24,
+    "clave": "q2",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 34.6,
+    "y": 16.9,
+    "w": 24,
+    "clave": "q2",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 36.75,
+    "y": 15.0,
+    "w": 24,
+    "clave": "q2",
+    "color": "fria"
+   },
+   {
+    "tipo": "panel",
+    "x": 36.75,
+    "y": 16.9,
+    "w": 24,
+    "clave": "q2",
+    "color": "fria"
+   },
+   {
+    "tipo": "globo",
+    "x": 11.75,
+    "y": 13.3,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "globo",
+    "x": 11.75,
+    "y": 15.2,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "globo",
+    "x": 11.75,
+    "y": 17.3,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "globo",
+    "x": 13.4,
+    "y": 13.3,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "globo",
+    "x": 13.4,
+    "y": 15.2,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "globo",
+    "x": 13.4,
+    "y": 17.3,
+    "z": 2.12,
+    "w": 0
+   },
+   {
+    "tipo": "ojo",
+    "x": 12.58,
+    "y": 12.75,
+    "w": 10
+   },
+   {
+    "tipo": "ojo",
+    "x": 12.58,
+    "y": 16.3,
+    "w": 10
+   }
+  ],
+  "cuadros": [
+   [
+    "arte_ojos",
+    15.05,
+    7.4,
+    "E",
+    3.0,
+    0.38,
+    1.8,
+    "blanco_mate"
+   ],
+   [
+    "arte_logo",
+    23.85,
+    9.75,
+    "O",
+    1.25,
+    0.47,
+    1.9,
+    "pared"
+   ],
+   [
+    "arte_logo",
+    13.4,
+    8.98,
+    "S",
+    1.7,
+    0.64,
+    1.62,
+    "pared"
+   ],
+   [
+    "arte_iris",
+    23.85,
+    3.25,
+    "O",
+    0.9,
+    1.12,
+    1.75,
+    "blanco_mate"
+   ],
+   [
+    "arte_cornea",
+    6.12,
+    1.6,
+    "E",
+    0.44,
+    0.55,
+    1.6,
+    "blanco"
+   ],
+   [
+    "arte_retina",
+    6.12,
+    2.5,
+    "E",
+    0.5,
+    0.5,
+    1.6,
+    "blanco"
+   ],
+   [
+    "arte_iris",
+    34.85,
+    2.4,
+    "E",
+    0.6,
+    0.75,
+    1.6,
+    "blanco_mate"
+   ],
+   [
+    "arte_retina",
+    30.7,
+    3.4,
+    "E",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "arte_cartilla",
+    24.0,
+    2.8,
+    "E",
+    0.3,
+    0.42,
+    1.55,
+    "blanco"
+   ],
+   [
+    "arte_retina",
+    26.9,
+    3.45,
+    "N",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "arte_cartilla",
+    24.0,
+    6.15,
+    "E",
+    0.3,
+    0.42,
+    1.55,
+    "blanco"
+   ],
+   [
+    "arte_cornea",
+    26.9,
+    6.800000000000001,
+    "N",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "arte_cartilla",
+    24.0,
+    9.5,
+    "E",
+    0.3,
+    0.42,
+    1.55,
+    "blanco"
+   ],
+   [
+    "arte_retina",
+    26.9,
+    10.15,
+    "N",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "arte_cartilla",
+    15.7,
+    12.15,
+    "S",
+    0.3,
+    0.42,
+    1.55,
+    "blanco"
+   ],
+   [
+    "arte_cornea",
+    15.05,
+    13.4,
+    "E",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "arte_cartilla",
+    21.35,
+    12.15,
+    "S",
+    0.3,
+    0.42,
+    1.55,
+    "blanco"
+   ],
+   [
+    "arte_retina",
+    22.0,
+    13.4,
+    "O",
+    0.56,
+    0.6,
+    1.6,
+    "nogal"
+   ],
+   [
+    "rot_c3",
+    23.85,
+    2.3,
+    "O",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_c4",
+    23.85,
+    5.65,
+    "O",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_c5",
+    23.85,
+    9.0,
+    "O",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_c1",
+    16.6,
+    12.0,
+    "N",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_c2",
+    20.3,
+    12.0,
+    "N",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_examenes",
+    15.05,
+    2.07,
+    "E",
+    0.8,
+    2.1,
+    1.25,
+    "gris_oscuro"
+   ],
+   [
+    "rot_banos",
+    15.05,
+    3.9,
+    "E",
+    0.6,
+    0.6,
+    1.75,
+    "gris_oscuro"
+   ],
+   [
+    "rot_cirugia",
+    23.0,
+    12.1,
+    "N",
+    1.6,
+    0.47,
+    2.4,
+    "gris_oscuro"
+   ],
+   [
+    "rot_cirugia",
+    23.0,
+    16.35,
+    "N",
+    1.3,
+    0.38,
+    2.38,
+    "gris_oscuro"
+   ]
+  ],
+  "banderas": [
+   [
+    "ban_3",
+    23.5,
+    1.35,
+    0.5,
+    0.5,
+    2.36,
+    "NS"
+   ],
+   [
+    "ban_4",
+    23.5,
+    4.7,
+    0.5,
+    0.5,
+    2.36,
+    "NS"
+   ],
+   [
+    "ban_5",
+    23.5,
+    8.05,
+    0.5,
+    0.5,
+    2.36,
+    "NS"
+   ],
+   [
+    "ban_1",
+    17.7,
+    11.65,
+    0.5,
+    0.5,
+    2.36,
+    "EO"
+   ],
+   [
+    "ban_2",
+    19.35,
+    11.65,
+    0.5,
+    0.5,
+    2.36,
+    "EO"
+   ]
+  ],
+  "lineas": [
+   {
+    "mat": "guia_azul",
+    "color": "#1976C2",
+    "nombre": "Recepción",
+    "puntos": [
+     [
+      15.6,
+      10.4
+     ],
+     [
+      17.6,
+      10.4
+     ],
+     [
+      17.6,
+      8.0
+     ],
+     [
+      18.45,
+      8.0
+     ]
+    ]
+   },
+   {
+    "mat": "guia_verde",
+    "color": "#2E9A6A",
+    "nombre": "Exámenes",
+    "puntos": [
+     [
+      18.45,
+      7.2
+     ],
+     [
+      16.45,
+      7.2
+     ],
+     [
+      16.45,
+      1.05
+     ],
+     [
+      15.3,
+      1.05
+     ]
+    ]
+   },
+   {
+    "mat": "guia_naranja",
+    "color": "#F08A24",
+    "nombre": "Cirugía",
+    "puntos": [
+     [
+      18.45,
+      8.9
+     ],
+     [
+      18.45,
+      10.9
+     ],
+     [
+      23.0,
+      10.9
+     ],
+     [
+      23.0,
+      16.2
+     ]
+    ]
+   }
+  ],
+  "salidas": [
+   [
+    15.06,
+    10.42,
+    "E"
+   ],
+   [
+    23.0,
+    16.51,
+    "S"
+   ],
+   [
+    24.01,
+    10.95,
+    "E"
+   ]
+  ],
+  "repisas": [],
+  "rejillas": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "natalia",
+   "examenes_esp",
+   "administracion",
+   "estar",
+   "optica"
+  ],
+  "vistas": {
+   "maqueta": [
+    [
+     20.7,
+     43.0,
+     30.0
+    ],
+    [
+     20.7,
+     11.2,
+     0.0
+    ],
+    30,
+    true
+   ],
+   "maqueta_ne": [
+    [
+     52.0,
+     -14.0,
+     26.0
+    ],
+    [
+     22.0,
+     9.5,
+     0.0
+    ],
+    30,
+    true
+   ],
+   "llegada": [
+    [
+     15.55,
+     10.6,
+     1.5
+    ],
+    [
+     22.5,
+     6.2,
+     1.25
+    ],
+    14,
+    false
+   ],
+   "sala": [
+    [
+     22.9,
+     11.2,
+     1.5
+    ],
+    [
+     17.2,
+     2.0,
+     1.25
+    ],
+    14,
+    false
+   ],
+   "puertas": [
+    [
+     16.0,
+     5.0,
+     1.5
+    ],
+    [
+     23.8,
+     5.4,
+     1.35
+    ],
+    15,
+    false
+   ],
+   "consultorio": [
+    [
+     24.55,
+     5.65,
+     1.5
+    ],
+    [
+     28.6,
+     4.9,
+     1.05
+    ],
+    14,
+    false
+   ],
+   "consultorio1": [
+    [
+     21.65,
+     12.55,
+     1.5
+    ],
+    [
+     19.2,
+     15.6,
+     1.05
+    ],
+    14,
+    false
+   ],
+   "examenes": [
+    [
+     12.3,
+     0.85,
+     1.5
+    ],
+    [
+     7.0,
+     3.0,
+     0.95
+    ],
+    14,
+    false
+   ],
+   "cirugia": [
+    [
+     22.55,
+     8.5,
+     1.5
+    ],
+    [
+     23.0,
+     16.3,
+     1.7
+    ],
+    18,
+    false
+   ],
+   "recuperacion": [
+    [
+     23.2,
+     17.2,
+     1.5
+    ],
+    [
+     17.0,
+     19.4,
+     1.0
+    ],
+    14,
+    false
+   ],
+   "quirofano": [
+    [
+     32.1,
+     13.95,
+     1.55
+    ],
+    [
+     28.6,
+     17.2,
+     1.0
+    ],
+    14,
+    false
+   ],
+   "personal": [
+    [
+     29.8,
+     10.9,
+     1.5
+    ],
+    [
+     29.8,
+     0.6,
+     1.3
+    ],
+    16,
+    false
+   ],
+   "estar": [
+    [
+     37.9,
+     4.4,
+     1.5
+    ],
+    [
+     35.6,
+     0.9,
+     1.0
+    ],
+    14,
+    false
+   ]
+  }
+ },
+ "ui": {
+  "titulo": "PROPUESTA",
+  "subtitulo": "MISMA SILUETA · DISTRIBUCIÓN NUEVA",
+  "firma": "Propuesta conceptual según guías de arquitectura médica, dentro de la silueta del plano Durán-Ballén (26/nov/2026) · para conversar con el arquitecto · muebles y acabados ilustrativos",
+  "rotulos": {
+   "sala": "ESPERA Y RECEPCIÓN",
+   "c1": "1",
+   "c2": "2",
+   "c3": "3",
+   "c4": "4",
+   "c5": "5",
+   "examenes_esp": "EXÁMENES Y PRECONSULTA",
+   "natalia": "NATALIA",
+   "administracion": "ADMIN.",
+   "optica": "ÓPTICA",
+   "estar": "ESTAR",
+   "q1": "QUIRÓFANO 1",
+   "q2": "QUIRÓFANO 2",
+   "insumos": "INSUMOS",
+   "pre_op": "PRE OP.",
+   "post_op": "POST OP.",
+   "vest_medico": "VEST. MÉD.",
+   "vest_enfermeras": "VEST.",
+   "examenes": "EXÁMENES",
+   "trabajo": "TRABAJO",
+   "hall": "HALL",
+   "laboratorio": "LAB.",
+   "limpio": "CORREDOR LIMPIO",
+   "lavado": "LAVADO",
+   "pasillo_qx": "PASILLO QUIRÚRGICO",
+   "archivo": "ARCH.",
+   "util": "ÚTIL"
+  },
+  "etiquetas": [
+   "sala",
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "examenes_esp",
+   "q1",
+   "q2",
+   "administracion",
+   "optica",
+   "estar",
+   "pre_op",
+   "post_op",
+   "insumos",
+   "vest_medico",
+   "examenes",
+   "trabajo",
+   "natalia",
+   "hall",
+   "laboratorio"
+  ],
+  "lista": [
+   [
+    "Atención",
+    [
+     "sala",
+     "examenes_esp",
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "bano_disc"
+    ]
+   ],
+   [
+    "Área quirúrgica",
+    [
+     "admision_qx",
+     "pre_op",
+     "post_op",
+     "q1",
+     "q2",
+     "limpio",
+     "insumos",
+     "lavado"
+    ]
+   ],
+   [
+    "Óptica",
+    [
+     "optica",
+     "examenes",
+     "trabajo"
+    ]
+   ],
+   [
+    "Personal y apoyo",
+    [
+     "pasillo_personal",
+     "natalia",
+     "estar",
+     "vest_medico",
+     "vest_enfermeras",
+     "laboratorio",
+     "archivo",
+     "util",
+     "limpieza",
+     "administracion",
+     "hall"
+    ]
+   ]
+  ]
+ }
+}

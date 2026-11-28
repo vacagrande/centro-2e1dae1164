@@ -1,0 +1,164 @@
+{
+ "origen": [
+  {
+   "marca": "video",
+   "titulo": "Sala de espera y recepción",
+   "texto": "Se entra por un extremo y la recepción queda al fondo, rodeando el rincón junto a la puerta del pasillo. A un costado, el vidrio esmerilado de la oficina de administración, con sillas delante; enfrente, la tira de ojos."
+  },
+  {
+   "marca": "familia",
+   "titulo": "El cuarto de enfrente de la recepción",
+   "texto": "La puerta de madera que queda frente al mostrador, junto al vidrio. Por ahí entra el paciente que se va a operar, no por el pasillo del archivo. Cómo es por dentro y cómo conecta con los quirófanos es supuesto."
+  },
+  {
+   "marca": "familia",
+   "titulo": "Dos quirófanos detrás de la puerta negra",
+   "texto": "Son dos, y son lo primero que hay detrás de esa puerta."
+  },
+  {
+   "marca": "video",
+   "titulo": "Pasillo principal",
+   "texto": "Un solo pasillo largo con luz indirecta. Yendo del fondo hacia la sala: consultorios a la derecha; oficinas y sala a la izquierda. Exámenes queda enfrente de la puerta de la sala."
+  },
+  {
+   "marca": "video",
+   "titulo": "Administración en dos oficinas",
+   "texto": "La primera da al pasillo; la segunda, por dentro, abre a la sala con una puerta de vidrio."
+  },
+  {
+   "marca": "video",
+   "titulo": "Pasillo del archivo, estar y vestíbulo de cirugía",
+   "texto": "Detrás de la puerta de «solo personal»: la pared de cajones, la oficina con ventana al pasillo, el estar en la esquina y el vestíbulo con dos puertas por lado y la puerta de vidrio negro al fondo."
+  },
+  {
+   "marca": "ajuste",
+   "titulo": "Giro de un cuarto de vuelta, sin espejar",
+   "texto": "El pasillo de hoy cabe casi justo a lo ancho del local nuevo (23,35 m). Se conservan izquierda y derecha; los consultorios quedan a las ventanas del norte."
+  },
+  {
+   "marca": "ajuste",
+   "titulo": "Consultorios y sala de láser menos hondos",
+   "texto": "La franja de las ventanas del norte mide 4,60 m de fondo. Los consultorios de hoy se ven más hondos en el video (a ojo; no tengo sus medidas)."
+  },
+  {
+   "marca": "ajuste",
+   "titulo": "La entrada",
+   "texto": "Hoy se entra por la pared del fondo de la sala; aquí, por la puerta de vidrio que da al hall de ascensores, que es del edificio y no se mueve."
+  },
+  {
+   "marca": "supuesto",
+   "titulo": "Todo lo que hay detrás de la puerta negra",
+   "texto": "El video no entra. Es supuesto el tamaño y los equipos de cada quirófano (los del plano del arquitecto), el pasillo que los une por el lado del paciente, y dónde quedan insumos, recuperación y esterilización."
+  },
+  {
+   "marca": "supuesto",
+   "titulo": "Puertas que el video no abre",
+   "texto": "Las cuatro del vestíbulo (aquí: dos vestidores, ropa y baño), la del fondo del pasillo (aquí: un baño) y las dos del fondo de exámenes (aquí: un baño y el espacio que sobra)."
+  },
+  {
+   "marca": "supuesto",
+   "titulo": "Lo que sobra",
+   "texto": "El local nuevo es más grande que lo que pide la distribución de hoy. Quedan libres 28 m² en la esquina noroeste, más dos bodegas (8 y 4,5 m²). No inventé ambientes para llenarlos."
+  }
+ ],
+ "preguntas": [
+  "¿Cómo es por dentro el cuarto de enfrente de la recepción, y cómo llega de ahí el paciente a los quirófanos?",
+  "¿Qué hay detrás de la puerta negra además de los dos quirófanos, y en qué orden?",
+  "¿Qué son las cuatro puertas del vestíbulo de cirugía?",
+  "¿A dónde llevan la puerta del fondo del pasillo y las dos del fondo de exámenes?",
+  "Las medidas reales de la sala y de un consultorio de hoy: con eso ajusto los tamaños, que ahora están tomados a ojo del video."
+ ],
+ "comparacion": [
+  {
+   "que": "Consultorios",
+   "a": "5",
+   "b": "5",
+   "c": "3"
+  },
+  {
+   "que": "Consultorios, suma de áreas",
+   "a": "73,8 m²",
+   "b": "75,6 m²",
+   "c": "58,2 m²"
+  },
+  {
+   "que": "Sala de espera y recepción",
+   "a": "74,7 m²",
+   "b": "103,4 m²",
+   "c": "58,1 m²"
+  },
+  {
+   "que": "Asientos de espera",
+   "a": "28",
+   "b": "29",
+   "c": "21"
+  },
+  {
+   "que": "De la puerta al mostrador de recepción",
+   "a": "6 m",
+   "b": "4 m",
+   "c": "5 m"
+  },
+  {
+   "que": "De la recepción a un consultorio, en promedio",
+   "a": "18 m",
+   "b": "8 m",
+   "c": "16 m"
+  },
+  {
+   "que": "De la recepción al consultorio más lejano",
+   "a": "22 m",
+   "b": "11 m",
+   "c": "20 m"
+  },
+  {
+   "que": "Vueltas en ese camino",
+   "a": "3",
+   "b": "2",
+   "c": "3"
+  },
+  {
+   "que": "De un consultorio a exámenes, en promedio",
+   "a": "23 m",
+   "b": "13 m",
+   "c": "11 m"
+  },
+  {
+   "que": "Puertas de consultorio que se ven desde algún asiento",
+   "a": "0 de 5",
+   "b": "5 de 5",
+   "c": "0 de 3"
+  },
+  {
+   "que": "De la recepción al puesto de preparación de cirugía",
+   "a": "7 m",
+   "b": "17 m",
+   "c": "6 m"
+  },
+  {
+   "que": "De ese puesto al quirófano más lejano",
+   "a": "17 m",
+   "b": "22 m",
+   "c": "19 m"
+  },
+  {
+   "que": "Exámenes",
+   "a": "22,6 m²",
+   "b": "27,8 m²",
+   "c": "30,4 m²"
+  },
+  {
+   "que": "Quirófano 1 · Quirófano 2",
+   "a": "22,6 · 23,5 m²",
+   "b": "25,7 · 26,7 m²",
+   "c": "23,5 · 24,3 m²"
+  },
+  {
+   "que": "Metros sin uso asignado",
+   "a": "0",
+   "b": "0",
+   "c": "27,8 m²"
+  }
+ ],
+ "metodo": "Distancias: camino más corto a pie sobre cada planta, medido por computadora. En «Como hoy» el paciente no entra a las oficinas ni al pasillo del archivo; a cirugía entra por el cuarto de enfrente de la recepción. Áreas: las del modelo. El recorrido dentro de cirugía en «Como hoy» depende de supuestos míos."
+}

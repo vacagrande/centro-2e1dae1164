@@ -1,0 +1,2462 @@
+{
+ "inicio": [
+  5.5,
+  10.45
+ ],
+ "paradas": [
+  {
+   "amb": "hall",
+   "i": 34,
+   "nombre": "Hall de ascensores",
+   "x": 9.5,
+   "y": 10.45,
+   "llegada": 0.068,
+   "texto": "Se llega por los ascensores, como marca el plano. La puerta de vidrio del centro y la Óptica no se mueven: son del local nuevo. De aquí hacia adentro, todo está puesto como en el centro de hoy.",
+   "camino": [
+    [
+     5.5,
+     10.45
+    ],
+    [
+     6.08,
+     10.41
+    ],
+    [
+     7.2,
+     10.4
+    ],
+    [
+     8.85,
+     10.41
+    ],
+    [
+     9.5,
+     10.45
+    ]
+   ],
+   "largo": 4.0,
+   "giro": -6.283,
+   "seg": 8.0,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "sala",
+   "i": 0,
+   "nombre": "Sala de espera",
+   "x": 16.2,
+   "y": 10.4,
+   "llegada": -0.0,
+   "texto": "Igual que hoy: se entra por un extremo de la sala y la recepción queda al fondo, con las bancas en medio y la tira de fotos de ojos sobre la pared larga.",
+   "camino": [
+    [
+     9.5,
+     10.45
+    ],
+    [
+     10.41,
+     10.4
+    ],
+    [
+     16.2,
+     10.4
+    ]
+   ],
+   "largo": 6.7,
+   "mira": [
+    20.2,
+    10.3
+   ],
+   "giro": 0.0,
+   "seg": 5,
+   "marca": "video"
+  },
+  {
+   "amb": "sala",
+   "i": 0,
+   "nombre": "Recepción",
+   "x": 18.5,
+   "y": 10.75,
+   "llegada": 0.144,
+   "texto": "La recepción rodea el rincón junto a la puerta que lleva al pasillo, como hoy. A la derecha, el vidrio esmerilado con la cartilla y las sillas cafés delante: detrás está la oficina de administración, que abre directo a la sala con su puerta de vidrio.",
+   "camino": [
+    [
+     16.2,
+     10.4
+    ],
+    [
+     16.85,
+     10.43
+    ],
+    [
+     17.92,
+     10.67
+    ],
+    [
+     18.5,
+     10.75
+    ]
+   ],
+   "largo": 2.3,
+   "mira": [
+    21.6,
+    9.7
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "video"
+  },
+  {
+   "amb": "sala",
+   "i": 0,
+   "nombre": "Desde el mostrador",
+   "x": 21.55,
+   "y": 7.65,
+   "llegada": 0.443,
+   "texto": "Detrás del mostrador, como en la foto: enfrente queda la puerta de madera del cuarto por donde entra el paciente que se va a operar; a la izquierda, el vidrio de administración; a la derecha, la tira de ojos sobre las bancas naranja.",
+   "camino": [
+    [
+     18.5,
+     10.75
+    ],
+    [
+     18.56,
+     10.39
+    ],
+    [
+     18.84,
+     9.6
+    ],
+    [
+     18.92,
+     9.3
+    ],
+    [
+     19.09,
+     8.31
+    ],
+    [
+     19.21,
+     8.03
+    ],
+    [
+     19.39,
+     7.79
+    ],
+    [
+     19.55,
+     7.66
+    ],
+    [
+     19.81,
+     7.52
+    ],
+    [
+     20.0,
+     7.47
+    ],
+    [
+     20.3,
+     7.42
+    ],
+    [
+     20.68,
+     7.41
+    ],
+    [
+     21.01,
+     7.44
+    ],
+    [
+     21.23,
+     7.5
+    ],
+    [
+     21.55,
+     7.65
+    ]
+   ],
+   "largo": 5.4,
+   "mira": [
+    21.3,
+    14.6
+   ],
+   "giro": 0.0,
+   "seg": 6.5,
+   "marca": "familia"
+  },
+  {
+   "amb": "preparacion",
+   "i": 23,
+   "nombre": "Cuarto de preparación",
+   "x": 20.65,
+   "y": 16.2,
+   "llegada": 1.972,
+   "texto": "El cuarto de enfrente de la recepción. Por aquí entra el paciente de cirugía, no por el pasillo del archivo. Lo de adentro es supuesto: dos sillones, el puesto de la enfermera y casilleros; al fondo, la puerta hacia recuperación y los quirófanos.",
+   "camino": [
+    [
+     21.55,
+     7.65
+    ],
+    [
+     21.23,
+     7.5
+    ],
+    [
+     21.01,
+     7.44
+    ],
+    [
+     20.78,
+     7.42
+    ],
+    [
+     20.2,
+     7.43
+    ],
+    [
+     19.81,
+     7.52
+    ],
+    [
+     19.63,
+     7.61
+    ],
+    [
+     19.47,
+     7.72
+    ],
+    [
+     19.26,
+     7.95
+    ],
+    [
+     19.16,
+     8.12
+    ],
+    [
+     19.09,
+     8.31
+    ],
+    [
+     19.02,
+     8.7
+    ],
+    [
+     19.0,
+     9.4
+    ],
+    [
+     19.02,
+     10.2
+    ],
+    [
+     19.08,
+     10.6
+    ],
+    [
+     19.2,
+     11.0
+    ],
+    [
+     19.4,
+     11.4
+    ],
+    [
+     19.72,
+     11.9
+    ],
+    [
+     20.04,
+     12.3
+    ],
+    [
+     20.66,
+     13.0
+    ],
+    [
+     20.88,
+     13.3
+    ],
+    [
+     21.04,
+     13.6
+    ],
+    [
+     21.13,
+     13.9
+    ],
+    [
+     21.18,
+     14.4
+    ],
+    [
+     21.14,
+     14.9
+    ],
+    [
+     21.0,
+     15.38
+    ],
+    [
+     20.65,
+     16.2
+    ]
+   ],
+   "largo": 11.5,
+   "giro": -6.283,
+   "seg": 5.3,
+   "marca": "familia"
+  },
+  {
+   "amb": "pasillo",
+   "i": 1,
+   "nombre": "Pasillo principal",
+   "x": 19.05,
+   "y": 5.9,
+   "llegada": -1.514,
+   "texto": "El pasillo largo de hoy, con su luz indirecta del lado de los consultorios. A la izquierda quedan exámenes y los consultorios 2, 3 y 4; a la derecha, administración y la oficina del archivo; al fondo, la sala de láser.",
+   "camino": [
+    [
+     20.65,
+     16.2
+    ],
+    [
+     21.01,
+     15.38
+    ],
+    [
+     21.14,
+     14.9
+    ],
+    [
+     21.19,
+     14.5
+    ],
+    [
+     21.2,
+     14.0
+    ],
+    [
+     21.19,
+     13.5
+    ],
+    [
+     21.15,
+     13.1
+    ],
+    [
+     21.04,
+     12.7
+    ],
+    [
+     20.81,
+     12.3
+    ],
+    [
+     20.48,
+     11.9
+    ],
+    [
+     19.72,
+     11.1
+    ],
+    [
+     19.47,
+     10.8
+    ],
+    [
+     19.21,
+     10.4
+    ],
+    [
+     19.09,
+     10.1
+    ],
+    [
+     19.02,
+     9.7
+    ],
+    [
+     19.0,
+     9.2
+    ],
+    [
+     19.0,
+     6.72
+    ],
+    [
+     19.05,
+     5.9
+    ]
+   ],
+   "largo": 11.1,
+   "mira": [
+    36.0,
+    5.9
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "video"
+  },
+  {
+   "amb": "examenes_esp",
+   "i": 2,
+   "nombre": "1 · Exámenes",
+   "x": 17.5,
+   "y": 2.7,
+   "llegada": -2.574,
+   "texto": "1 · Exámenes, justo enfrente de la puerta de la sala, como hoy: el sofá junto a la entrada, la unidad de refracción, el escritorio y los equipos en sus mesas.",
+   "camino": [
+    [
+     19.05,
+     5.9
+    ],
+    [
+     18.98,
+     4.5
+    ],
+    [
+     18.93,
+     4.2
+    ],
+    [
+     18.84,
+     3.92
+    ],
+    [
+     18.68,
+     3.64
+    ],
+    [
+     18.38,
+     3.32
+    ],
+    [
+     18.07,
+     3.07
+    ],
+    [
+     17.5,
+     2.7
+    ]
+   ],
+   "largo": 3.8,
+   "giro": -6.283,
+   "seg": 7.4,
+   "marca": "video"
+  },
+  {
+   "amb": "disponible",
+   "i": 26,
+   "nombre": "Disponible",
+   "x": 9.1,
+   "y": 2.1,
+   "llegada": 2.727,
+   "texto": "Esto no existe en el centro de hoy: son 28 m² que sobran en la esquina del local nuevo. Se llega por una de las dos puertas del fondo de exámenes. Sirve para lo que el video no enseña: bodega, cuarto oscuro, otra sala.",
+   "camino": [
+    [
+     17.5,
+     2.7
+    ],
+    [
+     17.1,
+     2.46
+    ],
+    [
+     16.13,
+     1.98
+    ],
+    [
+     15.88,
+     1.8
+    ],
+    [
+     15.48,
+     1.45
+    ],
+    [
+     15.24,
+     1.26
+    ],
+    [
+     14.98,
+     1.15
+    ],
+    [
+     14.69,
+     1.1
+    ],
+    [
+     14.4,
+     1.1
+    ],
+    [
+     13.5,
+     1.19
+    ],
+    [
+     11.8,
+     1.21
+    ],
+    [
+     11.2,
+     1.28
+    ],
+    [
+     10.9,
+     1.35
+    ],
+    [
+     10.5,
+     1.48
+    ],
+    [
+     9.1,
+     2.1
+    ]
+   ],
+   "largo": 9.0,
+   "giro": 6.283,
+   "seg": 7.1,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "bano_pasillo",
+   "i": 7,
+   "nombre": "Baño",
+   "x": 16.2,
+   "y": 5.9,
+   "llegada": 2.996,
+   "texto": "La puerta del fondo del pasillo, la del extintor. En el video no se abre: aquí es un baño.",
+   "camino": [
+    [
+     9.1,
+     2.1
+    ],
+    [
+     9.46,
+     2.07
+    ],
+    [
+     9.68,
+     2.01
+    ],
+    [
+     10.7,
+     1.61
+    ],
+    [
+     11.4,
+     1.46
+    ],
+    [
+     12.4,
+     1.33
+    ],
+    [
+     13.6,
+     1.27
+    ],
+    [
+     14.59,
+     1.12
+    ],
+    [
+     14.88,
+     1.13
+    ],
+    [
+     15.14,
+     1.22
+    ],
+    [
+     15.38,
+     1.38
+    ],
+    [
+     16.03,
+     1.91
+    ],
+    [
+     16.7,
+     2.33
+    ],
+    [
+     17.5,
+     2.89
+    ],
+    [
+     18.45,
+     3.46
+    ],
+    [
+     18.61,
+     3.59
+    ],
+    [
+     18.74,
+     3.75
+    ],
+    [
+     18.84,
+     3.92
+    ],
+    [
+     18.93,
+     4.21
+    ],
+    [
+     18.96,
+     4.4
+    ],
+    [
+     18.96,
+     4.7
+    ],
+    [
+     18.88,
+     5.08
+    ],
+    [
+     18.79,
+     5.25
+    ],
+    [
+     18.68,
+     5.41
+    ],
+    [
+     18.45,
+     5.59
+    ],
+    [
+     18.19,
+     5.71
+    ],
+    [
+     17.9,
+     5.77
+    ],
+    [
+     16.78,
+     5.82
+    ],
+    [
+     16.2,
+     5.9
+    ]
+   ],
+   "largo": 14.9,
+   "giro": -6.283,
+   "seg": 4.3,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "c2",
+   "i": 3,
+   "nombre": "2 · Consultorio principal",
+   "x": 24.2,
+   "y": 1.9,
+   "llegada": -1.971,
+   "texto": "2 · El consultorio grande, el de las tres fotos de iris: unidad de examen y escritorio largo a la izquierda, sofá a la derecha. Hoy es bastante más hondo (a ojo, por el video, unos 30 m²); aquí quedó de 21, porque esta franja del local nuevo tiene menos fondo.",
+   "camino": [
+    [
+     16.2,
+     5.9
+    ],
+    [
+     16.56,
+     5.84
+    ],
+    [
+     17.11,
+     5.8
+    ],
+    [
+     23.0,
+     5.79
+    ],
+    [
+     23.4,
+     5.75
+    ],
+    [
+     23.77,
+     5.64
+    ],
+    [
+     23.94,
+     5.54
+    ],
+    [
+     24.08,
+     5.41
+    ],
+    [
+     24.2,
+     5.25
+    ],
+    [
+     24.3,
+     5.08
+    ],
+    [
+     24.51,
+     4.5
+    ],
+    [
+     24.65,
+     3.8
+    ],
+    [
+     24.66,
+     3.3
+    ],
+    [
+     24.59,
+     2.91
+    ],
+    [
+     24.48,
+     2.55
+    ],
+    [
+     24.2,
+     1.9
+    ]
+   ],
+   "largo": 11.7,
+   "giro": 6.283,
+   "seg": 6.4,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "c3",
+   "i": 4,
+   "nombre": "3 · Consultorio",
+   "x": 27.9,
+   "y": 3.7,
+   "llegada": -1.435,
+   "texto": "3 · Oftalmología, frente a la puerta de administración, como hoy. En el pasillo, a un lado de su puerta, el retrato; al otro, el lienzo del iris.",
+   "camino": [
+    [
+     24.2,
+     1.9
+    ],
+    [
+     24.41,
+     2.26
+    ],
+    [
+     24.51,
+     2.48
+    ],
+    [
+     24.64,
+     3.0
+    ],
+    [
+     24.67,
+     3.6
+    ],
+    [
+     24.57,
+     4.6
+    ],
+    [
+     24.61,
+     4.98
+    ],
+    [
+     24.67,
+     5.15
+    ],
+    [
+     24.76,
+     5.31
+    ],
+    [
+     24.89,
+     5.44
+    ],
+    [
+     25.05,
+     5.54
+    ],
+    [
+     25.22,
+     5.61
+    ],
+    [
+     25.5,
+     5.67
+    ],
+    [
+     26.3,
+     5.7
+    ],
+    [
+     26.6,
+     5.68
+    ],
+    [
+     26.89,
+     5.63
+    ],
+    [
+     27.08,
+     5.58
+    ],
+    [
+     27.25,
+     5.49
+    ],
+    [
+     27.48,
+     5.31
+    ],
+    [
+     27.59,
+     5.15
+    ],
+    [
+     27.68,
+     4.98
+    ],
+    [
+     27.78,
+     4.61
+    ],
+    [
+     27.9,
+     3.7
+    ]
+   ],
+   "largo": 8.2,
+   "giro": 6.283,
+   "seg": 6.1,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "c4",
+   "i": 5,
+   "nombre": "4 · Consultorio",
+   "x": 33.3,
+   "y": 3.7,
+   "llegada": -1.194,
+   "texto": "4 · Oftalmología, el de la pared negra. Antes de su puerta, el cuadro grande de la cuadrícula de ojos.",
+   "camino": [
+    [
+     27.9,
+     3.7
+    ],
+    [
+     27.84,
+     4.28
+    ],
+    [
+     27.86,
+     4.7
+    ],
+    [
+     27.96,
+     5.07
+    ],
+    [
+     28.06,
+     5.23
+    ],
+    [
+     28.19,
+     5.38
+    ],
+    [
+     28.43,
+     5.54
+    ],
+    [
+     28.8,
+     5.65
+    ],
+    [
+     29.2,
+     5.69
+    ],
+    [
+     29.9,
+     5.7
+    ],
+    [
+     31.9,
+     5.68
+    ],
+    [
+     32.28,
+     5.61
+    ],
+    [
+     32.53,
+     5.49
+    ],
+    [
+     32.74,
+     5.31
+    ],
+    [
+     32.88,
+     5.07
+    ],
+    [
+     32.98,
+     4.8
+    ],
+    [
+     33.16,
+     4.06
+    ],
+    [
+     33.3,
+     3.7
+    ]
+   ],
+   "largo": 8.2,
+   "giro": -6.283,
+   "seg": 6.0,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "administracion",
+   "i": 8,
+   "nombre": "Administración",
+   "x": 24.5,
+   "y": 8.6,
+   "llegada": 2.733,
+   "texto": "Administración: la primera oficina, con sus escritorios corridos y el armario de carpetas. Por dentro se pasa a la segunda.",
+   "camino": [
+    [
+     33.3,
+     3.7
+    ],
+    [
+     33.11,
+     4.1
+    ],
+    [
+     32.96,
+     4.8
+    ],
+    [
+     32.88,
+     5.08
+    ],
+    [
+     32.79,
+     5.25
+    ],
+    [
+     32.68,
+     5.41
+    ],
+    [
+     32.45,
+     5.59
+    ],
+    [
+     32.19,
+     5.71
+    ],
+    [
+     31.9,
+     5.77
+    ],
+    [
+     29.4,
+     5.93
+    ],
+    [
+     29.1,
+     5.97
+    ],
+    [
+     28.81,
+     6.05
+    ],
+    [
+     28.54,
+     6.19
+    ],
+    [
+     28.31,
+     6.38
+    ],
+    [
+     28.12,
+     6.63
+    ],
+    [
+     27.76,
+     7.16
+    ],
+    [
+     27.54,
+     7.38
+    ],
+    [
+     27.37,
+     7.49
+    ],
+    [
+     27.09,
+     7.62
+    ],
+    [
+     26.4,
+     7.81
+    ],
+    [
+     26.0,
+     7.95
+    ],
+    [
+     24.5,
+     8.6
+    ]
+   ],
+   "largo": 11.0,
+   "giro": -6.283,
+   "seg": 6.2,
+   "marca": "video"
+  },
+  {
+   "amb": "admin_oficina",
+   "i": 9,
+   "nombre": "Oficina de administración",
+   "x": 24.5,
+   "y": 12.2,
+   "llegada": 1.651,
+   "texto": "La oficina de adentro. A la derecha, el vidrio esmerilado y su puerta: del otro lado está la recepción. Desde aquí se atiende a la sala sin salir al pasillo, igual que hoy.",
+   "camino": [
+    [
+     24.5,
+     8.6
+    ],
+    [
+     24.73,
+     9.61
+    ],
+    [
+     24.78,
+     10.2
+    ],
+    [
+     24.74,
+     10.7
+    ],
+    [
+     24.55,
+     11.62
+    ],
+    [
+     24.5,
+     12.2
+    ]
+   ],
+   "largo": 3.7,
+   "mira": [
+    22.75,
+    12.2
+   ],
+   "giro": 0.0,
+   "seg": 5.5,
+   "marca": "video"
+  },
+  {
+   "amb": "secretaria",
+   "i": 11,
+   "nombre": "Oficina del archivo",
+   "x": 34.1,
+   "y": 8.1,
+   "llegada": 2.752,
+   "texto": "La oficina del archivo: es la primera puerta del pasillo viniendo del fondo. Su ventana da al pasillo del archivo, por donde el personal va al estar y a cirugía.",
+   "camino": [
+    [
+     24.5,
+     12.2
+    ],
+    [
+     24.55,
+     11.62
+    ],
+    [
+     24.75,
+     10.6
+    ],
+    [
+     24.82,
+     9.8
+    ],
+    [
+     24.87,
+     9.5
+    ],
+    [
+     25.01,
+     9.1
+    ],
+    [
+     25.19,
+     8.8
+    ],
+    [
+     25.35,
+     8.61
+    ],
+    [
+     25.61,
+     8.34
+    ],
+    [
+     25.9,
+     8.11
+    ],
+    [
+     26.1,
+     7.98
+    ],
+    [
+     26.5,
+     7.8
+    ],
+    [
+     27.19,
+     7.61
+    ],
+    [
+     27.54,
+     7.43
+    ],
+    [
+     27.68,
+     7.3
+    ],
+    [
+     27.81,
+     7.15
+    ],
+    [
+     28.13,
+     6.63
+    ],
+    [
+     28.32,
+     6.39
+    ],
+    [
+     28.46,
+     6.26
+    ],
+    [
+     28.72,
+     6.12
+    ],
+    [
+     29.0,
+     6.05
+    ],
+    [
+     29.5,
+     6.0
+    ],
+    [
+     33.5,
+     6.0
+    ],
+    [
+     34.6,
+     6.06
+    ],
+    [
+     35.0,
+     6.11
+    ],
+    [
+     35.28,
+     6.18
+    ],
+    [
+     35.45,
+     6.26
+    ],
+    [
+     35.61,
+     6.36
+    ],
+    [
+     35.73,
+     6.49
+    ],
+    [
+     35.81,
+     6.64
+    ],
+    [
+     35.87,
+     6.72
+    ],
+    [
+     35.87,
+     6.99
+    ],
+    [
+     35.73,
+     7.24
+    ],
+    [
+     35.53,
+     7.45
+    ],
+    [
+     35.28,
+     7.61
+    ],
+    [
+     34.1,
+     8.1
+    ]
+   ],
+   "largo": 17.9,
+   "giro": -6.283,
+   "seg": 6.0,
+   "marca": "video"
+  },
+  {
+   "amb": "bodega",
+   "i": 10,
+   "nombre": "Bodega",
+   "x": 31.2,
+   "y": 8.5,
+   "llegada": -2.401,
+   "texto": "La puerta angosta del rincón de esa oficina. Aquí es una bodega de 8 m²; hoy puede ser solo un armario.",
+   "camino": [
+    [
+     34.1,
+     8.1
+    ],
+    [
+     33.74,
+     8.66
+    ],
+    [
+     33.5,
+     8.92
+    ],
+    [
+     33.17,
+     9.14
+    ],
+    [
+     32.99,
+     9.21
+    ],
+    [
+     32.8,
+     9.24
+    ],
+    [
+     32.5,
+     9.27
+    ],
+    [
+     32.3,
+     9.26
+    ],
+    [
+     31.78,
+     8.99
+    ],
+    [
+     31.56,
+     8.83
+    ],
+    [
+     31.2,
+     8.5
+    ]
+   ],
+   "largo": 3.6,
+   "giro": 6.283,
+   "seg": 4.9,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "laser",
+   "i": 6,
+   "nombre": "5 · Sala de láser",
+   "x": 36.9,
+   "y": 3.1,
+   "llegada": -2.728,
+   "texto": "5 · Sala de láser, al fondo del pasillo y justo enfrente de la puerta del archivo, como hoy. Escritorio y biblioteca cerca de la entrada; los equipos y la camilla, al fondo. Hoy es un cuarto largo y recto; aquí dobla en L para aprovechar la punta del ala.",
+   "camino": [
+    [
+     31.2,
+     8.5
+    ],
+    [
+     31.56,
+     8.83
+    ],
+    [
+     31.78,
+     8.99
+    ],
+    [
+     32.3,
+     9.26
+    ],
+    [
+     32.9,
+     9.25
+    ],
+    [
+     33.3,
+     9.14
+    ],
+    [
+     33.5,
+     9.04
+    ],
+    [
+     33.8,
+     8.84
+    ],
+    [
+     34.7,
+     8.08
+    ],
+    [
+     35.54,
+     7.47
+    ],
+    [
+     35.81,
+     7.16
+    ],
+    [
+     36.25,
+     6.43
+    ],
+    [
+     36.46,
+     6.19
+    ],
+    [
+     36.63,
+     6.06
+    ],
+    [
+     36.91,
+     5.92
+    ],
+    [
+     37.2,
+     5.84
+    ],
+    [
+     38.4,
+     5.68
+    ],
+    [
+     39.09,
+     5.55
+    ],
+    [
+     39.43,
+     5.39
+    ],
+    [
+     39.78,
+     5.09
+    ],
+    [
+     39.76,
+     4.98
+    ],
+    [
+     39.76,
+     4.8
+    ],
+    [
+     39.78,
+     4.7
+    ],
+    [
+     39.67,
+     4.62
+    ],
+    [
+     39.51,
+     4.38
+    ],
+    [
+     39.27,
+     4.18
+    ],
+    [
+     38.9,
+     3.98
+    ],
+    [
+     36.9,
+     3.1
+    ]
+   ],
+   "largo": 14.1,
+   "giro": 6.283,
+   "seg": 6.6,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "pasillo",
+   "i": 1,
+   "nombre": "Fondo del pasillo",
+   "x": 38.9,
+   "y": 5.75,
+   "llegada": 2.707,
+   "texto": "El final del pasillo: la ventana con la mesa de equipo, la lámpara guardada contra la pared y la puerta de «solo personal», con su vidrio. Detrás empieza el pasillo del archivo.",
+   "camino": [
+    [
+     36.9,
+     3.1
+    ],
+    [
+     37.26,
+     3.15
+    ],
+    [
+     37.48,
+     3.22
+    ],
+    [
+     38.5,
+     3.79
+    ],
+    [
+     39.09,
+     4.08
+    ],
+    [
+     39.43,
+     4.32
+    ],
+    [
+     39.57,
+     4.46
+    ],
+    [
+     39.67,
+     4.63
+    ],
+    [
+     39.78,
+     4.7
+    ],
+    [
+     39.76,
+     4.8
+    ],
+    [
+     39.76,
+     4.98
+    ],
+    [
+     39.78,
+     5.09
+    ],
+    [
+     39.64,
+     5.22
+    ],
+    [
+     39.43,
+     5.46
+    ],
+    [
+     39.25,
+     5.59
+    ],
+    [
+     38.9,
+     5.75
+    ]
+   ],
+   "largo": 4.9,
+   "mira": [
+    39.95,
+    6.9
+   ],
+   "giro": 0.0,
+   "seg": 5,
+   "marca": "video"
+  },
+  {
+   "amb": "pasillo_archivo",
+   "i": 12,
+   "nombre": "Pasillo del archivo",
+   "x": 39.6,
+   "y": 8.3,
+   "llegada": 1.921,
+   "texto": "El pasillo del archivo: toda una pared de cajones, el carrito de acero y, al fondo, el puesto con la computadora. Aquí va por el ala este, con los cajones contra las ventanas (hoy también van contra la pared de afuera).",
+   "camino": [
+    [
+     38.9,
+     5.75
+    ],
+    [
+     39.25,
+     5.85
+    ],
+    [
+     39.49,
+     6.01
+    ],
+    [
+     39.7,
+     6.26
+    ],
+    [
+     39.81,
+     6.52
+    ],
+    [
+     39.87,
+     6.9
+    ],
+    [
+     39.85,
+     7.39
+    ],
+    [
+     39.74,
+     7.9
+    ],
+    [
+     39.6,
+     8.3
+    ]
+   ],
+   "largo": 3.1,
+   "mira": [
+    40.3,
+    12.6
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "video"
+  },
+  {
+   "amb": "estar",
+   "i": 13,
+   "nombre": "Estar del personal",
+   "x": 39.5,
+   "y": 15.0,
+   "llegada": 2.092,
+   "texto": "El estar del personal, al final del pasillo del archivo y en una esquina del edificio, con ventanas en dos lados: sofá, mesa redonda, refrigerador.",
+   "camino": [
+    [
+     39.6,
+     8.3
+    ],
+    [
+     39.58,
+     9.12
+    ],
+    [
+     39.42,
+     10.4
+    ],
+    [
+     39.32,
+     12.1
+    ],
+    [
+     39.38,
+     12.6
+    ],
+    [
+     39.48,
+     12.9
+    ],
+    [
+     39.75,
+     13.6
+    ],
+    [
+     39.8,
+     13.8
+    ],
+    [
+     39.83,
+     14.09
+    ],
+    [
+     39.79,
+     14.42
+    ],
+    [
+     39.73,
+     14.6
+    ],
+    [
+     39.5,
+     15.0
+    ]
+   ],
+   "largo": 6.9,
+   "giro": -6.283,
+   "seg": 5.9,
+   "marca": "video"
+  },
+  {
+   "amb": "vestibulo_qx",
+   "i": 14,
+   "nombre": "Vestíbulo de cirugía",
+   "x": 37.5,
+   "y": 12.8,
+   "llegada": -3.127,
+   "texto": "Así empieza el video: la puerta con vidrio, dos puertas a cada lado y, al fondo, la puerta de vidrio negro con sus letreros («Zona gris», «Mantener puertas cerradas»).",
+   "camino": [
+    [
+     39.5,
+     15.0
+    ],
+    [
+     39.73,
+     14.6
+    ],
+    [
+     39.79,
+     14.42
+    ],
+    [
+     39.82,
+     14.18
+    ],
+    [
+     39.79,
+     13.9
+    ],
+    [
+     39.73,
+     13.71
+    ],
+    [
+     39.64,
+     13.52
+    ],
+    [
+     39.51,
+     13.35
+    ],
+    [
+     39.35,
+     13.19
+    ],
+    [
+     39.18,
+     13.06
+    ],
+    [
+     38.8,
+     12.89
+    ],
+    [
+     38.32,
+     12.81
+    ],
+    [
+     37.5,
+     12.8
+    ]
+   ],
+   "largo": 4.0,
+   "mira": [
+    34.5,
+    12.8
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "video"
+  },
+  {
+   "amb": "vestidor_2",
+   "i": 16,
+   "nombre": "Vestidor",
+   "x": 37.2,
+   "y": 11.1,
+   "llegada": -1.583,
+   "texto": "Las cuatro puertas del vestíbulo no se abren en el video. Aquí son dos vestidores de este lado, y ropa y baño del otro. Si hoy son otra cosa, se cambia.",
+   "camino": [
+    [
+     37.5,
+     12.8
+    ],
+    [
+     37.33,
+     12.44
+    ],
+    [
+     37.26,
+     12.15
+    ],
+    [
+     37.21,
+     11.68
+    ],
+    [
+     37.2,
+     11.1
+    ]
+   ],
+   "largo": 1.7,
+   "giro": 6.283,
+   "seg": 4.3,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "pasillo_qx",
+   "i": 19,
+   "nombre": "Detrás de la puerta negra",
+   "x": 33.3,
+   "y": 12.8,
+   "llegada": 3.135,
+   "texto": "Detrás de la puerta negra, lo primero son los dos quirófanos: la puerta del 2 queda aquí mismo, a la izquierda, y la del 1 unos pasos más allá. Este es el lado del personal; el paciente llega por el otro, desde el cuarto de enfrente de la recepción. El video no entra: la forma exacta es supuesto.",
+   "camino": [
+    [
+     37.2,
+     11.1
+    ],
+    [
+     37.17,
+     11.45
+    ],
+    [
+     37.1,
+     11.73
+    ],
+    [
+     36.94,
+     11.95
+    ],
+    [
+     36.81,
+     12.08
+    ],
+    [
+     36.65,
+     12.19
+    ],
+    [
+     36.48,
+     12.28
+    ],
+    [
+     36.2,
+     12.38
+    ],
+    [
+     34.7,
+     12.75
+    ],
+    [
+     34.21,
+     12.79
+    ],
+    [
+     33.3,
+     12.8
+    ]
+   ],
+   "largo": 4.7,
+   "mira": [
+    31.6,
+    14.6
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "familia"
+  },
+  {
+   "amb": "q2",
+   "i": 21,
+   "nombre": "Quirófano 2",
+   "x": 31.9,
+   "y": 15.1,
+   "llegada": 1.233,
+   "texto": "Quirófano 2: 24 m², con los equipos que dibuja el plano del arquitecto (mesa, microscopio, carros). El personal entra por este lado; el paciente, por la puerta del fondo.",
+   "camino": [
+    [
+     33.3,
+     12.8
+    ],
+    [
+     32.9,
+     12.75
+    ],
+    [
+     32.72,
+     12.76
+    ],
+    [
+     32.49,
+     12.83
+    ],
+    [
+     32.31,
+     12.91
+    ],
+    [
+     32.14,
+     13.02
+    ],
+    [
+     31.99,
+     13.17
+    ],
+    [
+     31.86,
+     13.33
+    ],
+    [
+     31.76,
+     13.51
+    ],
+    [
+     31.7,
+     13.7
+    ],
+    [
+     31.65,
+     14.09
+    ],
+    [
+     31.7,
+     14.52
+    ],
+    [
+     31.9,
+     15.1
+    ]
+   ],
+   "largo": 3.5,
+   "giro": -6.283,
+   "seg": 6.7,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "q1",
+   "i": 20,
+   "nombre": "Quirófano 1",
+   "x": 25.0,
+   "y": 15.2,
+   "llegada": 2.859,
+   "texto": "Quirófano 1: 23,5 m², con la misma disposición en espejo.",
+   "camino": [
+    [
+     31.9,
+     15.1
+    ],
+    [
+     31.73,
+     14.74
+    ],
+    [
+     31.48,
+     13.92
+    ],
+    [
+     31.34,
+     13.67
+    ],
+    [
+     31.21,
+     13.52
+    ],
+    [
+     30.97,
+     13.36
+    ],
+    [
+     30.69,
+     13.27
+    ],
+    [
+     30.4,
+     13.22
+    ],
+    [
+     30.0,
+     13.21
+    ],
+    [
+     29.7,
+     13.23
+    ],
+    [
+     29.41,
+     13.29
+    ],
+    [
+     29.22,
+     13.36
+    ],
+    [
+     29.04,
+     13.46
+    ],
+    [
+     28.89,
+     13.59
+    ],
+    [
+     28.75,
+     13.75
+    ],
+    [
+     28.37,
+     14.37
+    ],
+    [
+     28.18,
+     14.61
+    ],
+    [
+     28.04,
+     14.74
+    ],
+    [
+     27.78,
+     14.88
+    ],
+    [
+     27.59,
+     14.93
+    ],
+    [
+     27.3,
+     14.98
+    ],
+    [
+     26.1,
+     15.01
+    ],
+    [
+     25.65,
+     15.04
+    ],
+    [
+     25.36,
+     15.1
+    ],
+    [
+     25.0,
+     15.2
+    ]
+   ],
+   "largo": 8.8,
+   "giro": -6.283,
+   "seg": 6.6,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "insumos",
+   "i": 22,
+   "nombre": "Insumos estériles",
+   "x": 29.0,
+   "y": 11.0,
+   "llegada": -1.469,
+   "texto": "Insumos estériles, frente a los quirófanos y junto al lavado de manos.",
+   "camino": [
+    [
+     25.0,
+     15.2
+    ],
+    [
+     25.36,
+     15.08
+    ],
+    [
+     25.65,
+     15.03
+    ],
+    [
+     27.1,
+     14.99
+    ],
+    [
+     27.5,
+     14.95
+    ],
+    [
+     27.87,
+     14.84
+    ],
+    [
+     28.03,
+     14.74
+    ],
+    [
+     28.18,
+     14.61
+    ],
+    [
+     28.34,
+     14.37
+    ],
+    [
+     28.43,
+     14.09
+    ],
+    [
+     28.57,
+     12.9
+    ],
+    [
+     28.94,
+     11.58
+    ],
+    [
+     29.0,
+     11.0
+    ]
+   ],
+   "largo": 7.0,
+   "giro": 6.283,
+   "seg": 5.2,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "esterilizacion",
+   "i": 25,
+   "nombre": "Esterilización",
+   "x": 35.5,
+   "y": 19.5,
+   "llegada": -0.411,
+   "texto": "Esterilización, al final del pasillo que pasa por detrás de los quirófanos.",
+   "camino": [
+    [
+     29.0,
+     11.0
+    ],
+    [
+     28.95,
+     11.58
+    ],
+    [
+     28.7,
+     12.5
+    ],
+    [
+     28.6,
+     13.0
+    ],
+    [
+     28.54,
+     13.6
+    ],
+    [
+     28.51,
+     14.3
+    ],
+    [
+     28.51,
+     18.4
+    ],
+    [
+     28.59,
+     18.89
+    ],
+    [
+     28.71,
+     19.17
+    ],
+    [
+     28.82,
+     19.33
+    ],
+    [
+     29.05,
+     19.54
+    ],
+    [
+     29.31,
+     19.68
+    ],
+    [
+     29.7,
+     19.77
+    ],
+    [
+     30.1,
+     19.8
+    ],
+    [
+     31.1,
+     19.79
+    ],
+    [
+     32.6,
+     19.71
+    ],
+    [
+     34.0,
+     19.78
+    ],
+    [
+     34.49,
+     19.78
+    ],
+    [
+     34.92,
+     19.72
+    ],
+    [
+     35.14,
+     19.66
+    ],
+    [
+     35.5,
+     19.5
+    ]
+   ],
+   "largo": 15.3,
+   "giro": -6.283,
+   "seg": 5.4,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "recuperacion",
+   "i": 24,
+   "nombre": "Recuperación",
+   "x": 16.8,
+   "y": 18.2,
+   "llegada": -3.005,
+   "texto": "Recuperación, junto a las ventanas del sur. El paciente operado descansa aquí y sale por el cuarto de preparación a la sala, donde lo espera su acompañante. El video no muestra esta parte.",
+   "camino": [
+    [
+     35.5,
+     19.5
+    ],
+    [
+     35.14,
+     19.67
+    ],
+    [
+     34.92,
+     19.74
+    ],
+    [
+     34.4,
+     19.79
+    ],
+    [
+     32.6,
+     19.71
+    ],
+    [
+     30.5,
+     19.8
+    ],
+    [
+     29.7,
+     19.79
+    ],
+    [
+     28.3,
+     19.72
+    ],
+    [
+     26.4,
+     19.8
+    ],
+    [
+     25.3,
+     19.79
+    ],
+    [
+     23.9,
+     19.72
+    ],
+    [
+     22.6,
+     19.75
+    ],
+    [
+     22.2,
+     19.67
+    ],
+    [
+     21.8,
+     19.48
+    ],
+    [
+     21.5,
+     19.25
+    ],
+    [
+     20.8,
+     18.63
+    ],
+    [
+     20.5,
+     18.39
+    ],
+    [
+     20.2,
+     18.21
+    ],
+    [
+     19.9,
+     18.1
+    ],
+    [
+     19.7,
+     18.06
+    ],
+    [
+     19.4,
+     18.06
+    ],
+    [
+     18.4,
+     18.24
+    ],
+    [
+     17.9,
+     18.29
+    ],
+    [
+     17.38,
+     18.28
+    ],
+    [
+     16.8,
+     18.2
+    ]
+   ],
+   "largo": 19.3,
+   "giro": 6.283,
+   "seg": 7.6,
+   "marca": "supuesto"
+  },
+  {
+   "amb": "sala",
+   "i": 0,
+   "nombre": "De vuelta en la sala",
+   "x": 18.4,
+   "y": 10.4,
+   "llegada": -2.324,
+   "texto": "De vuelta en la sala. Con la distribución de hoy caben tres consultorios, exámenes y láser; el plano del arquitecto trae cinco consultorios. La salida es la misma puerta de vidrio.",
+   "camino": [
+    [
+     16.8,
+     18.2
+    ],
+    [
+     18.2,
+     18.25
+    ],
+    [
+     18.6,
+     18.2
+    ],
+    [
+     19.7,
+     18.01
+    ],
+    [
+     20.0,
+     18.0
+    ],
+    [
+     20.1,
+     17.9
+    ],
+    [
+     20.1,
+     17.76
+    ],
+    [
+     20.2,
+     17.49
+    ],
+    [
+     20.36,
+     16.7
+    ],
+    [
+     20.46,
+     16.4
+    ],
+    [
+     20.98,
+     15.4
+    ],
+    [
+     21.06,
+     15.2
+    ],
+    [
+     21.14,
+     14.9
+    ],
+    [
+     21.18,
+     14.5
+    ],
+    [
+     21.17,
+     14.1
+    ],
+    [
+     21.08,
+     13.7
+    ],
+    [
+     20.94,
+     13.4
+    ],
+    [
+     20.66,
+     13.0
+    ],
+    [
+     19.86,
+     12.1
+    ],
+    [
+     19.09,
+     11.13
+    ],
+    [
+     18.4,
+     10.4
+    ]
+   ],
+   "largo": 12.0,
+   "mira": [
+    15.1,
+    10.45
+   ],
+   "giro": 0.0,
+   "seg": 4.5,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "optica",
+   "i": 29,
+   "nombre": "Óptica",
+   "x": 12.6,
+   "y": 14.3,
+   "llegada": 1.708,
+   "texto": "La Óptica es del plano nuevo y no cambia: frente de vidrio al hall, a la vista de todo el que sale.",
+   "camino": [
+    [
+     18.4,
+     10.4
+    ],
+    [
+     15.8,
+     10.4
+    ],
+    [
+     15.2,
+     10.43
+    ],
+    [
+     14.9,
+     10.49
+    ],
+    [
+     14.6,
+     10.6
+    ],
+    [
+     14.3,
+     10.75
+    ],
+    [
+     13.8,
+     11.07
+    ],
+    [
+     13.42,
+     11.34
+    ],
+    [
+     13.17,
+     11.57
+    ],
+    [
+     12.96,
+     11.83
+    ],
+    [
+     12.82,
+     12.11
+    ],
+    [
+     12.77,
+     12.3
+    ],
+    [
+     12.72,
+     12.6
+    ],
+    [
+     12.68,
+     13.72
+    ],
+    [
+     12.6,
+     14.3
+    ]
+   ],
+   "largo": 8.4,
+   "giro": -6.283,
+   "seg": 7.0,
+   "marca": "ajuste"
+  },
+  {
+   "amb": "hall",
+   "i": 34,
+   "nombre": "Fin del recorrido",
+   "x": 12.5,
+   "y": 10.45,
+   "llegada": -1.749,
+   "texto": "Fin. Toque «Caminar» para seguir por su cuenta, o las pestañas de arriba para comparar con «Según planos» y «Según literatura».",
+   "camino": [
+    [
+     12.6,
+     14.3
+    ],
+    [
+     12.59,
+     11.32
+    ],
+    [
+     12.56,
+     10.77
+    ],
+    [
+     12.5,
+     10.45
+    ]
+   ],
+   "largo": 3.9,
+   "giro": -0.0,
+   "seg": 2.5,
+   "marca": "ajuste"
+  }
+ ],
+ "largo": 250.7
+}
