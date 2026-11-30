@@ -3917,6 +3917,9 @@
     ]
    ]
   },
+  "cortos_tel": {
+   "centro": "¿Centro aquí?"
+  },
   "alturas": {
    "centro": 2.5,
    "e1": 2.5,

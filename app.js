@@ -353,7 +353,9 @@ function crearEtiquetas() {
     const a = v.datos.ambientes.find((x) => x.id === id);
     if (!a) continue;
     const r = a.rects[0], b = document.createElement("button");
-    const corto = v.datos.ui && v.datos.ui.cortos && v.datos.ui.cortos[id];        // nombre corto para la maqueta, si la planta lo trae
+    let corto = v.datos.ui && v.datos.ui.cortos && v.datos.ui.cortos[id];          // nombre corto para la maqueta, si la planta lo trae
+    const deTelefono = v.datos.ui && v.datos.ui.cortos_tel && v.datos.ui.cortos_tel[id];       // y uno más corto para pantallas angostas
+    if (deTelefono && innerWidth < 760) corto = deTelefono;
     b.className = "etiqueta"; b.textContent = corto || a.nombre.replace(" · JMV", "");
     if (v.cfg.exterior && id === "centro") b.classList.add("etiqueta-centro");
     b.onclick = () => irA((r[0] + r[2]) / 2, (r[1] + r[3]) / 2);
