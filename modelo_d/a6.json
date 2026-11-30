@@ -1,0 +1,223 @@
+{
+ "titulo": "El esquema A6, puesto a escala",
+ "entrada": "El esquema «Contrapropuesta A6» del 30/nov/2026, trazado a escala sobre el mismo contorno de las otras tres pestañas y amueblado con la misma estética. Cada cosa dice de dónde sale: del A6, del A6 con ajustes, de la familia, o es mía. Lo marcado «para revisar» apareció al ponerlo a escala.",
+ "titulos": [
+  "Las cuatro plantas, en números",
+  "De dónde sale cada cosa",
+  "Lo que falta saber para afinarla"
+ ],
+ "columnas": [
+  "Planos",
+  "Literatura",
+  "Como hoy",
+  "A6"
+ ],
+ "origen": [
+  {
+   "marca": "a6",
+   "titulo": "Qué es el A6 y cómo lo pasé a la maqueta",
+   "texto": "Es el esquema «Contrapropuesta esquemática A6» del 30/nov/2026: zonificación a escala sobre el perímetro Durán-Ballén, no un plano de obra. Solo tuve la imagen (1024 × 727 px). Medí los muros negros por computadora (22,87 píxeles por metro) y las puertas sobre una cuadrícula. Las medidas que rotula el A6 son a ejes de muro, con muros de 0,12 m."
+  },
+  {
+   "marca": "a6",
+   "titulo": "Tres circulaciones que no se cruzan",
+   "texto": "Pública: ascensores → hall de acceso → sala → pasillo público. Privada de médicos: puerta en el hall → pasillo junto a la fachada → puerta trasera de cada consultorio → comedor. Limpia: vestidores → corredor limpio → quirófanos. El paciente que se opera entra por una puerta junto a la recepción."
+  },
+  {
+   "marca": "familia",
+   "titulo": "La ventanilla entre esterilización y sucio/lavado",
+   "texto": "Lo azul del A6 es «una ventanita no completa, como de recepción de banco» (30/nov/2026). En la maqueta es un hueco de 1,10 m de ancho, de 0,90 a 1,50 m de altura, con repisa de acero a los dos lados y un vidrio que deja una ranura abajo. El ancho sale del A6; las alturas, la repisa y el vidrio son míos."
+  },
+  {
+   "marca": "a6_ajuste",
+   "titulo": "Mismo contorno que las otras tres pestañas",
+   "texto": "El A6 y mi trazado del plano del arquitecto no calzan del todo, y mandó el mío para poder comparar. El A6 mide el fondo del piso entre columnas (20,0 m); aquí los cuartos llegan hasta el vidrio (20,35 m). El ala mide aquí 2,80 m por dentro y el A6 la dibuja de unos 3,1 m: los cuatro cuartos del ala quedan de 3,90 m de ancho libre (el A6 rotula 4,30 a ejes) y el taller de JMV, de 2,81 (el A6, 3,17)."
+  },
+  {
+   "marca": "a6_ajuste",
+   "titulo": "Puertas y muros que se corrieron unos centímetros",
+   "texto": "El pasillo privado junto al núcleo va 0,15 m más al este para conservar su ancho libre (1,08 m); Exámenes pierde eso (5,72 m en vez de 5,88 libres). La puerta de pre/post al corredor limpio y la primera de la Expansión se corrieron 0,30 y 0,15 m para no caer sobre una columna."
+  },
+  {
+   "marca": "a6_ajuste",
+   "titulo": "Los muros gruesos de la entrada",
+   "texto": "En las otras tres pestañas dejé como estructura los muros gruesos que flanquean la puerta del plano del arquitecto (supuesto mío). El A6 los da por libres y dibuja ahí una columna. Aquí quedan dos columnas en esa línea; la segunda la puse yo por la retícula del edificio."
+  },
+  {
+   "marca": "a6_mio",
+   "titulo": "Muebles, equipos y butacas",
+   "texto": "El A6 solo dibuja el mostrador de recepción. Todo lo demás es ilustrativo: 14 asientos en la sala, tres sillones y dos camillas en pre/post, los equipos de exámenes, y la Expansión armada como auditorio con 32 butacas (el A6 calcula de 28 a 32)."
+  },
+  {
+   "marca": "a6_mio",
+   "titulo": "Baño del personal y un rincón sin nombre",
+   "texto": "El A6 rotula «Lockers + baño personal» sin dibujar el baño: lo puse en el rincón del cuarto. El A6 deja en blanco un rincón de 0,85 × 1,60 m al final del pasillo de servicio; en la maqueta es macizo."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "El pasillo público junto a las columnas",
+   "texto": "El pasillo mide 1,50 m a ejes (1,39 m libres), pero dos columnas del edificio quedan dentro de él. Con el tamaño de columna que tracé del plano del arquitecto, el paso libre junto a ellas es de 0,76 y 0,83 m. El A6 las dibuja más chicas y le quedan unos 0,90 m: justo la medida que el mismo A6 anota para una silla de ruedas."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "La sala de espera es más chica",
+   "texto": "35,4 m² y 14 asientos, contra 74,7 m² y 28 en el plano del arquitecto. La Expansión de al lado (41,5 m²) tiene dos puertas a la sala y podría servir de espera mientras no sea auditorio."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "Dos puertas",
+   "texto": "La del taller de JMV cae junto a una columna y queda de 0,75 m. La del baño para personas con discapacidad abre hacia adentro de un cuarto de 1,58 m de ancho; lo habitual es que abra hacia afuera (criterio general: no revisé la norma ecuatoriana)."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "Dónde queda el norte",
+   "texto": "El A6 pone el norte a la izquierda del plano (tomado del mapa del promotor) y pide confirmarlo. En las otras tres pestañas llamé «norte» al lado de arriba; si el A6 tiene razón, ese lado es el este (sol de la mañana, parqueos) y mis rótulos de orientación están mal. La maqueta no cambia: solo los nombres."
+  }
+ ],
+ "preguntas": [
+  "¿Los muros gruesos de la entrada son estructura o tabiques? De eso depende que quepan la recepción y la Expansión.",
+  "El tamaño real de las columnas de adentro: con eso se sabe cuánto paso libre queda en el pasillo público.",
+  "La ventanilla de esterilización: ¿a qué altura y de qué ancho la quieren? ¿Con vidrio corredizo o abierta?",
+  "¿Cuántos puestos hacen falta en pre y post operatorio? Puse tres sillones y dos camillas.",
+  "La Expansión: ¿se amuebla como auditorio o se deja vacía por ahora?",
+  "El norte del edificio (lo pide confirmar el mismo A6)."
+ ],
+ "comparacion": [
+  {
+   "que": "Consultorios",
+   "celdas": [
+    "5",
+    "5",
+    "3",
+    "5 + ojo seco"
+   ]
+  },
+  {
+   "que": "Consultorios, suma de áreas",
+   "celdas": [
+    "73,8 m²",
+    "75,6 m²",
+    "58,2 m²",
+    "71,8 m²"
+   ]
+  },
+  {
+   "que": "Sala de espera y recepción",
+   "celdas": [
+    "74,7 m²",
+    "103,4 m²",
+    "58,1 m²",
+    "35,4 m²"
+   ]
+  },
+  {
+   "que": "Asientos de espera",
+   "celdas": [
+    "28",
+    "29",
+    "21",
+    "14"
+   ]
+  },
+  {
+   "que": "De la puerta al mostrador de recepción",
+   "celdas": [
+    "6 m",
+    "4 m",
+    "5 m",
+    "3 m"
+   ]
+  },
+  {
+   "que": "De la recepción a un consultorio, en promedio",
+   "celdas": [
+    "18 m",
+    "8 m",
+    "16 m",
+    "21 m"
+   ]
+  },
+  {
+   "que": "De la recepción al consultorio más lejano",
+   "celdas": [
+    "22 m",
+    "11 m",
+    "20 m",
+    "28 m"
+   ]
+  },
+  {
+   "que": "Vueltas en ese camino",
+   "celdas": [
+    "3",
+    "2",
+    "3",
+    "3"
+   ]
+  },
+  {
+   "que": "De un consultorio a exámenes, en promedio",
+   "celdas": [
+    "23 m",
+    "13 m",
+    "11 m",
+    "17 m"
+   ]
+  },
+  {
+   "que": "Puertas de consultorio que se ven desde algún asiento",
+   "celdas": [
+    "0 de 5",
+    "5 de 5",
+    "0 de 3",
+    "2 de 5"
+   ]
+  },
+  {
+   "que": "De la recepción al puesto de preparación de cirugía",
+   "celdas": [
+    "7 m",
+    "17 m",
+    "6 m",
+    "10 m"
+   ]
+  },
+  {
+   "que": "De ese puesto al quirófano más lejano",
+   "celdas": [
+    "17 m",
+    "22 m",
+    "19 m",
+    "7 m"
+   ]
+  },
+  {
+   "que": "Exámenes",
+   "celdas": [
+    "22,6 m²",
+    "27,8 m²",
+    "30,4 m²",
+    "26,9 m²"
+   ]
+  },
+  {
+   "que": "Quirófano 1 · Quirófano 2",
+   "celdas": [
+    "22,6 · 23,5 m²",
+    "25,7 · 26,7 m²",
+    "23,5 · 24,3 m²",
+    "23,1 · 18,6 m²"
+   ]
+  },
+  {
+   "que": "Metros sin uso asignado",
+   "celdas": [
+    "0",
+    "0",
+    "27,8 m²",
+    "41,5 m² (expansión)"
+   ]
+  }
+ ],
+ "metodo": "Distancias: camino más corto a pie sobre cada planta, medido por computadora; el paciente solo usa las puertas del público. Áreas: las del modelo, entre caras de muro (por eso son algo menores que las del A6, que mide a ejes). Circulación del A6 (pasillos, hall y lavado): 144,7 m² en la maqueta; el A6 dice 149 m²."
+}

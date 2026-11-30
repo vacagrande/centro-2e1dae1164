@@ -21,7 +21,8 @@ export class Mapa {
     // muebles grandes: no se camina a través de ellos
     const grandes = new Set(["recepcion", "mueble_bajo", "mueble_alto", "librero", "mostrador_l", "vitrina_optica", "cocineta", "refrigerador",
       "lockers", "cajonera", "estanteria", "meson_lab", "banco_trabajo", "lavabo_triple", "lavabo_doble", "lavamanos_qx", "camilla", "mesa_qx",
-      "escritorio", "mesa_comedor", "mesa_optica", "banca", "sofa", "mesa_acero", "mesa_redonda", "secreter", "tope"]);
+      "escritorio", "mesa_comedor", "mesa_optica", "banca", "sofa", "mesa_acero", "mesa_redonda", "secreter", "tope",
+      "autoclave", "contenedor", "rack", "equipo_aa"]);
     for (const m of d.muebles) {
       if (!grandes.has(m.tipo)) continue;
       let [w, f] = d.huellas[m.tipo] || [0.5, 0.5];

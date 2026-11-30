@@ -41,7 +41,7 @@ const VERSIONES = {
       ["12-pasillo-personal", "Pasillo del personal"], ["13-estar-medico", "Estar médico"]],
   },
   c: {
-    nombre: "Como hoy", dir: "modelo_c", img: "img_c", resumen: "Como el centro de hoy · 41,5 × 20,9 m",
+    nombre: "Como hoy", dir: "modelo_c", img: "img_c", notas: "actual.json", resumen: "Como el centro de hoy · 41,5 × 20,9 m",
     imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-noreste", "Maqueta desde el noreste"],
       ["03-sala", "Sala de espera, con la recepción al fondo"], ["04-recepcion", "Recepción y vidrio de administración"],
       ["20-desde-el-mostrador", "Desde el mostrador: el cuarto de enfrente"],
@@ -53,6 +53,20 @@ const VERSIONES = {
       ["15-estar", "Estar del personal"], ["16-puerta-negra", "Vestíbulo de cirugía y puerta de vidrio negro"],
       ["17-pasillo-quirofanos", "Detrás de la puerta negra"], ["18-quirofano", "Quirófano 2"],
       ["21-cuarto-de-preparacion", "Cuarto de preparación, enfrente de la recepción"], ["19-recuperacion", "Recuperación"]],
+  },
+  d: {
+    nombre: "Contrapropuesta A6", dir: "modelo_d", img: "img_d", notas: "a6.json", resumen: "Esquema A6 a escala · mismo contorno, 41,5 × 20,9 m",
+    imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-otra-esquina", "Maqueta desde la otra esquina"],
+      ["03-llegada", "Llegada: hall de acceso, con la recepción al fondo"], ["04-sala", "Recepción y sala de espera"],
+      ["05-sala-abierta", "La sala, abierta al pasillo público"], ["06-pasillo-publico", "Pasillo público"],
+      ["07-consultorio", "Consultorio 3 · JMV, desde la puerta del médico"], ["08-pasillo-medicos", "Pasillo privado de médicos"],
+      ["09-examenes", "Exámenes preliminares, especiales y laboratorio"], ["10-ojo-seco", "Ojo seco y procedimientos"],
+      ["11-pre-post", "Pre y post operatorio"], ["12-corredor-limpio", "Corredor limpio"], ["13-quirofano", "Quirófano 1"],
+      ["14-esterilizacion", "Esterilización, con la ventanilla de paso"], ["15-ventanilla", "La ventanilla, de cerca"],
+      ["16-sucio", "Sucio y lavado: el otro lado de la ventanilla"], ["17-vestidor", "Vestidor médico"],
+      ["18-comedor", "Comedor de médicos"], ["19-administracion", "Administración y caja"],
+      ["20-expansion", "Expansión, armada como auditorio"], ["21-optica", "Óptica"], ["22-taller", "Taller y bodega · JMV"],
+      ["23-pasillo-fondo", "Pasillo público, desde el fondo"]],
   },
   // [/quitar-si-solo]
 };
@@ -76,6 +90,9 @@ const MARCA = { plano: ["Dibujado en el plano", "plano"], mixto: ["Parte del pla
 // planta «Como hoy»: de dónde sale cada cosa
 Object.assign(MARCA, { video: ["Así se ve en el video de hoy", "plano"], ajuste: ["Como hoy, ajustado a la silueta nueva", "mixto"],
   supuesto: ["Supuesto: el video no lo muestra", "mio"], familia: ["Lo dijo la familia", "estudio"] });
+// planta «Contrapropuesta A6»: qué viene del esquema, qué se ajustó y qué conviene revisar
+Object.assign(MARCA, { a6: ["Así está en el esquema A6", "plano"], a6_ajuste: ["Del A6, ajustado al contorno", "mixto"],
+  a6_mio: ["No está en el A6: lo puse yo", "mio"], revisar: ["Para revisar", "revisar"] });
 // [/quitar-si-solo]
 const FUERZA = { guia: ["Guía o norma", "guia"], estudio: ["Estudio publicado", "estudio"], criterio: ["Criterio propio", "mio"] };
 // [quitar-si-solo]
@@ -205,7 +222,7 @@ async function cargarVersion(id) {
   avance(2, `Cargando «${cfg.nombre}»…`);
   const [tabla, datos, paseo, literatura, actual] = await Promise.all([leerJson(`${dir}/materiales.json`), leerJson(`${dir}/planta.json`),
     leerJson(`${dir}/paseo.json`).catch(() => null), id === "b" ? leerJson(`${dir}/literatura.json`).catch(() => null) : null,
-    id === "c" ? leerJson(`${dir}/actual.json`).catch(() => null) : null]);
+    cfg.notas ? leerJson(`${dir}/${cfg.notas}`).catch(() => null) : null]);
   const basura = [], lm = {};
   const faltan = [...new Set(Object.values(tabla.materiales).map((m) => m.mapa).filter(Boolean))].filter((f) => !texBase.has(f));
   let hechas = 0;
@@ -313,7 +330,8 @@ function crearEtiquetas() {
     const a = v.datos.ambientes.find((x) => x.id === id);
     if (!a) continue;
     const r = a.rects[0], b = document.createElement("button");
-    b.className = "etiqueta"; b.textContent = a.nombre.replace(" · JMV", "");
+    const corto = v.datos.ui && v.datos.ui.cortos && v.datos.ui.cortos[id];        // nombre corto para la maqueta, si la planta lo trae
+    b.className = "etiqueta"; b.textContent = corto || a.nombre.replace(" · JMV", "");
     b.onclick = () => irA((r[0] + r[2]) / 2, (r[1] + r[3]) / 2);
     capa.append(b);
     etiquetas.push({ el: b, p: new THREE.Vector3((r[0] + r[2]) / 2, 2.9, (r[1] + r[3]) / 2) });
@@ -599,9 +617,10 @@ $("modo-caminar").onclick = () => ponerModo("caminar");
 $("modo-paseo").onclick = () => ponerModo("paseo");
 let versionInicial = () => SOLO || "a";
 // [quitar-si-solo]
-// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual), para poder mandar el enlace de cualquiera
-const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual" };
-const plantaDelEnlace = () => ({ "#literatura": "b", "#b": "b", "#planos": "a", "#actual": "c", "#hoy": "c", "#c": "c" })[location.hash];
+// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual, #a6), para poder mandar el enlace de cualquiera
+const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual", d: "a6" };
+const plantaDelEnlace = () => ({ "#literatura": "b", "#b": "b", "#planos": "a", "#actual": "c", "#hoy": "c", "#c": "c",
+  "#a6": "d", "#contrapropuesta": "d", "#d": "d" })[location.hash];
 versionInicial = () => plantaDelEnlace() || "a";
 function elegirVersion(id) {
   ponerVersion(id);
@@ -610,6 +629,7 @@ function elegirVersion(id) {
 $("ver-a").onclick = () => elegirVersion("a");
 $("ver-b").onclick = () => elegirVersion("b");
 $("ver-c").onclick = () => elegirVersion("c");
+$("ver-d").onclick = () => elegirVersion("d");
 addEventListener("hashchange", () => { const id = plantaDelEnlace(); if (id) ponerVersion(id); });
 // [/quitar-si-solo]
 $("plano-tam").onclick = () => $("plano-tarjeta").classList.toggle("grande");
@@ -714,27 +734,30 @@ function armarFuentes() {
   sec4.append(ul);
   cuerpo.append(sec1, sec2, sec3, sec4);
 }
-// ── panel «Notas» de la planta «Como hoy»: números de las tres plantas, de dónde sale cada cosa y qué falta confirmar
+// ── panel «Notas» de «Como hoy» y de «Contrapropuesta A6»: las plantas en números, de dónde sale cada cosa y qué falta
+//    confirmar. El archivo de notas de cada planta puede traer sus propios títulos y columnas (el de «Como hoy» no los trae).
 function armarNotas() {
   const N = v.actual, cuerpo = $("fue-cuerpo");
   cuerpo.replaceChildren();
-  cuerpo.append(crear("p", "fue-entrada", "La distribución del centro de hoy, tal como se ve en el video del 28/nov/2026, girada un cuarto de vuelta "
+  cuerpo.append(crear("p", "fue-entrada", N.entrada || "La distribución del centro de hoy, tal como se ve en el video del 28/nov/2026, girada un cuarto de vuelta "
     + "—sin espejarla— para que quepa en la silueta del local nuevo. Cada cosa dice de dónde sale: del video, del video con ajustes, "
     + "o es un supuesto porque el video no lo muestra."));
+  const titulos = N.titulos || ["Las tres plantas, en números", "De dónde sale cada cosa", "Lo que falta saber para afinarla"];
+  const columnas = N.columnas || ["Planos", "Literatura", "Como hoy"];
   const sec1 = crear("section", "fue-seccion");
-  sec1.append(crear("h3", "", "Las tres plantas, en números"));
-  const tabla = crear("table", "fue-tabla tres"), cab = crear("tr");
-  cab.append(crear("th", "", ""), crear("th", "", "Planos"), crear("th", "", "Literatura"), crear("th", "", "Como hoy"));
+  sec1.append(crear("h3", "", titulos[0]));
+  const tabla = crear("table", "fue-tabla " + (columnas.length > 3 ? "tres cuatro" : "tres")), cab = crear("tr");
+  cab.append(crear("th", "", ""), ...columnas.map((c) => crear("th", "", c)));
   tabla.append(cab);
   for (const f of N.comparacion) {
-    const tr = crear("tr");
-    tr.append(crear("td", "", f.que), crear("td", "", f.a), crear("td", "", f.b), crear("td", "fue-b", f.c));
+    const tr = crear("tr"), celdas = f.celdas || [f.a, f.b, f.c];
+    tr.append(crear("td", "", f.que), ...celdas.map((t, i) => crear("td", i === celdas.length - 1 ? "fue-b" : "", t)));
     tabla.append(tr);
   }
   const caja = crear("div", "fue-tabla-caja"); caja.append(tabla);
   sec1.append(caja, crear("p", "fue-nota", N.metodo));
   const sec2 = crear("section", "fue-seccion");
-  sec2.append(crear("h3", "", "De dónde sale cada cosa"));
+  sec2.append(crear("h3", "", titulos[1]));
   const lista = crear("div", "fue-decisiones");
   for (const d of N.origen) {
     const art = crear("article", "fue-decision");
@@ -746,7 +769,7 @@ function armarNotas() {
   }
   sec2.append(lista);
   const sec3 = crear("section", "fue-seccion");
-  sec3.append(crear("h3", "", "Lo que falta saber para afinarla"));
+  sec3.append(crear("h3", "", titulos[2]));
   const ul = crear("ul", "fue-limites");
   for (const t of N.preguntas) ul.append(crear("li", "", t));
   sec3.append(ul);
@@ -755,7 +778,7 @@ function armarNotas() {
 $("btn-fuentes").onclick = () => {
   if (v.actual) armarNotas(); else armarFuentes();
   $("fue-rotulo").textContent = v.cfg.nombre;
-  $("fue-titulo").textContent = v.actual ? "El centro de hoy, en el local nuevo" : "En qué se apoya esta distribución";
+  $("fue-titulo").textContent = v.actual ? (v.actual.titulo || "El centro de hoy, en el local nuevo") : "En qué se apoya esta distribución";
   $("fuentes").hidden = false; estado.panel = true; $("lista").hidden = true; $("fuentes").scrollTop = 0; $("fue-cerrar").focus();
 };
 $("fue-cerrar").onclick = cerrarPaneles;

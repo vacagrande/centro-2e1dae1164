@@ -1,0 +1,2997 @@
+{
+ "inicio": [
+  5.5,
+  10.45
+ ],
+ "paradas": [
+  {
+   "amb": "hall",
+   "i": 41,
+   "nombre": "Hall de ascensores",
+   "x": 9.3,
+   "y": 10.45,
+   "llegada": 0.073,
+   "texto": "Se llega por los ascensores. La entrada del centro queda centrada en el eje de este pasillo: al fondo se ve el mostrador de recepción.",
+   "camino": [
+    [
+     5.5,
+     10.45
+    ],
+    [
+     6.08,
+     10.41
+    ],
+    [
+     7.2,
+     10.4
+    ],
+    [
+     8.72,
+     10.41
+    ],
+    [
+     9.3,
+     10.45
+    ]
+   ],
+   "largo": 3.8,
+   "giro": -6.283,
+   "seg": 7.4,
+   "marca": "a6"
+  },
+  {
+   "amb": "acceso",
+   "i": 0,
+   "nombre": "Hall de acceso",
+   "x": 11.8,
+   "y": 10.45,
+   "llegada": 0.073,
+   "texto": "Hall de acceso, 2,80 × 6,00 m. De frente, la puerta de vidrio de la sala; a la derecha, la Óptica; a la izquierda, la puerta privada de los médicos, que entran sin cruzar la sala de espera.",
+   "camino": [
+    [
+     9.3,
+     10.45
+    ],
+    [
+     9.88,
+     10.41
+    ],
+    [
+     10.5,
+     10.4
+    ],
+    [
+     11.22,
+     10.41
+    ],
+    [
+     11.8,
+     10.45
+    ]
+   ],
+   "largo": 2.5,
+   "mira": [
+    17.3,
+    10.47
+   ],
+   "giro": 0.0,
+   "seg": 5,
+   "marca": "a6"
+  },
+  {
+   "amb": "sala",
+   "i": 1,
+   "nombre": "Recepción y sala de espera",
+   "x": 14.35,
+   "y": 10.45,
+   "llegada": 0.079,
+   "texto": "Recepción y sala de espera, 6 × 6 m. El mostrador es lo único que el A6 dibuja aquí; las bancas son mías y caben 14 asientos. Detrás del mostrador, a la izquierda, la oficina de Natalia; a la derecha, la puerta del paciente que se opera.",
+   "camino": [
+    [
+     11.8,
+     10.45
+    ],
+    [
+     12.38,
+     10.41
+    ],
+    [
+     13.1,
+     10.4
+    ],
+    [
+     13.81,
+     10.41
+    ],
+    [
+     14.35,
+     10.45
+    ]
+   ],
+   "largo": 2.6,
+   "mira": [
+    17.3,
+    10.47
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "a6"
+  },
+  {
+   "amb": "sala",
+   "i": 1,
+   "nombre": "La sala, abierta al pasillo",
+   "x": 16.9,
+   "y": 7.05,
+   "llegada": 0.354,
+   "texto": "La sala no tiene pared hacia el pasillo público: desde las bancas se ven las puertas de los consultorios. A la izquierda queda la entrada de exámenes.",
+   "camino": [
+    [
+     14.35,
+     10.45
+    ],
+    [
+     14.12,
+     10.02
+    ],
+    [
+     13.95,
+     9.58
+    ],
+    [
+     13.85,
+     9.1
+    ],
+    [
+     13.84,
+     8.7
+    ],
+    [
+     13.9,
+     8.2
+    ],
+    [
+     14.05,
+     7.7
+    ],
+    [
+     14.1,
+     7.6
+    ],
+    [
+     14.11,
+     7.5
+    ],
+    [
+     14.2,
+     7.21
+    ],
+    [
+     14.35,
+     6.86
+    ],
+    [
+     14.54,
+     6.55
+    ],
+    [
+     14.92,
+     6.5
+    ],
+    [
+     15.3,
+     6.54
+    ],
+    [
+     16.32,
+     6.84
+    ],
+    [
+     16.9,
+     7.05
+    ]
+   ],
+   "largo": 6.6,
+   "mira": [
+    14.6,
+    11.6
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "a6"
+  },
+  {
+   "amb": "examenes",
+   "i": 4,
+   "nombre": "Exámenes preliminares, especiales y laboratorio",
+   "x": 12.7,
+   "y": 4.7,
+   "llegada": -1.75,
+   "texto": "Exámenes preliminares, especiales y laboratorio en un solo cuarto de 6,00 × 4,30 m. El paciente entra por esta puerta, junto a la sala; el personal, por la del pasillo privado. Los equipos y su orden son míos.",
+   "camino": [
+    [
+     16.9,
+     7.05
+    ],
+    [
+     16.32,
+     6.92
+    ],
+    [
+     15.5,
+     6.61
+    ],
+    [
+     15.1,
+     6.49
+    ],
+    [
+     14.7,
+     6.45
+    ],
+    [
+     13.9,
+     6.43
+    ],
+    [
+     13.61,
+     6.37
+    ],
+    [
+     13.43,
+     6.29
+    ],
+    [
+     13.19,
+     6.11
+    ],
+    [
+     13.06,
+     5.96
+    ],
+    [
+     12.96,
+     5.78
+    ],
+    [
+     12.83,
+     5.43
+    ],
+    [
+     12.7,
+     4.7
+    ]
+   ],
+   "largo": 5.4,
+   "giro": 6.283,
+   "seg": 7.0,
+   "marca": "mio"
+  },
+  {
+   "amb": "pasillo_publico",
+   "i": 2,
+   "nombre": "Pasillo público",
+   "x": 20.2,
+   "y": 6.72,
+   "llegada": 0.017,
+   "texto": "Pasillo público de 1,50 m a ejes: consultorios a la izquierda; administración, baños y vestidores a la derecha. Dos columnas del edificio quedan dentro del pasillo: con el tamaño que tracé del plano del arquitecto, junto a ellas el paso libre baja a unos 0,8 m (el A6 las dibuja más chicas y le quedan 0,9 m). Conviene revisarlo.",
+   "camino": [
+    [
+     12.7,
+     4.7
+    ],
+    [
+     12.76,
+     5.35
+    ],
+    [
+     12.83,
+     5.61
+    ],
+    [
+     12.94,
+     5.87
+    ],
+    [
+     13.12,
+     6.11
+    ],
+    [
+     13.26,
+     6.24
+    ],
+    [
+     13.43,
+     6.33
+    ],
+    [
+     13.61,
+     6.4
+    ],
+    [
+     14.0,
+     6.46
+    ],
+    [
+     14.7,
+     6.45
+    ],
+    [
+     15.0,
+     6.47
+    ],
+    [
+     16.1,
+     6.73
+    ],
+    [
+     16.6,
+     6.79
+    ],
+    [
+     17.8,
+     6.79
+    ],
+    [
+     19.38,
+     6.71
+    ],
+    [
+     20.2,
+     6.72
+    ]
+   ],
+   "largo": 8.7,
+   "mira": [
+    37.5,
+    6.72
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "revisar"
+  },
+  {
+   "amb": "ojo_seco",
+   "i": 5,
+   "nombre": "Ojo seco y procedimientos",
+   "x": 19.4,
+   "y": 4.9,
+   "llegada": -0.732,
+   "texto": "Ojo seco y procedimientos, 3,20 × 4,30 m. Como todos los cuartos de esta fila, tiene dos puertas: la del paciente al pasillo público y la del médico al pasillo privado.",
+   "camino": [
+    [
+     20.2,
+     6.72
+    ],
+    [
+     19.62,
+     6.68
+    ],
+    [
+     19.22,
+     6.58
+    ],
+    [
+     19.07,
+     6.49
+    ],
+    [
+     18.93,
+     6.38
+    ],
+    [
+     18.79,
+     6.16
+    ],
+    [
+     18.75,
+     5.89
+    ],
+    [
+     18.78,
+     5.71
+    ],
+    [
+     18.84,
+     5.54
+    ],
+    [
+     18.92,
+     5.39
+    ],
+    [
+     19.07,
+     5.19
+    ],
+    [
+     19.4,
+     4.9
+    ]
+   ],
+   "largo": 3.1,
+   "giro": 6.283,
+   "seg": 5.4,
+   "marca": "mio"
+  },
+  {
+   "amb": "c1",
+   "i": 6,
+   "nombre": "Consultorio 1",
+   "x": 22.2,
+   "y": 4.9,
+   "llegada": -0.892,
+   "texto": "Consultorio 1, 3,40 × 4,30 m. Sin ventana: el pasillo de los médicos queda entre los consultorios y la fachada.",
+   "camino": [
+    [
+     19.4,
+     4.9
+    ],
+    [
+     19.07,
+     5.2
+    ],
+    [
+     18.92,
+     5.41
+    ],
+    [
+     18.84,
+     5.55
+    ],
+    [
+     18.78,
+     5.72
+    ],
+    [
+     18.75,
+     5.9
+    ],
+    [
+     18.79,
+     6.16
+    ],
+    [
+     18.93,
+     6.38
+    ],
+    [
+     19.07,
+     6.49
+    ],
+    [
+     19.23,
+     6.58
+    ],
+    [
+     19.6,
+     6.67
+    ],
+    [
+     20.0,
+     6.69
+    ],
+    [
+     20.4,
+     6.68
+    ],
+    [
+     20.69,
+     6.63
+    ],
+    [
+     20.97,
+     6.54
+    ],
+    [
+     21.21,
+     6.38
+    ],
+    [
+     21.41,
+     6.16
+    ],
+    [
+     21.91,
+     5.26
+    ],
+    [
+     22.2,
+     4.9
+    ]
+   ],
+   "largo": 6.0,
+   "giro": 6.283,
+   "seg": 5.5,
+   "marca": "mio"
+  },
+  {
+   "amb": "c3",
+   "i": 8,
+   "nombre": "Consultorio 3 · JMV",
+   "x": 29.1,
+   "y": 4.9,
+   "llegada": -0.856,
+   "texto": "Consultorio 3, el primero de los tres de JMV (3,50 × 4,30 m). Los consultorios 4 y 5 son iguales; el 5 es un poco más ancho (3,93 m).",
+   "camino": [
+    [
+     22.2,
+     4.9
+    ],
+    [
+     21.89,
+     5.3
+    ],
+    [
+     21.77,
+     5.55
+    ],
+    [
+     21.72,
+     5.81
+    ],
+    [
+     21.75,
+     6.07
+    ],
+    [
+     21.82,
+     6.23
+    ],
+    [
+     21.93,
+     6.38
+    ],
+    [
+     22.15,
+     6.53
+    ],
+    [
+     22.32,
+     6.59
+    ],
+    [
+     22.6,
+     6.63
+    ],
+    [
+     23.8,
+     6.53
+    ],
+    [
+     24.2,
+     6.56
+    ],
+    [
+     25.2,
+     6.68
+    ],
+    [
+     26.2,
+     6.7
+    ],
+    [
+     27.0,
+     6.7
+    ],
+    [
+     27.4,
+     6.67
+    ],
+    [
+     27.68,
+     6.61
+    ],
+    [
+     27.94,
+     6.49
+    ],
+    [
+     28.08,
+     6.38
+    ],
+    [
+     28.21,
+     6.24
+    ],
+    [
+     28.64,
+     5.48
+    ],
+    [
+     28.79,
+     5.26
+    ],
+    [
+     29.1,
+     4.9
+    ]
+   ],
+   "largo": 9.8,
+   "giro": 6.283,
+   "seg": 5.6,
+   "marca": "mio"
+  },
+  {
+   "amb": "c5",
+   "i": 10,
+   "nombre": "Consultorio 5 · JMV",
+   "x": 36.5,
+   "y": 4.9,
+   "llegada": -0.46,
+   "texto": "Consultorio 5 · JMV, al fondo del pasillo, junto al taller.",
+   "camino": [
+    [
+     29.1,
+     4.9
+    ],
+    [
+     28.79,
+     5.26
+    ],
+    [
+     28.62,
+     5.55
+    ],
+    [
+     28.57,
+     5.72
+    ],
+    [
+     28.55,
+     5.9
+    ],
+    [
+     28.57,
+     6.07
+    ],
+    [
+     28.63,
+     6.24
+    ],
+    [
+     28.79,
+     6.44
+    ],
+    [
+     28.95,
+     6.54
+    ],
+    [
+     29.12,
+     6.61
+    ],
+    [
+     29.5,
+     6.68
+    ],
+    [
+     30.2,
+     6.7
+    ],
+    [
+     31.2,
+     6.67
+    ],
+    [
+     32.2,
+     6.48
+    ],
+    [
+     32.6,
+     6.44
+    ],
+    [
+     33.0,
+     6.47
+    ],
+    [
+     33.8,
+     6.63
+    ],
+    [
+     34.1,
+     6.66
+    ],
+    [
+     34.4,
+     6.66
+    ],
+    [
+     34.68,
+     6.61
+    ],
+    [
+     34.94,
+     6.49
+    ],
+    [
+     35.15,
+     6.31
+    ],
+    [
+     35.27,
+     6.16
+    ],
+    [
+     35.64,
+     5.55
+    ],
+    [
+     35.89,
+     5.27
+    ],
+    [
+     36.15,
+     5.07
+    ],
+    [
+     36.5,
+     4.9
+    ]
+   ],
+   "largo": 10.3,
+   "giro": 6.283,
+   "seg": 5.8,
+   "marca": "mio"
+  },
+  {
+   "amb": "taller",
+   "i": 11,
+   "nombre": "Taller y bodega · JMV",
+   "x": 39.7,
+   "y": 5.9,
+   "llegada": -0.492,
+   "texto": "Taller y bodega de JMV, en la punta del ala, con ventanas en dos lados. Se entra por el final del pasillo público; la puerta queda junto a una columna y mide 0,75 m.",
+   "camino": [
+    [
+     36.5,
+     4.9
+    ],
+    [
+     36.15,
+     5.04
+    ],
+    [
+     35.89,
+     5.23
+    ],
+    [
+     35.67,
+     5.53
+    ],
+    [
+     35.57,
+     5.8
+    ],
+    [
+     35.57,
+     6.07
+    ],
+    [
+     35.67,
+     6.31
+    ],
+    [
+     35.87,
+     6.49
+    ],
+    [
+     36.12,
+     6.61
+    ],
+    [
+     36.4,
+     6.67
+    ],
+    [
+     36.7,
+     6.68
+    ],
+    [
+     37.0,
+     6.66
+    ],
+    [
+     37.4,
+     6.6
+    ],
+    [
+     38.88,
+     6.28
+    ],
+    [
+     39.3,
+     6.11
+    ],
+    [
+     39.7,
+     5.9
+    ]
+   ],
+   "largo": 6.1,
+   "giro": -6.283,
+   "seg": 5.6,
+   "marca": "mio"
+  },
+  {
+   "amb": "administracion",
+   "i": 14,
+   "nombre": "Administración y caja",
+   "x": 25.5,
+   "y": 8.4,
+   "llegada": 0.896,
+   "texto": "Administración y caja, 4,70 × 3,10 m, con puerta al pasillo público y otra, por dentro, a la oficina de Natalia.",
+   "camino": [
+    [
+     39.7,
+     5.9
+    ],
+    [
+     39.12,
+     6.19
+    ],
+    [
+     38.69,
+     6.33
+    ],
+    [
+     37.3,
+     6.62
+    ],
+    [
+     36.7,
+     6.69
+    ],
+    [
+     34.3,
+     6.69
+    ],
+    [
+     33.8,
+     6.63
+    ],
+    [
+     33.0,
+     6.47
+    ],
+    [
+     32.6,
+     6.44
+    ],
+    [
+     32.2,
+     6.48
+    ],
+    [
+     31.3,
+     6.65
+    ],
+    [
+     30.9,
+     6.69
+    ],
+    [
+     26.4,
+     6.7
+    ],
+    [
+     25.81,
+     6.75
+    ],
+    [
+     25.53,
+     6.82
+    ],
+    [
+     25.29,
+     6.96
+    ],
+    [
+     25.13,
+     7.16
+    ],
+    [
+     25.05,
+     7.41
+    ],
+    [
+     25.05,
+     7.59
+    ],
+    [
+     25.1,
+     7.82
+    ],
+    [
+     25.22,
+     8.04
+    ],
+    [
+     25.5,
+     8.4
+    ]
+   ],
+   "largo": 16.3,
+   "giro": -6.283,
+   "seg": 5.5,
+   "marca": "mio"
+  },
+  {
+   "amb": "natalia",
+   "i": 13,
+   "nombre": "Natalia",
+   "x": 19.7,
+   "y": 8.8,
+   "llegada": 0.053,
+   "texto": "Natalia, 3,40 × 3,10 m. Su puerta da a la sala, justo detrás de la recepción.",
+   "camino": [
+    [
+     25.5,
+     8.4
+    ],
+    [
+     25.21,
+     8.04
+    ],
+    [
+     25.08,
+     7.82
+    ],
+    [
+     24.82,
+     7.31
+    ],
+    [
+     24.65,
+     7.05
+    ],
+    [
+     24.44,
+     6.82
+    ],
+    [
+     24.1,
+     6.6
+    ],
+    [
+     23.7,
+     6.55
+    ],
+    [
+     23.5,
+     6.55
+    ],
+    [
+     22.2,
+     6.69
+    ],
+    [
+     19.7,
+     6.71
+    ],
+    [
+     19.21,
+     6.79
+    ],
+    [
+     18.93,
+     6.91
+    ],
+    [
+     18.77,
+     7.02
+    ],
+    [
+     18.56,
+     7.25
+    ],
+    [
+     18.47,
+     7.42
+    ],
+    [
+     18.41,
+     7.61
+    ],
+    [
+     18.39,
+     7.8
+    ],
+    [
+     18.41,
+     7.99
+    ],
+    [
+     18.47,
+     8.17
+    ],
+    [
+     18.56,
+     8.33
+    ],
+    [
+     18.76,
+     8.54
+    ],
+    [
+     18.91,
+     8.64
+    ],
+    [
+     19.13,
+     8.73
+    ],
+    [
+     19.34,
+     8.78
+    ],
+    [
+     19.7,
+     8.8
+    ]
+   ],
+   "largo": 10.5,
+   "giro": -6.283,
+   "seg": 5.1,
+   "marca": "mio"
+  },
+  {
+   "amb": "bano_disc",
+   "i": 16,
+   "nombre": "Baño disc.",
+   "x": 29.7,
+   "y": 8.4,
+   "llegada": 1.541,
+   "texto": "Dos baños para pacientes sobre el pasillo público; este es el de personas con discapacidad (1,70 × 3,10 m).",
+   "camino": [
+    [
+     19.7,
+     8.8
+    ],
+    [
+     19.31,
+     8.77
+    ],
+    [
+     19.13,
+     8.73
+    ],
+    [
+     18.91,
+     8.64
+    ],
+    [
+     18.76,
+     8.54
+    ],
+    [
+     18.62,
+     8.41
+    ],
+    [
+     18.47,
+     8.17
+    ],
+    [
+     18.41,
+     7.99
+    ],
+    [
+     18.39,
+     7.8
+    ],
+    [
+     18.43,
+     7.51
+    ],
+    [
+     18.51,
+     7.33
+    ],
+    [
+     18.62,
+     7.17
+    ],
+    [
+     18.77,
+     7.02
+    ],
+    [
+     18.93,
+     6.91
+    ],
+    [
+     19.21,
+     6.79
+    ],
+    [
+     19.6,
+     6.72
+    ],
+    [
+     22.2,
+     6.69
+    ],
+    [
+     23.6,
+     6.54
+    ],
+    [
+     24.1,
+     6.55
+    ],
+    [
+     25.3,
+     6.69
+    ],
+    [
+     28.3,
+     6.7
+    ],
+    [
+     28.7,
+     6.73
+    ],
+    [
+     28.98,
+     6.79
+    ],
+    [
+     29.23,
+     6.91
+    ],
+    [
+     29.38,
+     7.02
+    ],
+    [
+     29.49,
+     7.16
+    ],
+    [
+     29.58,
+     7.33
+    ],
+    [
+     29.63,
+     7.5
+    ],
+    [
+     29.68,
+     7.75
+    ],
+    [
+     29.7,
+     8.4
+    ]
+   ],
+   "largo": 15.0,
+   "giro": 6.283,
+   "seg": 4.5,
+   "marca": "a6"
+  },
+  {
+   "amb": "expansion",
+   "i": 40,
+   "nombre": "Expansión (¿auditorio?)",
+   "x": 13.75,
+   "y": 14.35,
+   "llegada": 1.858,
+   "texto": "La «expansión» del A6: 6 × 7 m, sin columnas adentro. Aquí está armada como auditorio, con 32 butacas (el A6 calcula entre 28 y 32), pantalla y atril. Tiene dos puertas a la sala; esta es la que queda junto a la entrada.",
+   "camino": [
+    [
+     29.7,
+     8.4
+    ],
+    [
+     29.67,
+     7.67
+    ],
+    [
+     29.61,
+     7.41
+    ],
+    [
+     29.49,
+     7.16
+    ],
+    [
+     29.31,
+     6.96
+    ],
+    [
+     29.15,
+     6.86
+    ],
+    [
+     28.98,
+     6.79
+    ],
+    [
+     28.7,
+     6.73
+    ],
+    [
+     28.2,
+     6.7
+    ],
+    [
+     25.3,
+     6.69
+    ],
+    [
+     24.1,
+     6.56
+    ],
+    [
+     23.7,
+     6.54
+    ],
+    [
+     22.2,
+     6.69
+    ],
+    [
+     19.4,
+     6.71
+    ],
+    [
+     17.9,
+     6.79
+    ],
+    [
+     16.9,
+     6.8
+    ],
+    [
+     16.2,
+     6.75
+    ],
+    [
+     15.4,
+     6.56
+    ],
+    [
+     15.11,
+     6.51
+    ],
+    [
+     14.92,
+     6.5
+    ],
+    [
+     14.54,
+     6.55
+    ],
+    [
+     14.5,
+     6.64
+    ],
+    [
+     14.38,
+     6.77
+    ],
+    [
+     14.24,
+     7.12
+    ],
+    [
+     14.12,
+     7.5
+    ],
+    [
+     14.12,
+     7.6
+    ],
+    [
+     14.06,
+     7.7
+    ],
+    [
+     13.91,
+     8.2
+    ],
+    [
+     13.83,
+     8.7
+    ],
+    [
+     13.79,
+     10.5
+    ],
+    [
+     13.72,
+     11.9
+    ],
+    [
+     13.74,
+     12.3
+    ],
+    [
+     13.87,
+     13.3
+    ],
+    [
+     13.88,
+     13.66
+    ],
+    [
+     13.85,
+     14.03
+    ],
+    [
+     13.75,
+     14.35
+    ]
+   ],
+   "largo": 24.4,
+   "mira": [
+    18.9,
+    17.6
+   ],
+   "giro": 0.0,
+   "seg": 7,
+   "marca": "mio"
+  },
+  {
+   "amb": "optica",
+   "i": 38,
+   "nombre": "Óptica",
+   "x": 11.8,
+   "y": 15.3,
+   "llegada": 1.574,
+   "texto": "Óptica, 2,80 × 7,00 m, con su puerta al hall de acceso. Al fondo, la bodega y taller de la óptica.",
+   "camino": [
+    [
+     13.75,
+     14.35
+    ],
+    [
+     13.85,
+     14.03
+    ],
+    [
+     13.88,
+     13.81
+    ],
+    [
+     13.88,
+     13.39
+    ],
+    [
+     13.85,
+     13.0
+    ],
+    [
+     13.7,
+     11.9
+    ],
+    [
+     13.61,
+     11.52
+    ],
+    [
+     13.54,
+     11.35
+    ],
+    [
+     13.44,
+     11.2
+    ],
+    [
+     13.24,
+     11.05
+    ],
+    [
+     12.99,
+     11.01
+    ],
+    [
+     12.74,
+     11.09
+    ],
+    [
+     12.5,
+     11.27
+    ],
+    [
+     12.25,
+     11.61
+    ],
+    [
+     12.06,
+     12.0
+    ],
+    [
+     11.89,
+     12.5
+    ],
+    [
+     11.84,
+     12.8
+    ],
+    [
+     11.81,
+     13.2
+    ],
+    [
+     11.8,
+     15.3
+    ]
+   ],
+   "largo": 8.5,
+   "giro": 6.283,
+   "seg": 5.9,
+   "marca": "mio"
+  },
+  {
+   "amb": "sala",
+   "i": 1,
+   "nombre": "Ingreso del paciente quirúrgico",
+   "x": 17.6,
+   "y": 12.3,
+   "llegada": 0.491,
+   "texto": "De vuelta en la sala. El paciente que se opera entra por esta puerta, junto a la recepción: vestidor, pre operatorio y de ahí al corredor limpio.",
+   "camino": [
+    [
+     11.8,
+     15.3
+    ],
+    [
+     11.81,
+     13.2
+    ],
+    [
+     11.84,
+     12.8
+    ],
+    [
+     11.89,
+     12.5
+    ],
+    [
+     12.06,
+     12.0
+    ],
+    [
+     12.31,
+     11.52
+    ],
+    [
+     12.58,
+     11.19
+    ],
+    [
+     12.83,
+     11.01
+    ],
+    [
+     13.2,
+     10.87
+    ],
+    [
+     13.7,
+     10.81
+    ],
+    [
+     15.2,
+     10.81
+    ],
+    [
+     15.5,
+     10.83
+    ],
+    [
+     15.79,
+     10.89
+    ],
+    [
+     16.08,
+     11.01
+    ],
+    [
+     16.25,
+     11.12
+    ],
+    [
+     16.5,
+     11.34
+    ],
+    [
+     17.07,
+     11.96
+    ],
+    [
+     17.26,
+     12.12
+    ],
+    [
+     17.6,
+     12.3
+    ]
+   ],
+   "largo": 9.9,
+   "mira": [
+    19.1,
+    12.15
+   ],
+   "giro": 0.0,
+   "seg": 5,
+   "marca": "a6"
+  },
+  {
+   "amb": "vestidor_pac",
+   "i": 27,
+   "nombre": "Vestidor de pacientes",
+   "x": 20.7,
+   "y": 12.1,
+   "llegada": -0.011,
+   "texto": "Vestidor de pacientes, 3 × 3 m: casilleros y banca. La puerta del fondo lleva al pre y post operatorio.",
+   "camino": [
+    [
+     17.6,
+     12.3
+    ],
+    [
+     18.51,
+     12.17
+    ],
+    [
+     19.0,
+     12.12
+    ],
+    [
+     20.7,
+     12.1
+    ]
+   ],
+   "largo": 3.1,
+   "giro": 6.283,
+   "seg": 4.9,
+   "marca": "mio"
+  },
+  {
+   "amb": "prepost",
+   "i": 29,
+   "nombre": "Pre y post operatorio",
+   "x": 25.0,
+   "y": 12.55,
+   "llegada": 0.197,
+   "texto": "Pre y post operatorio en una sola sala de 8,40 × 3,00 m, con su baño. Puse tres sillones con cortina y dos camillas. La puerta ancha da al corredor limpio.",
+   "camino": [
+    [
+     20.7,
+     12.1
+    ],
+    [
+     21.43,
+     12.21
+    ],
+    [
+     21.8,
+     12.25
+    ],
+    [
+     22.2,
+     12.23
+    ],
+    [
+     22.9,
+     12.16
+    ],
+    [
+     23.3,
+     12.17
+    ],
+    [
+     23.7,
+     12.24
+    ],
+    [
+     24.42,
+     12.43
+    ],
+    [
+     25.0,
+     12.55
+    ]
+   ],
+   "largo": 4.4,
+   "mira": [
+    28.6,
+    11.3
+   ],
+   "giro": 0.0,
+   "seg": 7,
+   "marca": "mio"
+  },
+  {
+   "amb": "limpio",
+   "i": 30,
+   "nombre": "Corredor limpio",
+   "x": 22.6,
+   "y": 14.47,
+   "llegada": -3.02,
+   "texto": "Corredor limpio de 1,80 m. A la derecha, los dos quirófanos, el lavado quirúrgico, insumos, esterilización y sucio. A la izquierda llegan los dos vestidores del personal. No tiene salida directa al pasillo público.",
+   "camino": [
+    [
+     25.0,
+     12.55
+    ],
+    [
+     24.83,
+     12.94
+    ],
+    [
+     24.58,
+     13.79
+    ],
+    [
+     24.44,
+     14.05
+    ],
+    [
+     24.23,
+     14.28
+    ],
+    [
+     23.98,
+     14.43
+    ],
+    [
+     23.61,
+     14.53
+    ],
+    [
+     23.18,
+     14.54
+    ],
+    [
+     22.6,
+     14.47
+    ]
+   ],
+   "largo": 3.6,
+   "mira": [
+    35.5,
+    14.47
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "a6"
+  },
+  {
+   "amb": "q2",
+   "i": 31,
+   "nombre": "Quirófano 2",
+   "x": 21.0,
+   "y": 16.1,
+   "llegada": 1.624,
+   "texto": "Quirófano 2, 3,70 × 5,10 m (18,9 m² en el A6). Es el más angosto: los equipos caben con la cabecera hacia la ventana.",
+   "camino": [
+    [
+     22.6,
+     14.47
+    ],
+    [
+     22.24,
+     14.51
+    ],
+    [
+     21.95,
+     14.59
+    ],
+    [
+     21.62,
+     14.76
+    ],
+    [
+     21.39,
+     14.96
+    ],
+    [
+     21.21,
+     15.2
+    ],
+    [
+     21.07,
+     15.52
+    ],
+    [
+     21.02,
+     15.74
+    ],
+    [
+     21.0,
+     16.1
+    ]
+   ],
+   "largo": 2.6,
+   "giro": -6.283,
+   "seg": 6.1,
+   "marca": "mio"
+  },
+  {
+   "amb": "q1",
+   "i": 32,
+   "nombre": "Quirófano 1",
+   "x": 23.9,
+   "y": 17.9,
+   "llegada": 2.263,
+   "texto": "Quirófano 1, 4,60 × 5,10 m (23,5 m²), con la misma disposición.",
+   "camino": [
+    [
+     21.0,
+     16.1
+    ],
+    [
+     21.02,
+     15.74
+    ],
+    [
+     21.07,
+     15.53
+    ],
+    [
+     21.21,
+     15.22
+    ],
+    [
+     21.32,
+     15.06
+    ],
+    [
+     21.47,
+     14.92
+    ],
+    [
+     21.63,
+     14.81
+    ],
+    [
+     21.81,
+     14.72
+    ],
+    [
+     22.1,
+     14.65
+    ],
+    [
+     22.4,
+     14.61
+    ],
+    [
+     23.6,
+     14.61
+    ],
+    [
+     24.09,
+     14.67
+    ],
+    [
+     24.28,
+     14.72
+    ],
+    [
+     24.45,
+     14.81
+    ],
+    [
+     24.68,
+     14.99
+    ],
+    [
+     24.79,
+     15.15
+    ],
+    [
+     24.88,
+     15.32
+    ],
+    [
+     24.95,
+     15.7
+    ],
+    [
+     24.92,
+     16.1
+    ],
+    [
+     24.81,
+     16.5
+    ],
+    [
+     24.57,
+     16.99
+    ],
+    [
+     24.23,
+     17.5
+    ],
+    [
+     23.9,
+     17.9
+    ]
+   ],
+   "largo": 8.0,
+   "giro": -6.283,
+   "seg": 6.6,
+   "marca": "mio"
+  },
+  {
+   "amb": "lavado_qx",
+   "i": 33,
+   "nombre": "Lavado quirúrgico",
+   "x": 28.2,
+   "y": 15.8,
+   "llegada": 1.375,
+   "texto": "Lavado quirúrgico: un nicho de 1,60 m abierto al corredor, con ventana a la fachada.",
+   "camino": [
+    [
+     23.9,
+     17.9
+    ],
+    [
+     24.36,
+     17.32
+    ],
+    [
+     24.88,
+     16.5
+    ],
+    [
+     25.06,
+     16.1
+    ],
+    [
+     25.28,
+     15.41
+    ],
+    [
+     25.41,
+     15.15
+    ],
+    [
+     25.59,
+     14.92
+    ],
+    [
+     25.83,
+     14.76
+    ],
+    [
+     26.2,
+     14.65
+    ],
+    [
+     26.6,
+     14.61
+    ],
+    [
+     27.1,
+     14.65
+    ],
+    [
+     27.48,
+     14.76
+    ],
+    [
+     27.81,
+     14.98
+    ],
+    [
+     28.03,
+     15.24
+    ],
+    [
+     28.13,
+     15.45
+    ],
+    [
+     28.2,
+     15.8
+    ]
+   ],
+   "largo": 6.8,
+   "giro": 6.283,
+   "seg": 4.9,
+   "marca": "a6"
+  },
+  {
+   "amb": "insumos",
+   "i": 34,
+   "nombre": "Insumos estériles",
+   "x": 29.8,
+   "y": 15.8,
+   "llegada": 1.436,
+   "texto": "Insumos estériles, 1,60 × 5,10 m: aquí se guarda lo que sale de esterilización.",
+   "camino": [
+    [
+     28.2,
+     15.8
+    ],
+    [
+     28.3,
+     15.45
+    ],
+    [
+     28.47,
+     15.19
+    ],
+    [
+     28.74,
+     14.97
+    ],
+    [
+     28.91,
+     14.91
+    ],
+    [
+     29.09,
+     14.88
+    ],
+    [
+     29.34,
+     14.93
+    ],
+    [
+     29.48,
+     15.02
+    ],
+    [
+     29.59,
+     15.14
+    ],
+    [
+     29.67,
+     15.25
+    ],
+    [
+     29.75,
+     15.45
+    ],
+    [
+     29.8,
+     15.8
+    ]
+   ],
+   "largo": 2.7,
+   "giro": -6.283,
+   "seg": 4.8,
+   "marca": "mio"
+  },
+  {
+   "amb": "esterilizacion",
+   "i": 35,
+   "nombre": "Esterilización y su ventanilla",
+   "x": 31.85,
+   "y": 16.9,
+   "llegada": 1.335,
+   "texto": "Esterilización. En la pared de la derecha está la ventanilla que el A6 marca en azul: no es una puerta ni una ventana completa, sino un hueco a media altura, como la ventanilla de un banco, con su repisa de acero. Por ahí pasa el instrumental ya lavado desde el cuarto de sucio.",
+   "camino": [
+    [
+     29.8,
+     15.8
+    ],
+    [
+     29.83,
+     15.45
+    ],
+    [
+     29.89,
+     15.24
+    ],
+    [
+     30.01,
+     15.04
+    ],
+    [
+     30.19,
+     14.86
+    ],
+    [
+     30.43,
+     14.73
+    ],
+    [
+     30.71,
+     14.67
+    ],
+    [
+     30.99,
+     14.68
+    ],
+    [
+     31.25,
+     14.76
+    ],
+    [
+     31.41,
+     14.86
+    ],
+    [
+     31.53,
+     14.99
+    ],
+    [
+     31.63,
+     15.15
+    ],
+    [
+     31.69,
+     15.32
+    ],
+    [
+     31.74,
+     15.6
+    ],
+    [
+     31.75,
+     16.5
+    ],
+    [
+     31.85,
+     16.9
+    ]
+   ],
+   "largo": 4.5,
+   "mira": [
+    33.05,
+    17.95
+   ],
+   "giro": 0.0,
+   "seg": 8,
+   "marca": "familia"
+  },
+  {
+   "amb": "sucio",
+   "i": 36,
+   "nombre": "Sucio y lavado",
+   "x": 34.15,
+   "y": 17.3,
+   "llegada": 1.441,
+   "texto": "El otro lado de la ventanilla. El instrumental usado entra desde el corredor, se lava aquí y pasa por la repisa a esterilización, sin volver atrás. Los desechos siguen por la puerta de enfrente.",
+   "camino": [
+    [
+     31.85,
+     16.9
+    ],
+    [
+     31.76,
+     16.54
+    ],
+    [
+     31.74,
+     16.32
+    ],
+    [
+     31.75,
+     15.99
+    ],
+    [
+     31.82,
+     15.51
+    ],
+    [
+     31.95,
+     15.15
+    ],
+    [
+     32.12,
+     14.92
+    ],
+    [
+     32.35,
+     14.76
+    ],
+    [
+     32.61,
+     14.68
+    ],
+    [
+     32.8,
+     14.66
+    ],
+    [
+     32.99,
+     14.68
+    ],
+    [
+     33.25,
+     14.76
+    ],
+    [
+     33.41,
+     14.86
+    ],
+    [
+     33.54,
+     14.99
+    ],
+    [
+     33.69,
+     15.23
+    ],
+    [
+     33.82,
+     15.6
+    ],
+    [
+     33.99,
+     16.29
+    ],
+    [
+     34.07,
+     16.72
+    ],
+    [
+     34.15,
+     17.3
+    ]
+   ],
+   "largo": 6.1,
+   "mira": [
+    33.12,
+    18.0
+   ],
+   "giro": 0.0,
+   "seg": 7,
+   "marca": "familia"
+  },
+  {
+   "amb": "desechos",
+   "i": 37,
+   "nombre": "Desechos",
+   "x": 35.5,
+   "y": 17.9,
+   "llegada": 0.628,
+   "texto": "Desechos, con dos puertas: la que viene de sucio y la que sale al pasillo de servicio. Así la basura no cruza el corredor limpio.",
+   "camino": [
+    [
+     34.15,
+     17.3
+    ],
+    [
+     34.67,
+     17.44
+    ],
+    [
+     34.94,
+     17.53
+    ],
+    [
+     35.15,
+     17.64
+    ],
+    [
+     35.5,
+     17.9
+    ]
+   ],
+   "largo": 1.5,
+   "giro": 6.283,
+   "seg": 4.8,
+   "marca": "a6"
+  },
+  {
+   "amb": "pasillo_servicio",
+   "i": 21,
+   "nombre": "Pasillo de servicio",
+   "x": 36.78,
+   "y": 16.0,
+   "llegada": -1.584,
+   "texto": "Pasillo de servicio de 1,20 m: une desechos, bodega general, servidores, lockers y el cuarto de aire acondicionado con el pasillo público.",
+   "camino": [
+    [
+     35.5,
+     17.9
+    ],
+    [
+     35.85,
+     17.88
+    ],
+    [
+     36.36,
+     17.75
+    ],
+    [
+     36.48,
+     17.6
+    ],
+    [
+     36.66,
+     17.27
+    ],
+    [
+     36.75,
+     16.91
+    ],
+    [
+     36.79,
+     16.58
+    ],
+    [
+     36.78,
+     16.0
+    ]
+   ],
+   "largo": 2.7,
+   "mira": [
+    36.78,
+    8.2
+   ],
+   "giro": 0.0,
+   "seg": 5,
+   "marca": "a6"
+  },
+  {
+   "amb": "aa",
+   "i": 26,
+   "nombre": "A.A. / técnico",
+   "x": 38.0,
+   "y": 17.0,
+   "llegada": 0.262,
+   "texto": "A.A. / técnico, 4,30 × 3,30 m. Los equipos son ilustrativos.",
+   "camino": [
+    [
+     36.78,
+     16.0
+    ],
+    [
+     36.86,
+     16.34
+    ],
+    [
+     36.96,
+     16.51
+    ],
+    [
+     37.11,
+     16.66
+    ],
+    [
+     37.44,
+     16.85
+    ],
+    [
+     38.0,
+     17.0
+    ]
+   ],
+   "largo": 1.7,
+   "giro": 6.283,
+   "seg": 5.3,
+   "marca": "mio"
+  },
+  {
+   "amb": "lockers",
+   "i": 25,
+   "nombre": "Lockers y baño del personal",
+   "x": 37.6,
+   "y": 14.1,
+   "llegada": -0.297,
+   "texto": "Lockers y baño del personal. El A6 nombra el baño pero no lo dibuja: lo puse en el rincón. Dentro del cuarto queda una columna del edificio.",
+   "camino": [
+    [
+     38.0,
+     17.0
+    ],
+    [
+     37.44,
+     16.85
+    ],
+    [
+     37.18,
+     16.7
+    ],
+    [
+     37.06,
+     16.58
+    ],
+    [
+     36.96,
+     16.44
+    ],
+    [
+     36.89,
+     16.27
+    ],
+    [
+     36.83,
+     15.99
+    ],
+    [
+     36.8,
+     15.6
+    ],
+    [
+     36.81,
+     15.2
+    ],
+    [
+     36.84,
+     14.91
+    ],
+    [
+     36.91,
+     14.65
+    ],
+    [
+     36.99,
+     14.49
+    ],
+    [
+     37.11,
+     14.32
+    ],
+    [
+     37.27,
+     14.2
+    ],
+    [
+     37.6,
+     14.1
+    ]
+   ],
+   "largo": 4.0,
+   "giro": -6.283,
+   "seg": 4.8,
+   "marca": "mio"
+  },
+  {
+   "amb": "bodega_general",
+   "i": 22,
+   "nombre": "Bodega general",
+   "x": 39.4,
+   "y": 9.2,
+   "llegada": -0.005,
+   "texto": "Bodega general, 4,30 × 3,50 m.",
+   "camino": [
+    [
+     37.6,
+     14.1
+    ],
+    [
+     37.27,
+     14.0
+    ],
+    [
+     37.11,
+     13.88
+    ],
+    [
+     36.95,
+     13.63
+    ],
+    [
+     36.84,
+     13.29
+    ],
+    [
+     36.8,
+     12.7
+    ],
+    [
+     36.8,
+     10.6
+    ],
+    [
+     36.83,
+     10.11
+    ],
+    [
+     36.89,
+     9.83
+    ],
+    [
+     37.01,
+     9.59
+    ],
+    [
+     37.12,
+     9.46
+    ],
+    [
+     37.27,
+     9.36
+    ],
+    [
+     37.52,
+     9.27
+    ],
+    [
+     38.0,
+     9.21
+    ],
+    [
+     39.4,
+     9.2
+    ]
+   ],
+   "largo": 7.4,
+   "giro": 6.283,
+   "seg": 5.5,
+   "marca": "mio"
+  },
+  {
+   "amb": "vest_enfermeria",
+   "i": 20,
+   "nombre": "Vestidor de enfermería",
+   "x": 34.7,
+   "y": 8.5,
+   "llegada": 0.948,
+   "texto": "Vestidor de enfermería, 2,80 × 6,10 m, con baño. Se entra por el pasillo público y se sale, ya cambiado, al corredor limpio.",
+   "camino": [
+    [
+     39.4,
+     9.2
+    ],
+    [
+     37.8,
+     9.18
+    ],
+    [
+     37.43,
+     9.11
+    ],
+    [
+     37.19,
+     8.99
+    ],
+    [
+     37.01,
+     8.81
+    ],
+    [
+     36.89,
+     8.57
+    ],
+    [
+     36.83,
+     8.29
+    ],
+    [
+     36.74,
+     7.61
+    ],
+    [
+     36.68,
+     7.42
+    ],
+    [
+     36.59,
+     7.25
+    ],
+    [
+     36.41,
+     7.02
+    ],
+    [
+     36.25,
+     6.91
+    ],
+    [
+     36.08,
+     6.82
+    ],
+    [
+     35.8,
+     6.75
+    ],
+    [
+     35.3,
+     6.72
+    ],
+    [
+     34.92,
+     6.79
+    ],
+    [
+     34.75,
+     6.86
+    ],
+    [
+     34.59,
+     6.96
+    ],
+    [
+     34.41,
+     7.16
+    ],
+    [
+     34.34,
+     7.33
+    ],
+    [
+     34.3,
+     7.5
+    ],
+    [
+     34.33,
+     7.85
+    ],
+    [
+     34.44,
+     8.14
+    ],
+    [
+     34.7,
+     8.5
+    ]
+   ],
+   "largo": 8.1,
+   "giro": 6.283,
+   "seg": 5.5,
+   "marca": "mio"
+  },
+  {
+   "amb": "vest_medico",
+   "i": 18,
+   "nombre": "Vestidor médico",
+   "x": 31.9,
+   "y": 8.6,
+   "llegada": 1.583,
+   "texto": "Vestidor médico, igual al de enfermería. Queda justo enfrente del consultorio 4: el médico cruza el pasillo, se cambia y sale al corredor limpio.",
+   "camino": [
+    [
+     34.7,
+     8.5
+    ],
+    [
+     34.42,
+     8.1
+    ],
+    [
+     34.05,
+     7.23
+    ],
+    [
+     33.81,
+     6.91
+    ],
+    [
+     33.57,
+     6.71
+    ],
+    [
+     33.29,
+     6.57
+    ],
+    [
+     33.0,
+     6.5
+    ],
+    [
+     32.81,
+     6.49
+    ],
+    [
+     32.43,
+     6.54
+    ],
+    [
+     32.35,
+     6.58
+    ],
+    [
+     32.11,
+     6.87
+    ],
+    [
+     32.02,
+     7.03
+    ],
+    [
+     31.95,
+     7.31
+    ],
+    [
+     31.91,
+     7.59
+    ],
+    [
+     31.9,
+     8.6
+    ]
+   ],
+   "largo": 5.6,
+   "giro": 6.283,
+   "seg": 5.5,
+   "marca": "a6"
+  },
+  {
+   "amb": "pasillo_medicos",
+   "i": 3,
+   "nombre": "Pasillo privado de médicos",
+   "x": 30.3,
+   "y": 0.95,
+   "llegada": 3.077,
+   "texto": "El pasillo privado, de 1,20 m, corre junto a las ventanas por detrás de todos los consultorios. Cada consultorio tiene aquí su puerta trasera. Junto a cada columna de la fachada el paso libre baja a 1,1 m.",
+   "camino": [
+    [
+     31.9,
+     8.6
+    ],
+    [
+     31.9,
+     6.72
+    ],
+    [
+     31.9,
+     4.6
+    ],
+    [
+     31.91,
+     5.25
+    ],
+    [
+     31.96,
+     5.69
+    ],
+    [
+     32.13,
+     6.11
+    ],
+    [
+     32.3,
+     6.33
+    ],
+    [
+     32.43,
+     6.31
+    ],
+    [
+     32.71,
+     6.39
+    ],
+    [
+     33.7,
+     6.61
+    ],
+    [
+     34.0,
+     6.65
+    ],
+    [
+     34.3,
+     6.67
+    ],
+    [
+     34.59,
+     6.63
+    ],
+    [
+     34.77,
+     6.58
+    ],
+    [
+     34.94,
+     6.49
+    ],
+    [
+     35.15,
+     6.31
+    ],
+    [
+     35.32,
+     6.07
+    ],
+    [
+     35.72,
+     5.41
+    ],
+    [
+     35.94,
+     5.12
+    ],
+    [
+     36.44,
+     4.56
+    ],
+    [
+     36.77,
+     4.09
+    ],
+    [
+     37.05,
+     3.0
+    ],
+    [
+     37.35,
+     2.1
+    ],
+    [
+     37.39,
+     1.62
+    ],
+    [
+     37.36,
+     1.53
+    ],
+    [
+     37.31,
+     1.44
+    ],
+    [
+     37.03,
+     1.2
+    ],
+    [
+     36.78,
+     1.07
+    ],
+    [
+     36.5,
+     0.98
+    ],
+    [
+     36.0,
+     0.92
+    ],
+    [
+     35.3,
+     0.9
+    ],
+    [
+     34.8,
+     0.93
+    ],
+    [
+     34.52,
+     0.99
+    ],
+    [
+     34.27,
+     1.11
+    ],
+    [
+     34.12,
+     1.22
+    ],
+    [
+     34.01,
+     1.36
+    ],
+    [
+     33.92,
+     1.53
+    ],
+    [
+     33.85,
+     1.79
+    ],
+    [
+     33.82,
+     2.02
+    ],
+    [
+     33.84,
+     2.6
+    ],
+    [
+     33.79,
+     2.02
+    ],
+    [
+     33.68,
+     1.62
+    ],
+    [
+     33.59,
+     1.46
+    ],
+    [
+     33.48,
+     1.32
+    ],
+    [
+     33.25,
+     1.16
+    ],
+    [
+     33.08,
+     1.09
+    ],
+    [
+     32.8,
+     1.03
+    ],
+    [
+     31.8,
+     0.94
+    ],
+    [
+     30.95,
+     0.91
+    ],
+    [
+     30.3,
+     0.95
+    ]
+   ],
+   "largo": 23.8,
+   "mira": [
+    12.0,
+    0.95
+   ],
+   "giro": 0.0,
+   "seg": 6,
+   "marca": "a6"
+  },
+  {
+   "amb": "comedor",
+   "i": 12,
+   "nombre": "Comedor de médicos",
+   "x": 9.8,
+   "y": 2.4,
+   "llegada": 3.076,
+   "texto": "Comedor de médicos, 4,20 × 3,50 m, al final del pasillo privado y con ventana. Es el único cuarto del centro pegado al núcleo de escaleras.",
+   "camino": [
+    [
+     30.3,
+     0.95
+    ],
+    [
+     29.72,
+     0.92
+    ],
+    [
+     28.2,
+     0.98
+    ],
+    [
+     26.9,
+     0.91
+    ],
+    [
+     25.7,
+     0.9
+    ],
+    [
+     23.8,
+     0.98
+    ],
+    [
+     22.4,
+     0.91
+    ],
+    [
+     21.4,
+     0.9
+    ],
+    [
+     19.3,
+     0.99
+    ],
+    [
+     17.9,
+     0.91
+    ],
+    [
+     17.0,
+     0.9
+    ],
+    [
+     16.3,
+     0.91
+    ],
+    [
+     14.8,
+     0.99
+    ],
+    [
+     13.3,
+     0.91
+    ],
+    [
+     12.3,
+     0.91
+    ],
+    [
+     11.82,
+     0.99
+    ],
+    [
+     11.64,
+     1.06
+    ],
+    [
+     11.49,
+     1.16
+    ],
+    [
+     11.23,
+     1.44
+    ],
+    [
+     10.81,
+     2.1
+    ],
+    [
+     10.66,
+     2.22
+    ],
+    [
+     10.58,
+     2.26
+    ],
+    [
+     10.19,
+     2.37
+    ],
+    [
+     9.8,
+     2.4
+    ]
+   ],
+   "largo": 21.1,
+   "giro": 6.283,
+   "seg": 5.8,
+   "marca": "mio"
+  },
+  {
+   "amb": "acceso",
+   "i": 0,
+   "nombre": "Fin del recorrido",
+   "x": 11.3,
+   "y": 9.6,
+   "llegada": 1.543,
+   "texto": "Fin. El médico vuelve al hall por su puerta privada. Toque «Caminar» para seguir por su cuenta, o las otras pestañas de arriba para comparar.",
+   "camino": [
+    [
+     9.8,
+     2.4
+    ],
+    [
+     10.36,
+     2.55
+    ],
+    [
+     10.64,
+     2.68
+    ],
+    [
+     10.71,
+     2.73
+    ],
+    [
+     10.77,
+     2.8
+    ],
+    [
+     10.89,
+     3.05
+    ],
+    [
+     11.01,
+     3.41
+    ],
+    [
+     11.06,
+     3.8
+    ],
+    [
+     11.09,
+     4.3
+    ],
+    [
+     11.11,
+     7.3
+    ],
+    [
+     11.27,
+     8.69
+    ],
+    [
+     11.3,
+     9.6
+    ]
+   ],
+   "largo": 7.9,
+   "giro": -0.0,
+   "seg": 2.5,
+   "marca": "a6"
+  }
+ ],
+ "largo": 274.8
+}

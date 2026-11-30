@@ -74,9 +74,15 @@ export class Plano {
     // huecos de puerta: se borran del muro
     g.globalCompositeOperation = "destination-out";
     g.beginPath();
-    for (const v of d.vanos.concat(d.pasos)) this.rect(g, v);
+    for (const v of d.vanos.concat(d.pasos, d.ventanillas || [])) this.rect(g, v);
     g.fill();
     g.globalCompositeOperation = "source-over";
+    // ventanilla de paso (hueco a media altura): trazo celeste grueso
+    g.fillStyle = "rgba(125,205,255,1)";
+    for (const f of d.ventanillas || []) {
+      const [a, b] = this.px(f[0], f[1]);
+      g.fillRect(a - 1, b, Math.max(4, (f[2] - f[0]) * e + 2), Math.max(4, (f[3] - f[1]) * e));
+    }
     // ventanales y mamparas (línea doble fina)
     g.strokeStyle = "rgba(190,225,255,.95)"; g.lineWidth = 1;
     for (const f of d.fachadas.concat(d.mamparas, d.ventanas || [])) {

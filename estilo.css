@@ -137,6 +137,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .versiones button { border: 0; background: transparent; color: #33404a; font-weight: 800; font-size: 13.5px; padding: 9px 18px; border-radius: 999px; white-space: nowrap; letter-spacing: .01em; transition: background .2s, color .2s; }
 .versiones button:hover { color: var(--azul-covs); }
 .versiones button.activo { background: var(--azul-plano); color: var(--blanco); }
+.versiones .corto { display: none; }                 /* nombre corto de una pestaña: solo en el teléfono */
 
 /* ── paseo guiado: texto de la parada, etiquetas y controles dentro de la ficha ── */
 .ficha.en-paseo { width: min(360px, 44vw); }
@@ -149,6 +150,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chip-estudio { background: #dcefe6; color: #17543d; }
 .chip-mixto { background: #f6ead2; color: #6e4b0c; }
 .chip-mio { background: #e9e7e2; color: #4a4f55; }
+.chip-revisar { background: #f8ddd6; color: #8a2c17; }
 .chip-fuente { background: transparent; box-shadow: inset 0 0 0 1px rgba(11,23,34,.22); color: #46525d; font-weight: 600; }
 .paseo-barra { height: 3px; border-radius: 3px; background: rgba(11,23,34,.12); overflow: hidden; }
 .paseo-barra i { display: block; height: 100%; width: 0; background: var(--naranja); transition: width .4s; }
@@ -171,6 +173,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .fue-tabla td:nth-child(n+2) { text-align: right; white-space: nowrap; font-weight: 700; }
 .fue-tabla td.fue-b { color: #0b4f8a; font-weight: 800; }
 .fue-tabla tr:last-child td { border-bottom: 0; }
+/* tabla de cuatro plantas: las cifras pueden partirse en dos renglones para que quepan las cinco columnas */
+.fue-tabla.cuatro td:nth-child(n+2) { white-space: normal; }
+.fue-tabla.cuatro td, .fue-tabla.cuatro th { padding-left: 10px; padding-right: 10px; }
 .fue-nota { margin: 10px 0 0; font-size: 12.5px; line-height: 1.55; color: #b9c4cc; max-width: 86ch; }
 .fue-decisiones { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; }
 .fue-decision { background: var(--papel); color: var(--tinta); border-radius: 6px; padding: 14px 16px 13px; display: grid; gap: 8px; align-content: start; }
@@ -193,6 +198,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 760px) {
   .versiones { left: calc(10px + env(safe-area-inset-left, 0px)); right: calc(10px + env(safe-area-inset-right, 0px)); transform: none; top: calc(8px + env(safe-area-inset-top, 0px)); }
   .versiones button { flex: 1 1 auto; padding: 9px 5px; font-size: 12.5px; }
+  .versiones .largo { display: none; }
+  .versiones .corto { display: inline; }
   .tarjeta-plano { top: calc(58px + env(safe-area-inset-top, 0px)); }
   .ficha, .ficha.en-paseo { top: auto; width: auto; }
   .paseo-texto { font-size: 13px; line-height: 1.45; }
@@ -205,6 +212,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .fue-tabla.tres td, .fue-tabla.tres th { padding-left: 6px; padding-right: 6px; }
   .fue-tabla.tres td:nth-child(n+2) { white-space: normal; }
   .fue-tabla.tres th { letter-spacing: .03em; font-size: 9.5px; }
+  .fue-tabla.cuatro { font-size: 11.5px; }
+  .fue-tabla.cuatro td, .fue-tabla.cuatro th { padding-left: 4px; padding-right: 4px; }
+  .fue-tabla.cuatro th { letter-spacing: 0; font-size: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .paseo-barra i, .versiones button { transition: none; } }
 
@@ -214,3 +224,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .una-version .tarjeta-plano { top: calc(10px + env(safe-area-inset-top, 0px)); }
   .una-version .ficha, .una-version .ficha.en-paseo { top: auto; }
 }
+
+/* Lo que lleva el atributo «hidden» no se ve, aunque su clase le ponga display (el visor de imágenes es una grilla).
+   Las páginas de claude.ai ya traen esta regla; en una web común (GitHub Pages) hay que ponerla aquí. */
+[hidden] { display: none !important; }
