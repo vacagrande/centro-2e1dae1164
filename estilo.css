@@ -46,10 +46,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border: 1px solid rgba(255,255,255,.22); transition: width .35s cubic-bezier(.2,.8,.2,1); user-select: none; }
 .tarjeta-plano.grande { width: min(760px, 78vw); }
 .tarjeta-plano::before { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(255,255,255,.16); border-radius: 3px; pointer-events: none; }
-.tarjeta-plano header { display: flex; align-items: baseline; gap: 10px; font-size: 11px; letter-spacing: .26em; font-weight: 800; padding: 1px 2px 7px; }
+.tarjeta-plano header { display: flex; align-items: center; gap: 10px; font-size: 11px; letter-spacing: .26em; font-weight: 800; padding: 1px 2px 7px; }
 .tarjeta-plano header em { font-style: normal; font-weight: 500; letter-spacing: .12em; opacity: .7; font-size: 10px; flex: 1; }
-.tarjeta-plano header button { background: rgba(255,255,255,.12); border: 0; border-radius: 4px; width: 24px; height: 22px; line-height: 20px; font-size: 14px; color: #fff; }
-.tarjeta-plano header button:hover { background: rgba(255,255,255,.26); }
+.tarjeta-plano header button { background: rgba(255,255,255,.12); border: 0; border-radius: 4px; width: 24px; height: 22px; padding: 0; display: grid; place-items: center; color: #fff; }
+.tarjeta-plano header button:hover, .tarjeta-plano header button:focus-visible { background: rgba(255,255,255,.26); }
+.tarjeta-plano header svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.plano-botones { display: flex; gap: 6px; flex: none; }
+#plano-titulo { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }     /* el título nunca empuja los botones */
+.tarjeta-plano .ico-abrir, .tarjeta-plano .plano-corto { display: none; }
+/* plano minimizado: queda solo una pastilla con su botón (toda la pastilla lo vuelve a abrir) */
+.tarjeta-plano.mini { width: auto; padding: 6px 7px 6px 12px; cursor: pointer; }
+.tarjeta-plano.mini::before { display: none; }
+.tarjeta-plano.mini header { padding: 0; }
+.tarjeta-plano.mini #plano, .tarjeta-plano.mini footer, .tarjeta-plano.mini header em, .tarjeta-plano.mini #plano-titulo,
+.tarjeta-plano.mini #plano-tam, .tarjeta-plano.mini .ico-min { display: none; }
+.tarjeta-plano.mini .plano-corto, .tarjeta-plano.mini .ico-abrir { display: block; }
 #plano { display: block; width: 100%; height: auto; cursor: crosshair; border-radius: 2px; }
 .tarjeta-plano footer { display: flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 500; opacity: .85; padding: 7px 2px 0; }
 .punto { width: 9px; height: 9px; border-radius: 50%; background: var(--naranja); box-shadow: 0 0 0 3px rgba(240,138,36,.3); flex: none; }
@@ -201,6 +212,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .versiones .largo { display: none; }
   .versiones .corto { display: inline; }
   .tarjeta-plano { top: calc(58px + env(safe-area-inset-top, 0px)); }
+  /* teléfono: botones del plano a la medida del dedo; agrandado ocupa todo el ancho; minimizado deja libre la maqueta */
+  .tarjeta-plano header { font-size: 10px; letter-spacing: .08em; gap: 6px; }
+  #plano-titulo { flex: 1; }
+  .tarjeta-plano header button { width: 34px; height: 30px; border-radius: 6px; }
+  .tarjeta-plano header svg { width: 17px; height: 17px; }
+  .tarjeta-plano.grande { width: auto; right: calc(10px + env(safe-area-inset-right, 0px)); top: calc(58px + env(safe-area-inset-top, 0px)); }
+  .tarjeta-plano.grande:not(.mini) footer { display: flex; }
+  .tarjeta-plano.mini { right: auto; }
   .ficha, .ficha.en-paseo { top: auto; width: auto; }
   .paseo-texto { font-size: 13px; line-height: 1.45; }
   .fue-entrada { font-size: 15px; }

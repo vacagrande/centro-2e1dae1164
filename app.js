@@ -632,7 +632,19 @@ $("ver-c").onclick = () => elegirVersion("c");
 $("ver-d").onclick = () => elegirVersion("d");
 addEventListener("hashchange", () => { const id = plantaDelEnlace(); if (id) ponerVersion(id); });
 // [/quitar-si-solo]
-$("plano-tam").onclick = () => $("plano-tarjeta").classList.toggle("grande");
+// tarjeta del plano azul: agrandar / achicar y minimizar / mostrar (en el teléfono tapa buena parte de la maqueta)
+const tarjetaPlano = $("plano-tarjeta");
+function rotularBotonesPlano() {
+  const grande = tarjetaPlano.classList.contains("grande"), mini = tarjetaPlano.classList.contains("mini");
+  const tam = $("plano-tam"), min = $("plano-min");
+  tam.title = grande ? "Achicar el plano" : "Agrandar el plano"; tam.setAttribute("aria-label", tam.title); tam.setAttribute("aria-pressed", grande);
+  min.title = mini ? "Mostrar el plano" : "Minimizar el plano"; min.setAttribute("aria-label", min.title); min.setAttribute("aria-expanded", !mini);
+}
+$("plano-tam").onclick = (e) => { e.stopPropagation(); tarjetaPlano.classList.toggle("grande"); rotularBotonesPlano(); };
+$("plano-min").onclick = (e) => { e.stopPropagation(); tarjetaPlano.classList.toggle("mini"); rotularBotonesPlano(); };
+tarjetaPlano.addEventListener("click", () => {            // minimizado: tocar la pastilla en cualquier parte lo abre
+  if (tarjetaPlano.classList.contains("mini")) { tarjetaPlano.classList.remove("mini"); rotularBotonesPlano(); }
+});
 $("plano").addEventListener("click", (e) => { if (v && v.plano) irA(...v.plano.aMetros(e)); });
 $("btn-lista").onclick = () => { $("lista").hidden = !$("lista").hidden; };
 $("paseo-ant").onclick = () => estado.paseo && irParada(estado.paseo.i - 1);
