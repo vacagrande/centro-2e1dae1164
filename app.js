@@ -68,13 +68,22 @@ const VERSIONES = {
       ["20-expansion", "Expansión, armada como auditorio"], ["21-optica", "Óptica"], ["22-taller", "Taller y bodega · JMV"],
       ["23-pasillo-fondo", "Pasillo público, desde el fondo"]],
   },
+  // «Exteriores»: maqueta del conjunto (plano/planta_e.py, blender/exterior.py). Solo se mira desde afuera: no se
+  // camina ni tiene paseo; al tocar un nombre o el plano la cámara se acerca a esa parte.
+  e: {
+    nombre: "Exteriores", dir: "modelo_e", img: "img_e", notas: "exterior.json", exterior: true, lm: ["suelo", "edificios"],
+    resumen: "≈ 318 × 160 m · escala aproximada · alturas estimadas",
+    imagenes: [["01-vista-aerea", "El conjunto, desde la avenida"], ["02-planta", "El conjunto, desde arriba"],
+      ["03-edificio-e1", "Edificio E1: en el ala del filo naranja estaría el centro (por confirmar)"],
+      ["04-bulevar", "La entrada: bulevar de palmas, fuente y laguna"], ["05-laguna", "Desde la laguna, hacia la avenida"]],
+  },
   // [/quitar-si-solo]
 };
 // El modelo 3D. En la versión publicada viaja como texto (base64) porque claude.ai no sirve archivos .glb;
 // herramientas/publicar.py cambia este nombre por "centro-glb.txt".
 const ARCHIVO_MODELO = "centro.glb";
 
-const CON_LUZ_TEXTURA = new Set(["muros", "pisos", "techo"]);
+const CON_LUZ_TEXTURA = new Set(["muros", "pisos", "techo", "suelo", "edificios"]);      // (los dos últimos: la maqueta de exteriores)
 const SOLO_ADENTRO = new Set(["techo", "detalles_techo", "lamparas"]);       // se ocultan al mirar desde arriba
 const ZONAS = { clinica: "Área clínica", quirurgica: "Área quirúrgica", optica: "Óptica", servicio: "Servicio", humeda: "Baño", comun: "Zona común del edificio" };
 // «Según planos»: qué ambientes llevan nombre sobre la maqueta y cómo se ordena la lista (la otra planta trae los suyos)
@@ -93,6 +102,9 @@ Object.assign(MARCA, { video: ["Así se ve en el video de hoy", "plano"], ajuste
 // planta «Contrapropuesta A6»: qué viene del esquema, qué se ajustó y qué conviene revisar
 Object.assign(MARCA, { a6: ["Así está en el esquema A6", "plano"], a6_ajuste: ["Del A6, ajustado al contorno", "mixto"],
   a6_mio: ["No está en el A6: lo puse yo", "mio"], revisar: ["Para revisar", "revisar"] });
+// maqueta de «Exteriores»: qué viene de las láminas del conjunto, qué estimé y qué es deducción
+Object.assign(MARCA, { lamina: ["Así está en la lámina del conjunto", "plano"], lamina_ajuste: ["De las láminas, simplificado", "mixto"],
+  estimado: ["Estimado por mí", "mio"], deducido: ["Deducción mía, por confirmar", "revisar"] });
 // [/quitar-si-solo]
 const FUERZA = { guia: ["Guía o norma", "guia"], estudio: ["Estudio publicado", "estudio"], criterio: ["Criterio propio", "mio"] };
 // [quitar-si-solo]
@@ -104,15 +116,18 @@ render.setPixelRatio(Math.min(devicePixelRatio, LIVIANO ? 1.5 : 2));
 render.toneMapping = THREE.AgXToneMapping;
 render.toneMappingExposure = 1.0;
 const escena = new THREE.Scene();
-const camara = new THREE.PerspectiveCamera(38, 1, 0.08, 600);
+// alcance largo: en un teléfono de pie la maqueta se mira desde ~150 unidades (hasta ~300 al alejar) y el fondo del cielo
+// (esfera de radio 450) quedaba más allá del alcance → se veía un rombo negro detrás del modelo
+const camara = new THREE.PerspectiveCamera(38, 1, 0.08, 2000);
 const orbita = new OrbitControls(camara, lienzo);
 orbita.enableDamping = true; orbita.dampingFactor = 0.08;
 orbita.maxPolarAngle = 1.38; orbita.minDistance = 9; orbita.maxDistance = 95;
-orbita.target.set(20.7, 0.8, 8.4);
+const CENTRO = new THREE.Vector3(20.7, 0.8, 8.4);            // hacia dónde mira la maqueta
+orbita.target.copy(CENTRO);
 const VISTA_MAQUETA = new THREE.Vector3(20.7, 35, 44.5);
 camara.position.copy(VISTA_MAQUETA);
 
-const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false };
+const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1 };
 let v = null;                         // la planta que se está viendo: { id, cfg, datos, tabla, raiz, grupos, tapas, mapa, plano, paseo, … }
 let caminante = null, entorno = null, espejo = null;
 const texBase = new Map();            // texturas de materiales (se comparten entre las dos plantas)
@@ -221,16 +236,17 @@ async function cargarVersion(id) {
   const cfg = VERSIONES[id], dir = cfg.dir;
   avance(2, `Cargando «${cfg.nombre}»…`);
   const [tabla, datos, paseo, literatura, actual] = await Promise.all([leerJson(`${dir}/materiales.json`), leerJson(`${dir}/planta.json`),
-    leerJson(`${dir}/paseo.json`).catch(() => null), id === "b" ? leerJson(`${dir}/literatura.json`).catch(() => null) : null,
+    cfg.exterior ? null : leerJson(`${dir}/paseo.json`).catch(() => null), id === "b" ? leerJson(`${dir}/literatura.json`).catch(() => null) : null,
     cfg.notas ? leerJson(`${dir}/${cfg.notas}`).catch(() => null) : null]);
   const basura = [], lm = {};
   const faltan = [...new Set(Object.values(tabla.materiales).map((m) => m.mapa).filter(Boolean))].filter((f) => !texBase.has(f));
   let hechas = 0;
-  const total = faltan.length + 3;
+  const luces = cfg.lm || ["muros", "pisos", "techo"];
+  const total = faltan.length + luces.length;
   const paso = () => avance(8 + 40 * ++hechas / total, "Cargando texturas y luz…");
   await Promise.all([
     ...faltan.map((f) => cargarTextura("tex/" + f).then((t) => { texBase.set(f, t); paso(); })),
-    ...["muros", "pisos", "techo"].map((n) => cargarTextura(`${dir}/lm_${n}.webp`).then((t) => {
+    ...luces.map((n) => cargarTextura(`${dir}/lm_${n}.webp`).then((t) => {
       t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.channel = 1; t.generateMipmaps = false;
       t.minFilter = THREE.LinearFilter; t.needsUpdate = true;
       lm["lm_" + n] = t; basura.push(t); paso();
@@ -253,7 +269,7 @@ async function cargarVersion(id) {
   }
   // ductos cerrados del edificio: en la maqueta se tapan como el resto del núcleo (si no, se ven como huecos negros)
   const tapas = new THREE.Group();
-  const matTapa = new THREE.MeshBasicMaterial({ color: new THREE.Color(tabla.materiales.corte.color) });
+  const matTapa = new THREE.MeshBasicMaterial({ color: new THREE.Color((tabla.materiales.corte || { color: "#8a8f94" }).color) });
   basura.push(matTapa);
   for (const a of datos.ambientes.filter((x) => x.id === "nucleo_no")) {
     for (const r of a.rects) {
@@ -291,6 +307,10 @@ async function ponerVersion(id) {
     if (v) descartar(v);
     v = nueva;
     escena.add(v.raiz); escena.add(v.tapas);
+    document.documentElement.classList.toggle("exterior", !!v.cfg.exterior);      // la maqueta de exteriores no se camina
+    if (espejo) espejo.visible = !v.cfg.exterior;
+    orbita.target.copy(CENTRO); orbita.minDistance = v.cfg.exterior ? 4.5 : 9;
+    estado.foco = -1;
     if (!caminante) caminante = new Caminante(camara, lienzo, v.mapa); else caminante.mapa = v.mapa;
     caminante.ponerEn(8, 10.45, 0);
     v.plano = new Plano($("plano"), v.datos);
@@ -318,6 +338,9 @@ function vestirInterfaz() {
   $("firma").textContent = ui.firma || v.cfg.firma;
   if ($("btn-fuentes")) { $("btn-fuentes").hidden = !(v.literatura || v.actual); $("btn-fuentes").textContent = v.actual ? "Notas" : "Fuentes"; }
   $("gal-rotulo").textContent = SOLO ? "Renders del modelo" : "Renders del modelo · " + v.cfg.nombre;
+  $("btn-lista").firstChild.nodeValue = (v.cfg.exterior ? "Lugares" : "Ambientes") + " ";
+  $("plano-pie").textContent = v.cfg.exterior ? "Toque el plano para acercarse a esa parte del conjunto"
+    : "Usted está aquí · toque el plano para ir a un ambiente";
   crearEtiquetas();
   listaDeAmbientes();
   armarGaleria();
@@ -332,9 +355,11 @@ function crearEtiquetas() {
     const r = a.rects[0], b = document.createElement("button");
     const corto = v.datos.ui && v.datos.ui.cortos && v.datos.ui.cortos[id];        // nombre corto para la maqueta, si la planta lo trae
     b.className = "etiqueta"; b.textContent = corto || a.nombre.replace(" · JMV", "");
+    if (v.cfg.exterior && id === "centro") b.classList.add("etiqueta-centro");
     b.onclick = () => irA((r[0] + r[2]) / 2, (r[1] + r[3]) / 2);
     capa.append(b);
-    etiquetas.push({ el: b, p: new THREE.Vector3((r[0] + r[2]) / 2, 2.9, (r[1] + r[3]) / 2) });
+    const alto = (v.datos.ui && v.datos.ui.alturas && v.datos.ui.alturas[id]) || 2.9;      // a qué altura flota el nombre
+    etiquetas.push({ el: b, p: new THREE.Vector3((r[0] + r[2]) / 2, alto, (r[1] + r[3]) / 2) });
   }
 }
 
@@ -377,6 +402,12 @@ function ficha(i) {
   if (i < 0 && estado.modo !== "maqueta" && estado.ambiente >= 0) return;      // bajo el marco de una puerta: se queda el último
   estado.ambiente = i;
   const a = i >= 0 ? v.datos.ambientes[i] : null;
+  if (v.cfg.exterior) {                                  // maqueta de exteriores: la ficha dice a qué parte se acercó
+    $("ficha-zona").textContent = a ? "Exteriores" : "Vista general";
+    $("ficha-nombre").textContent = a ? a.nombre : "El conjunto, por fuera";
+    $("ficha-medidas").textContent = a ? a.medidas : v.cfg.resumen;
+    return;
+  }
   if (!a || estado.modo === "maqueta") {
     $("ficha-zona").textContent = "Vista general"; $("ficha-nombre").textContent = "Centro Oftálmico";
     $("ficha-medidas").textContent = v.cfg.resumen;
@@ -391,19 +422,22 @@ const AYUDA = TACTIL ? {
   maqueta: "Arrastra para girar · pellizca para acercar · toca un nombre o el plano para entrar",
   caminar: "Arrastra para mirar · toca el piso para caminar · toca el plano para ir a otro ambiente",
   paseo: "El paseo va solo, de ambiente en ambiente · usa ‹ › para saltar · toca Caminar para seguir por tu cuenta",
+  exterior: "Arrastra para girar · pellizca para acercar · toca un nombre o el plano para acercarte a esa parte",
 } : {
   maqueta: "Arrastra para girar · rueda para acercar · toca un ambiente del plano para entrar",
   caminar: "<kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> o flechas para caminar · arrastra para mirar · toca el piso para ir · <kbd>M</kbd> maqueta",
   paseo: "El paseo va solo, de ambiente en ambiente · <kbd>←</kbd> <kbd>→</kbd> saltan de parada · <kbd>espacio</kbd> pausa",
+  exterior: "Arrastra para girar · rueda para acercar · toca un nombre o el plano para acercarte a esa parte",
 };
 
 function ponerModo(modo, inmediato) {
   if (!v) return;
   if (modo === "paseo" && !v.paseo) modo = "caminar";
+  if (v.cfg.exterior) { modo = "maqueta"; estado.foco = -1; orbita.target.copy(CENTRO); }      // exteriores: solo maqueta
   const antes = estado.modo;
   estado.modo = modo; estado.paseo = null;
   for (const m of ["maqueta", "caminar", "paseo"]) $("modo-" + m).classList.toggle("activo", m === modo);
-  $("ayuda").innerHTML = AYUDA[modo];
+  $("ayuda").innerHTML = AYUDA[v.cfg.exterior ? "exterior" : modo];
   $("ayuda").classList.add("mostrar");                        // en el celular la ayuda aparece unos segundos
   clearTimeout(ponerModo.t);
   ponerModo.t = setTimeout(() => $("ayuda").classList.remove("mostrar"), 6500);
@@ -446,8 +480,32 @@ function volar(pos, mira, fov, seg, alTerminar) {
   estado.anim = { t: 0, seg: QUIETO ? 0.01 : seg, p0, q0, f0, p1: pos.clone(), q1: aux.quaternion.clone(), f1: fov, alTerminar };
 }
 
+// maqueta de exteriores: no se entra a ningún lado; la cámara se acerca a la parte que se tocó (o, si se toca fuera de
+// todo, vuelve a la vista general)
+function enfocar(x, y) {
+  const i = v.mapa.ambienteEn(x, y);
+  const angosto = Math.max(1, 1.45 / (lienzo.clientWidth / lienzo.clientHeight));
+  estado.foco = i; estado.ambiente = -2;
+  $("lista").hidden = true;
+  let mira, pos;
+  if (i < 0) {
+    mira = CENTRO.clone(); pos = CENTRO.clone().add(VISTA_MAQUETA.clone().sub(CENTRO).multiplyScalar(angosto));
+  } else {
+    const rs = v.datos.ambientes[i].rects;
+    const x0 = Math.min(...rs.map((r) => r[0])), y0 = Math.min(...rs.map((r) => r[1]));
+    const x1 = Math.max(...rs.map((r) => r[2])), y1 = Math.max(...rs.map((r) => r[3]));
+    mira = new THREE.Vector3((x0 + x1) / 2, 0.9, (y0 + y1) / 2);
+    const dir = camara.position.clone().sub(orbita.target).normalize();
+    if (dir.y < 0.5) { dir.y = 0.5; dir.normalize(); }                      // que no quede a ras del suelo
+    pos = mira.clone().add(dir.multiplyScalar(Math.min(48, Math.max(11, Math.max(x1 - x0, y1 - y0) * 2.3)) * angosto));
+  }
+  orbita.enabled = false;
+  volar(pos, mira, 38, 1.2, () => { orbita.target.copy(mira); orbita.enabled = true; });
+}
+
 function irA(x, y) {
   if (!v || estado.cargando) return;
+  if (v.cfg.exterior) { enfocar(x, y); return; }
   const libre = v.mapa.cercaLibre(x, y);
   if (!libre) return;
   const actual = caminante.pos.clone();
@@ -604,6 +662,7 @@ function cuadro(ahora) {
     amb = v.mapa.ambienteEn(pos.x, pos.y);
   }
   if (pos.x < 0 || pos.x > 41.5 || pos.y < 0 || pos.y > 20.9) pos = null;
+  if (v.cfg.exterior) amb = estado.foco;                    // exteriores: se resalta la parte a la que se acercó
   const ps = estado.modo === "paseo" ? estado.paseo : null;
   if (estado.modo !== "paseo") ficha(amb);
   moverEtiquetas(estado.modo === "maqueta" && !an);
@@ -617,10 +676,10 @@ $("modo-caminar").onclick = () => ponerModo("caminar");
 $("modo-paseo").onclick = () => ponerModo("paseo");
 let versionInicial = () => SOLO || "a";
 // [quitar-si-solo]
-// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual, #a6), para poder mandar el enlace de cualquiera
-const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual", d: "a6" };
+// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual, #a6, #exteriores), para poder mandar el enlace de cualquiera
+const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual", d: "a6", e: "exteriores" };
 const plantaDelEnlace = () => ({ "#literatura": "b", "#b": "b", "#planos": "a", "#actual": "c", "#hoy": "c", "#c": "c",
-  "#a6": "d", "#contrapropuesta": "d", "#d": "d" })[location.hash];
+  "#a6": "d", "#contrapropuesta": "d", "#d": "d", "#exteriores": "e", "#exterior": "e", "#e": "e" })[location.hash];
 versionInicial = () => plantaDelEnlace() || "a";
 function elegirVersion(id) {
   ponerVersion(id);
@@ -630,6 +689,7 @@ $("ver-a").onclick = () => elegirVersion("a");
 $("ver-b").onclick = () => elegirVersion("b");
 $("ver-c").onclick = () => elegirVersion("c");
 $("ver-d").onclick = () => elegirVersion("d");
+$("ver-e").onclick = () => elegirVersion("e");
 addEventListener("hashchange", () => { const id = plantaDelEnlace(); if (id) ponerVersion(id); });
 // [/quitar-si-solo]
 // tarjeta del plano azul: agrandar / achicar y minimizar / mostrar (en el teléfono tapa buena parte de la maqueta)
@@ -863,7 +923,7 @@ async function iniciar() {
   requestAnimationFrame(cuadro);
   if (SOLO) document.documentElement.classList.add("una-version");
   await ponerVersion(versionInicial());
-  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, irParada, render, escena, orbita,
+  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, enfocar, irParada, render, escena, orbita,
     get caminante() { return caminante; }, get version() { return v; } };
 }
 

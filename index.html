@@ -26,10 +26,11 @@
 
 <!-- quitar-si-solo -->
 <nav id="versiones" class="versiones" role="tablist" aria-label="Qué planta se muestra">
-  <button id="ver-a" role="tab" class="activo" aria-selected="true">Según planos</button>
-  <button id="ver-b" role="tab" aria-selected="false">Según literatura</button>
-  <button id="ver-c" role="tab" aria-selected="false">Como hoy</button>
+  <button id="ver-a" role="tab" class="activo" aria-selected="true" aria-label="Según planos"><span class="largo">Según planos</span><span class="corto" aria-hidden="true">Planos</span></button>
+  <button id="ver-b" role="tab" aria-selected="false" aria-label="Según literatura"><span class="largo">Según literatura</span><span class="corto" aria-hidden="true">Literatura</span></button>
+  <button id="ver-c" role="tab" aria-selected="false" aria-label="Como hoy"><span class="largo">Como hoy</span><span class="corto" aria-hidden="true">Hoy</span></button>
   <button id="ver-d" role="tab" aria-selected="false" aria-label="Contrapropuesta A6"><span class="largo">Contrapropuesta A6</span><span class="corto" aria-hidden="true">A6</span></button>
+  <button id="ver-e" role="tab" aria-selected="false" aria-label="Exteriores"><span class="largo">Exteriores</span><span class="corto" aria-hidden="true">Exterior</span></button>
 </nav>
 <!-- /quitar-si-solo -->
 
@@ -47,7 +48,7 @@
     </span>
   </header>
   <canvas id="plano" width="760" height="400"></canvas>
-  <footer><span class="punto"></span> Usted está aquí · toque el plano para ir a un ambiente</footer>
+  <footer><span class="punto"></span> <span id="plano-pie">Usted está aquí · toque el plano para ir a un ambiente</span></footer>
   <span id="plano-asa" class="plano-asa" title="Arrastre esta esquina para achicar o agrandar el plano" aria-hidden="true"></span>
 </aside>
 

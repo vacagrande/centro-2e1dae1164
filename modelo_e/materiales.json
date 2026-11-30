@@ -1,0 +1,89 @@
+{
+ "k": 0.6287029930928627,
+ "materiales": {
+  "corte": {
+   "color": "#2E3338",
+   "rug": 1.0,
+   "luz": false
+  },
+  "vidrio": {
+   "color": "#BFD9E6",
+   "rug": 0.05,
+   "alfa": 0.22,
+   "luz": false
+  },
+  "ext_suelo": {
+   "color": "#FFFFFF",
+   "rug": 0.9,
+   "mapa": "exterior_suelo.jpg",
+   "tam": 1.0,
+   "unico": true
+  },
+  "ext_base": {
+   "color": "#CFCBC2",
+   "rug": 0.9
+  },
+  "ext_blanco": {
+   "color": "#F1F0EB",
+   "rug": 0.6
+  },
+  "ext_losa": {
+   "color": "#E4E0D7",
+   "rug": 0.8
+  },
+  "ext_piedra": {
+   "color": "#E8E0D0",
+   "rug": 0.7
+  },
+  "ext_vidrio": {
+   "color": "#5E87A6",
+   "rug": 0.12
+  },
+  "ext_gris": {
+   "color": "#B4B8BC",
+   "rug": 0.6
+  },
+  "ext_cesped": {
+   "color": "#549C3E",
+   "rug": 0.95
+  },
+  "ext_seto": {
+   "color": "#3A7032",
+   "rug": 0.95
+  },
+  "ext_copa": {
+   "color": "#3F7A36",
+   "rug": 0.95
+  },
+  "ext_copa_clara": {
+   "color": "#559447",
+   "rug": 0.95
+  },
+  "ext_palma": {
+   "color": "#4F9340",
+   "rug": 0.9
+  },
+  "ext_tronco": {
+   "color": "#8C7B66",
+   "rug": 0.9
+  },
+  "ext_estanque": {
+   "color": "#2C3448",
+   "rug": 0.15
+  },
+  "ext_espuma": {
+   "color": "#DCEAF0",
+   "rug": 0.4
+  },
+  "ext_centro": {
+   "color": "#F08A24",
+   "rug": 0.5,
+   "emite": [
+    "#F08A24",
+    2.0
+   ],
+   "luz": false
+  }
+ },
+ "k_lm": 0.7846728615285606
+}

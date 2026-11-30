@@ -27,6 +27,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: rgba(11,23,34,.78); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .03em; box-shadow: 0 4px 14px rgba(8,20,34,.25); will-change: transform; }
 .etiqueta::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 12px; background: rgba(11,23,34,.6); }
 .etiqueta:hover { background: var(--azul-covs); }
+/* maqueta de exteriores: el ala donde estaría el centro va en naranja, y no hay Caminar ni Paseo (solo se mira desde afuera) */
+.etiqueta.etiqueta-centro { background: var(--naranja); color: #1c1206; }
+.etiqueta.etiqueta-centro::after { background: var(--naranja); width: 2px; }
+.etiqueta.etiqueta-centro:hover { background: #ffa64a; }
+.exterior .modos { display: none; }
 
 /* ── carga ── */
 #carga { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: radial-gradient(1200px 700px at 50% 40%, #1f5aa6, #10305c 70%); color: #fff; transition: opacity .7s ease, visibility .7s; }

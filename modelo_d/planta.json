@@ -3,6 +3,13 @@
  "puerta_alto": 2.1,
  "antepecho": 0.9,
  "dintel_ventana": 2.4,
+ "ventanal": {
+  "z0": 0.0,
+  "z1": 2.7,
+  "paso": 1.3,
+  "travesano": 1.05,
+  "perfil": "aluminio_gris"
+ },
  "limites": [
   0,
   0,

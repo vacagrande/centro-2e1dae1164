@@ -61,6 +61,25 @@ export class Plano {
       ln.puntos.forEach(([x, y], i) => { const [a, b] = this.px(x, y); i ? g.lineTo(a, b) : g.moveTo(a, b); });
       g.stroke();
     }
+    // trazos sueltos (maqueta de exteriores: lindero, laguna, parqueos y arboleda), debajo de los edificios
+    const tz = (d.ui && d.ui.trazos) || {};
+    g.fillStyle = "rgba(125,205,255,.28)";
+    for (const pts of tz.agua || []) {
+      g.beginPath();
+      pts.forEach(([x, y], i) => { const [a, b] = this.px(x, y); i ? g.lineTo(a, b) : g.moveTo(a, b); });
+      g.closePath(); g.fill();
+    }
+    g.strokeStyle = "rgba(190,225,255,.6)"; g.lineWidth = 1;
+    for (const pts of tz.lineas || []) {
+      g.beginPath();
+      pts.forEach(([x, y], i) => { const [a, b] = this.px(x, y); i ? g.lineTo(a, b) : g.moveTo(a, b); });
+      g.stroke();
+    }
+    g.fillStyle = "rgba(190,225,255,.55)";
+    for (const [x, y, r] of tz.puntos || []) {
+      const [a, b] = this.px(x, y);
+      g.beginPath(); g.arc(a, b, Math.max(1.1, r * e), 0, 7); g.fill();
+    }
     // muros, columnas y fachadas
     g.fillStyle = "rgba(255,255,255,.95)";
     g.beginPath();
@@ -114,12 +133,20 @@ export class Plano {
     g.strokeStyle = "rgba(255,255,255,.7)"; g.setLineDash([2, 2]);
     for (const k of d.cortinas) { g.beginPath(); g.moveTo(...this.px(k[0], k[1])); g.lineTo(...this.px(k[2], k[3])); g.stroke(); }
     g.setLineDash([]);
+    // marcas en naranja (exteriores: el ala donde estaría el centro)
+    g.strokeStyle = "#f08a24"; g.lineWidth = 2.5;
+    for (const r of tz.marcas || []) {
+      const [a, b] = this.px(r[0], r[1]);
+      g.strokeRect(a, b, (r[2] - r[0]) * e, (r[3] - r[1]) * e);
+    }
     // rótulos
     g.fillStyle = "rgba(255,255,255,.96)"; g.textAlign = "center"; g.textBaseline = "middle";
     const rotulos = (d.ui && d.ui.rotulos) || ROTULOS;
+    const sobreBlanco = new Set((d.ui && d.ui.rotulos_oscuros) || []);       // rótulos que caen sobre un bloque blanco (edificios)
     for (const a of d.ambientes) {
       const t = rotulos[a.id];
       if (!t) continue;
+      g.fillStyle = sobreBlanco.has(a.id) ? "#173f78" : "rgba(255,255,255,.96)";
       const r = a.rects[0];
       const w = (r[2] - r[0]) * e;
       const tam = t.length < 3 ? 15 : Math.max(7, Math.min(11, w / (t.length * 0.62)));

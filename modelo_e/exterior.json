@@ -1,0 +1,85 @@
+{
+ "titulo": "El conjunto, por fuera",
+ "entrada": "Maqueta del conjunto donde iría el centro, dibujada por computadora sobre las láminas ilustrativas del promotor (alternativa 2). Sirve para ubicarse: qué edificio es cuál, por dónde se entra y dónde quedan los parqueos. No es un plano de obra: la escala es aproximada y las alturas son estimadas.",
+ "titulos": [
+  "El conjunto, en números aproximados",
+  "De dónde sale cada cosa",
+  "Lo que falta confirmar"
+ ],
+ "columnas": [
+  "Aproximado"
+ ],
+ "comparacion": [
+  {
+   "que": "Terreno dibujado, sin la laguna",
+   "celdas": [
+    "≈ 256 × 142 m"
+   ]
+  },
+  {
+   "que": "Edificio E1, cada ala",
+   "celdas": [
+    "≈ 43 × 19 m · 3 pisos"
+   ]
+  },
+  {
+   "que": "Edificios E2 y E3, cada cuerpo",
+   "celdas": [
+    "≈ 22 × 32 m · 4 pisos"
+   ]
+  },
+  {
+   "que": "Planta del centro, para comparar",
+   "celdas": [
+    "41,5 × 20,9 m"
+   ]
+  },
+  {
+   "que": "Estacionamientos dibujados",
+   "celdas": [
+    "≈ 440"
+   ]
+  },
+  {
+   "que": "Bulevar de la entrada",
+   "celdas": [
+    "≈ 19 × 86 m"
+   ]
+  }
+ ],
+ "metodo": "La planta del conjunto no trae escala. La saqué del ancho de los estacionamientos dibujados (supuse 2,5 m cada uno): salen 7,8 píxeles de la lámina por metro. Si esos puestos fueran más anchos o más angostos, todo cambia en la misma proporción; calculo un error de ±10 %.",
+ "origen": [
+  {
+   "titulo": "Dónde está cada cosa",
+   "marca": "lamina",
+   "texto": "Los tres edificios (E1, E2 y E3), sus puentes, el bulevar con la fuente, la laguna, los parqueos y la entrada con sus dos garitas están donde los pone la planta del conjunto."
+  },
+  {
+   "titulo": "Cómo se ven los edificios",
+   "marca": "lamina_ajuste",
+   "texto": "El marco blanco, el vidrio corrido, los techos verdes, las enramadas de la terraza y el puente entre cuerpos salen de la vista aérea y de la vista de fachadas. Es una maqueta: no tiene el detalle de esas imágenes."
+  },
+  {
+   "titulo": "Medidas y alturas",
+   "marca": "estimado",
+   "texto": "La escala la estimé con el ancho de los parqueos. Las alturas tampoco vienen: en la vista aérea se cuentan 4 pisos en E2 y E3 y 3 en E1, y puse 4 m por piso."
+  },
+  {
+   "titulo": "Aquí estaría el centro",
+   "marca": "deducido",
+   "texto": "Un ala del E1 mide casi lo mismo que la planta del centro, y es el único edificio con una fachada larga hacia los parqueos y la otra hacia la avenida, como anota el esquema A6. En el A6 los ascensores quedan a la izquierda, junto al puente: eso solo calza con el ala derecha, la del filo naranja. El piso no se sabe."
+  },
+  {
+   "titulo": "Árboles, palmas y colores",
+   "marca": "lamina_ajuste",
+   "texto": "Las 113 palmas y los 128 árboles van donde la planta los dibuja (ubicados a ojo), pero su forma y los colores del suelo son ilustrativos."
+  }
+ ],
+ "preguntas": [
+  "¿En qué edificio, ala y piso va el centro? Lo marqué en el ala derecha del E1 por deducción.",
+  "¿Cuánto mide de verdad algún edificio o el terreno? Con una sola medida real se corrige toda la maqueta.",
+  "¿Hacia dónde queda el norte? Las láminas no lo indican.",
+  "¿Cuántos pisos tiene cada edificio y cuánto mide cada piso?",
+  "¿Por dónde llega el paciente desde los parqueos hasta el centro: qué puerta y qué ascensor?"
+ ]
+}
