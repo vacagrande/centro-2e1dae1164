@@ -640,10 +640,50 @@ function rotularBotonesPlano() {
   tam.title = grande ? "Achicar el plano" : "Agrandar el plano"; tam.setAttribute("aria-label", tam.title); tam.setAttribute("aria-pressed", grande);
   min.title = mini ? "Mostrar el plano" : "Minimizar el plano"; min.setAttribute("aria-label", min.title); min.setAttribute("aria-expanded", !mini);
 }
-$("plano-tam").onclick = (e) => { e.stopPropagation(); tarjetaPlano.classList.toggle("grande"); rotularBotonesPlano(); };
+$("plano-tam").onclick = (e) => {
+  e.stopPropagation(); tarjetaPlano.style.width = ""; tarjetaPlano.classList.remove("angosto");
+  tarjetaPlano.classList.toggle("grande"); rotularBotonesPlano();
+};
 $("plano-min").onclick = (e) => { e.stopPropagation(); tarjetaPlano.classList.toggle("mini"); rotularBotonesPlano(); };
 tarjetaPlano.addEventListener("click", () => {            // minimizado: tocar la pastilla en cualquier parte lo abre
   if (tarjetaPlano.classList.contains("mini")) { tarjetaPlano.classList.remove("mini"); rotularBotonesPlano(); }
+});
+// asa de la esquina: arrastrarla deja el plano del tamaño que se quiera (el alto sigue al ancho)
+const asaPlano = $("plano-asa");
+let arrastrePlano = null;
+function limitesPlano(razon) {
+  const r = tarjetaPlano.getBoundingClientRect();
+  return [150, Math.max(150, Math.min(innerWidth - r.left - 8, (innerHeight - r.top - 12) * razon))];
+}
+function moverPlano(e) {
+  if (!arrastrePlano) return;
+  const [min, max] = limitesPlano(arrastrePlano.razon);
+  const dx = e.clientX - arrastrePlano.x, dy = (e.clientY - arrastrePlano.y) * arrastrePlano.razon;
+  const ancho = Math.min(max, Math.max(min, arrastrePlano.ancho + (Math.abs(dx) > Math.abs(dy) ? dx : dy)));
+  tarjetaPlano.classList.remove("grande");
+  tarjetaPlano.style.width = Math.round(ancho) + "px";
+  tarjetaPlano.classList.toggle("angosto", ancho < 300);      // en chico sobran el subtítulo y la leyenda
+}
+function soltarPlano() {
+  if (!arrastrePlano) return;
+  arrastrePlano = null;
+  void tarjetaPlano.offsetWidth;                           // fija el tamaño final antes de devolverle la animación (si no, «rebota»)
+  tarjetaPlano.classList.remove("arrastrando"); rotularBotonesPlano();
+  removeEventListener("pointermove", moverPlano); removeEventListener("pointerup", soltarPlano); removeEventListener("pointercancel", soltarPlano);
+}
+asaPlano.addEventListener("pointerdown", (e) => {
+  e.preventDefault(); e.stopPropagation();
+  try { asaPlano.setPointerCapture(e.pointerId); } catch (err) { /* sin captura igual sirve: se escucha en toda la ventana */ }
+  const r = tarjetaPlano.getBoundingClientRect();
+  arrastrePlano = { x: e.clientX, y: e.clientY, ancho: r.width, razon: r.width / r.height };
+  tarjetaPlano.classList.add("arrastrando");
+  addEventListener("pointermove", moverPlano); addEventListener("pointerup", soltarPlano); addEventListener("pointercancel", soltarPlano);
+});
+asaPlano.addEventListener("click", (e) => e.stopPropagation());
+addEventListener("resize", () => {                         // al girar el teléfono o achicar la ventana, que no se salga
+  if (!tarjetaPlano.style.width) return;
+  const r = tarjetaPlano.getBoundingClientRect(), [min, max] = limitesPlano(r.width / r.height);
+  tarjetaPlano.style.width = Math.round(Math.min(max, Math.max(min, r.width))) + "px";
 });
 $("plano").addEventListener("click", (e) => { if (v && v.plano) irA(...v.plano.aMetros(e)); });
 $("btn-lista").onclick = () => { $("lista").hidden = !$("lista").hidden; };

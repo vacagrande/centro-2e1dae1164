@@ -61,6 +61,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tarjeta-plano.mini #plano, .tarjeta-plano.mini footer, .tarjeta-plano.mini header em, .tarjeta-plano.mini #plano-titulo,
 .tarjeta-plano.mini #plano-tam, .tarjeta-plano.mini .ico-min { display: none; }
 .tarjeta-plano.mini .plano-corto, .tarjeta-plano.mini .ico-abrir { display: block; }
+/* asa de la esquina: se arrastra (ratón o dedo) para dejar el plano del tamaño que se quiera */
+.plano-asa { position: absolute; right: 0; bottom: 0; width: 28px; height: 28px; cursor: nwse-resize; touch-action: none; border-radius: 0 0 6px 0; }
+.plano-asa::before { content: ""; position: absolute; right: 5px; bottom: 5px; width: 12px; height: 12px; opacity: .8;
+  background: linear-gradient(135deg, transparent 0 34%, #fff 34% 44%, transparent 44% 58%, #fff 58% 68%, transparent 68% 82%, #fff 82% 92%, transparent 92%); }
+.plano-asa:hover::before { opacity: 1; }
+.tarjeta-plano.mini .plano-asa { display: none; }
+.tarjeta-plano.arrastrando { transition: none; }
+.tarjeta-plano.angosto header em, .tarjeta-plano.angosto footer { display: none; }
 #plano { display: block; width: 100%; height: auto; cursor: crosshair; border-radius: 2px; }
 .tarjeta-plano footer { display: flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 500; opacity: .85; padding: 7px 2px 0; }
 .punto { width: 9px; height: 9px; border-radius: 50%; background: var(--naranja); box-shadow: 0 0 0 3px rgba(240,138,36,.3); flex: none; }
@@ -220,6 +228,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .tarjeta-plano.grande { width: auto; right: calc(10px + env(safe-area-inset-right, 0px)); top: calc(58px + env(safe-area-inset-top, 0px)); }
   .tarjeta-plano.grande:not(.mini) footer { display: flex; }
   .tarjeta-plano.mini { right: auto; }
+  .plano-asa { width: 40px; height: 40px; }
+  .plano-asa::before { width: 15px; height: 15px; right: 6px; bottom: 6px; }
   .ficha, .ficha.en-paseo { top: auto; width: auto; }
   .paseo-texto { font-size: 13px; line-height: 1.45; }
   .fue-entrada { font-size: 15px; }
