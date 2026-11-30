@@ -65,9 +65,19 @@
    "texto": "La escala la estimé con el ancho de los parqueos. Las alturas tampoco vienen: en la vista aérea se cuentan 4 pisos en E2 y E3 y 3 en E1, y puse 4 m por piso."
   },
   {
-   "titulo": "Aquí estaría el centro",
-   "marca": "deducido",
-   "texto": "Un ala del E1 mide casi lo mismo que la planta del centro, y es el único edificio con una fachada larga hacia los parqueos y la otra hacia la avenida, como anota el esquema A6. En el A6 los ascensores quedan a la izquierda, junto al puente: eso solo calza con el ala derecha, la del filo naranja. El piso no se sabe."
+   "titulo": "Nuestro edificio",
+   "marca": "familia",
+   "texto": "El terreno queda entre Aires del Batán y Laguna del Sol, y nuestro edificio es el más cercano a Laguna del Sol: el E1 (dicho por la familia el 30/nov/2026). Que el centro vaya en el ala del filo naranja es deducción mía: mide casi lo mismo que la planta del centro y en el esquema A6 los ascensores quedan al norte, junto al puente. El piso no se sabe."
+  },
+  {
+   "titulo": "Dónde queda el norte",
+   "marca": "mapa",
+   "texto": "La avenida de la lámina es la Av. Samborondón, que frente al terreno corre casi exacto de sur a norte (rumbo 358°, medido en OpenStreetMap). Por eso el norte queda a la izquierda (Aires del Batán), el sur a la derecha (Laguna del Sol), el este arriba (la laguna) y el oeste abajo (la avenida). Coincide con la flecha del esquema A6."
+  },
+  {
+   "titulo": "Prueba de sol",
+   "marca": "calculado",
+   "texto": "El botón «Prueba de sol» pone el sol donde está a esa hora y fecha en este sitio (2,08° de latitud sur). A la cara de los parqueos y la laguna le da toda la mañana, hasta cerca del mediodía; a la de la avenida, toda la tarde. En junio el sol pasa por el norte y en diciembre por el sur. No cuenta nubes ni construcciones vecinas que no están en la lámina."
   },
   {
    "titulo": "Árboles, palmas y colores",
@@ -76,9 +86,8 @@
   }
  ],
  "preguntas": [
-  "¿En qué edificio, ala y piso va el centro? Lo marqué en el ala derecha del E1 por deducción.",
+  "¿En qué ala y en qué piso del E1 va el centro? Lo marqué en el ala sur, la más cercana a Laguna del Sol, por deducción.",
   "¿Cuánto mide de verdad algún edificio o el terreno? Con una sola medida real se corrige toda la maqueta.",
-  "¿Hacia dónde queda el norte? Las láminas no lo indican.",
   "¿Cuántos pisos tiene cada edificio y cuánto mide cada piso?",
   "¿Por dónde llega el paciente desde los parqueos hasta el centro: qué puerta y qué ascensor?"
  ]

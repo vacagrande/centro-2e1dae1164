@@ -111,8 +111,8 @@
  "ambientes": [
   {
    "id": "centro",
-   "nombre": "Aquí estaría el centro (por confirmar)",
-   "medidas": "ala derecha del E1",
+   "nombre": "Nuestro edificio (E1): aquí iría el centro",
+   "medidas": "el más cercano a Laguna del Sol · ala y piso por confirmar",
    "zona": "comun",
    "rects": [
     [
@@ -3917,8 +3917,9 @@
     ]
    ]
   },
+  "norte": 358,
   "cortos_tel": {
-   "centro": "¿Centro aquí?"
+   "centro": "Centro aquí"
   },
   "alturas": {
    "centro": 2.5,
@@ -3943,7 +3944,7 @@
    "entrada"
   ],
   "cortos": {
-   "centro": "Aquí estaría el centro",
+   "centro": "Aquí iría el centro",
    "e1": "E1",
    "e2": "E2",
    "e3": "E3",
@@ -3974,7 +3975,6 @@
      "avenida"
     ]
    ]
-  ],
-  "norte": 358
+  ]
  }
 }

@@ -69,9 +69,9 @@
    "texto": "La del taller de JMV cae junto a una columna y queda de 0,75 m. La del baño para personas con discapacidad abre hacia adentro de un cuarto de 1,58 m de ancho; lo habitual es que abra hacia afuera (criterio general: no revisé la norma ecuatoriana)."
   },
   {
-   "marca": "revisar",
+   "marca": "a6",
    "titulo": "Dónde queda el norte",
-   "texto": "El A6 pone el norte a la izquierda del plano (tomado del mapa del promotor) y pide confirmarlo. En las otras tres pestañas llamé «norte» al lado de arriba; si el A6 tiene razón, ese lado es el este (sol de la mañana, parqueos) y mis rótulos de orientación están mal. La maqueta no cambia: solo los nombres."
+   "texto": "El A6 pone el norte a la izquierda del plano, y la ubicación lo confirma: el terreno queda entre Aires del Batán (al norte) y Laguna del Sol (al sur), con la Av. Samborondón al oeste. Las ventanas de arriba del plano miran al este (sol de la mañana) y las de abajo al oeste (sol de la tarde): se ve con el botón «Prueba de sol». En las otras tres pestañas llamé «norte» al lado de arriba: ese rótulo está mal y falta corregirlo. La maqueta no cambia: solo los nombres."
   }
  ],
  "preguntas": [
@@ -80,7 +80,7 @@
   "La ventanilla de esterilización: ¿a qué altura y de qué ancho la quieren? ¿Con vidrio corredizo o abierta?",
   "¿Cuántos puestos hacen falta en pre y post operatorio? Puse tres sillones y dos camillas.",
   "La Expansión: ¿se amuebla como auditorio o se deja vacía por ahora?",
-  "El norte del edificio (lo pide confirmar el mismo A6)."
+  "¿En qué piso del edificio va el centro? Arriba nada le da sombra; en planta baja, las palmas y los otros edificios sí."
  ],
  "comparacion": [
   {

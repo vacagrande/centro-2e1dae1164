@@ -74,7 +74,7 @@ const VERSIONES = {
     nombre: "Exteriores", dir: "modelo_e", img: "img_e", notas: "exterior.json", exterior: true, sol: true, lm: ["suelo", "edificios"],
     resumen: "≈ 318 × 160 m · escala aproximada · alturas estimadas",
     imagenes: [["01-vista-aerea", "El conjunto, desde la avenida"], ["02-planta", "El conjunto, desde arriba"],
-      ["03-edificio-e1", "Edificio E1: en el ala del filo naranja estaría el centro (por confirmar)"],
+      ["03-edificio-e1", "Nuestro edificio (E1): el centro iría en el ala del filo naranja"],
       ["04-bulevar", "La entrada: bulevar de palmas, fuente y laguna"], ["05-laguna", "Desde la laguna, hacia la avenida"]],
   },
   // [/quitar-si-solo]
@@ -104,7 +104,8 @@ Object.assign(MARCA, { a6: ["Así está en el esquema A6", "plano"], a6_ajuste: 
   a6_mio: ["No está en el A6: lo puse yo", "mio"], revisar: ["Para revisar", "revisar"] });
 // maqueta de «Exteriores»: qué viene de las láminas del conjunto, qué estimé y qué es deducción
 Object.assign(MARCA, { lamina: ["Así está en la lámina del conjunto", "plano"], lamina_ajuste: ["De las láminas, simplificado", "mixto"],
-  estimado: ["Estimado por mí", "mio"], deducido: ["Deducción mía, por confirmar", "revisar"] });
+  estimado: ["Estimado por mí", "mio"], deducido: ["Deducción mía, por confirmar", "revisar"],
+  mapa: ["Medido en el mapa público", "plano"], calculado: ["Calculado para este sitio", "guia"] });
 // [/quitar-si-solo]
 const FUERZA = { guia: ["Guía o norma", "guia"], estudio: ["Estudio publicado", "estudio"], criterio: ["Criterio propio", "mio"] };
 // [quitar-si-solo]
@@ -273,7 +274,8 @@ function ponerSol() {
     return;
   }
   $("sol-texto").textContent = `${cuando} · el sol viene del ${RUMBOS[Math.round(az / 45) % 8]}, a ${Math.round(alt)}° de altura`;
-  const dan = CARAS.map(([mira, nombre, afuera, adentro]) => [ca * Math.cos((az - mira) * RAD), nombre, v.cfg.exterior ? afuera : adentro])
+  const giro = SITIO.rumboIzquierda - 360;               // el edificio va paralelo a la avenida: sus caras miran 2° corridas
+  const dan = CARAS.map(([mira, nombre, afuera, adentro]) => [ca * Math.cos((az - mira - giro) * RAD), nombre, v.cfg.exterior ? afuera : adentro])
     .filter((c) => c[0] > 0.14).sort((a, b) => b[0] - a[0])
     .map(([f, nombre, que]) => `${nombre} (${que})${f > 0.55 ? ", de lleno" : ", de refilón"}`);
   $("sol-caras").textContent = dan.length ? "Sol directo en la cara " + dan.join(" y en la ") + "."
