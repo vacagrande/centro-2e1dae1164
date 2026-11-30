@@ -55,7 +55,7 @@ const VERSIONES = {
       ["21-cuarto-de-preparacion", "Cuarto de preparación, enfrente de la recepción"], ["19-recuperacion", "Recuperación"]],
   },
   d: {
-    nombre: "Contrapropuesta A6", dir: "modelo_d", img: "img_d", notas: "a6.json", resumen: "Esquema A6 a escala · mismo contorno, 41,5 × 20,9 m",
+    nombre: "Contrapropuesta A6", dir: "modelo_d", img: "img_d", notas: "a6.json", sol: true, resumen: "Esquema A6 a escala · mismo contorno, 41,5 × 20,9 m",
     imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-otra-esquina", "Maqueta desde la otra esquina"],
       ["03-llegada", "Llegada: hall de acceso, con la recepción al fondo"], ["04-sala", "Recepción y sala de espera"],
       ["05-sala-abierta", "La sala, abierta al pasillo público"], ["06-pasillo-publico", "Pasillo público"],
@@ -71,7 +71,7 @@ const VERSIONES = {
   // «Exteriores»: maqueta del conjunto (plano/planta_e.py, blender/exterior.py). Solo se mira desde afuera: no se
   // camina ni tiene paseo; al tocar un nombre o el plano la cámara se acerca a esa parte.
   e: {
-    nombre: "Exteriores", dir: "modelo_e", img: "img_e", notas: "exterior.json", exterior: true, lm: ["suelo", "edificios"],
+    nombre: "Exteriores", dir: "modelo_e", img: "img_e", notas: "exterior.json", exterior: true, sol: true, lm: ["suelo", "edificios"],
     resumen: "≈ 318 × 160 m · escala aproximada · alturas estimadas",
     imagenes: [["01-vista-aerea", "El conjunto, desde la avenida"], ["02-planta", "El conjunto, desde arriba"],
       ["03-edificio-e1", "Edificio E1: en el ala del filo naranja estaría el centro (por confirmar)"],
@@ -127,7 +127,7 @@ orbita.target.copy(CENTRO);
 const VISTA_MAQUETA = new THREE.Vector3(20.7, 35, 44.5);
 camara.position.copy(VISTA_MAQUETA);
 
-const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1 };
+const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1, sol: null };
 let v = null;                         // la planta que se está viendo: { id, cfg, datos, tabla, raiz, grupos, tapas, mapa, plano, paseo, … }
 let caminante = null, entorno = null, espejo = null;
 const texBase = new Map();            // texturas de materiales (se comparten entre las dos plantas)
@@ -158,6 +158,136 @@ function fondo() {
     espejo.rotation.x = -Math.PI / 2; espejo.position.y = -0.004;
     escena.add(espejo);
   }
+}
+
+// ── Prueba de sol (pestañas con `sol: true`): el sol real del sitio, con las sombras calculadas al momento.
+// Sitio: la franja entre Aires del Batán (al norte) y Laguna del Sol (al sur), al este de la Av. Samborondón; lo dijo el
+// usuario el 30/nov/2026 y las coordenadas y el rumbo de la avenida salen de OpenStreetMap. En las láminas la avenida
+// va abajo: la IZQUIERDA del plano apunta al rumbo 358° (casi el norte exacto) y arriba queda el este, que es también
+// lo que anota el esquema de zonificación. Hora de Ecuador (UTC−5).
+const SITIO = { lat: -2.081, lon: -79.8725, huso: -5, rumboIzquierda: 358 };
+const RAD = Math.PI / 180;
+function posicionSol(dia, hora) {                 // día del año (1–365) y hora local con decimales → rumbo y altura, en grados
+  const g = 2 * Math.PI / 365 * (dia - 1 + (hora - 12) / 24);
+  const eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+  const dec = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g)
+    - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+  const ha = ((hora * 60 + eq + 4 * SITIO.lon - 60 * SITIO.huso) / 4 - 180) * RAD, la = SITIO.lat * RAD;
+  const alt = Math.asin(Math.sin(la) * Math.sin(dec) + Math.cos(la) * Math.cos(dec) * Math.cos(ha));
+  const az = (Math.atan2(Math.sin(ha), Math.cos(ha) * Math.sin(la) - Math.tan(dec) * Math.cos(la)) / RAD + 540) % 360;
+  return { az, alt: alt / RAD };
+}
+// rumbo (grados desde el norte, en el sentido del reloj) → dirección sobre el suelo del modelo (x: derecha del plano, z: abajo)
+const haciaRumbo = (r) => { const a = (r - SITIO.rumboIzquierda) * RAD; return [-Math.cos(a), -Math.sin(a)]; };
+const RUMBOS = ["norte", "noreste", "este", "sureste", "sur", "suroeste", "oeste", "noroeste"];
+const FECHAS_SOL = { 172: "21 de junio", 80: "21 de marzo", 266: "23 de septiembre", 355: "21 de diciembre" };
+// las cuatro caras del edificio: hacia dónde mira cada una y qué tiene (afuera / adentro)
+const CARAS = [[90, "este", "parqueos y laguna", "pasillo de médicos"], [270, "oeste", "avenida", "quirófanos, expansión y óptica"],
+  [180, "sur", "hacia Laguna del Sol", "taller y bodega"], [0, "norte", "el puente, hacia Aires del Batán", "hall de ascensores"]];
+const luzSol = new THREE.DirectionalLight(0xffffff, 0), luzCielo = new THREE.HemisphereLight(0xdcebff, 0xb5ae9f, 0);
+luzSol.castShadow = true; luzSol.visible = luzCielo.visible = false;
+luzSol.shadow.mapSize.set(LIVIANO ? 2048 : 4096, LIVIANO ? 2048 : 4096);
+Object.assign(luzSol.shadow.camera, { left: -31, right: 31, top: 31, bottom: -31, near: 1, far: 220 });
+luzSol.shadow.bias = -0.0004; luzSol.shadow.normalBias = 0.02;
+luzSol.shadow.autoUpdate = false;                 // la escena no se mueve: las sombras se recalculan solo cuando cambia el sol
+escena.add(luzSol, luzSol.target, luzCielo);
+render.shadowMap.enabled = true; render.shadowMap.type = THREE.PCFSoftShadowMap;
+const SOL_BAJO = new THREE.Color(0xffb36b), SOL_ALTO = new THREE.Color(0xfff4e2), SOL_ADENTRO = new THREE.Color(0xffdf9e);
+
+// viste el modelo para la prueba de sol. Afuera: materiales que reciben luz y sombra (sin la luz horneada). Adentro: se
+// conserva la luz horneada y encima va una capa que SUMA el sol directo donde de verdad llega (entra por los vidrios;
+// el cielo raso lo tapa aunque en la maqueta no se dibuje).
+function vestirSol(con) {
+  const tabla = v.tabla.materiales;
+  const lambert = (o, extra) => {
+    let m = v.matSol.get(o.material.name);
+    if (!m) {
+      const spec = tabla[o.material.name] || {};
+      m = new THREE.MeshLambertMaterial({ color: new THREE.Color(spec.color || "#ffffff"), map: o.material.map || null, ...extra });
+      m.name = o.material.name; v.matSol.set(m.name, m); v.basura.push(m);
+    }
+    return m;
+  };
+  const pasa = (spec) => spec.alfa !== undefined && spec.alfa < 1;           // cristales: el sol los atraviesa
+  if (v.cfg.exterior) {
+    v.raiz.traverse((o) => {
+      if (!o.isMesh) return;
+      if (!con) { if (o.userData.base) { o.material = o.userData.base; o.userData.base = null; } o.castShadow = o.receiveShadow = false; return; }
+      const spec = tabla[o.material.name] || {};
+      if (pasa(spec) || spec.emite || spec.luz === false) return;
+      o.userData.base = o.material; o.material = lambert(o); o.castShadow = o.receiveShadow = true;
+    });
+    return;
+  }
+  if (con && !v.capasSol) {
+    v.capasSol = [];
+    const soloSombra = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false }); v.basura.push(soloSombra);
+    for (const [nombre, grupo] of Object.entries(v.grupos)) {
+      if (nombre === "vidrios") continue;
+      if (SOLO_ADENTRO.has(nombre)) {
+        if (nombre !== "techo") continue;
+        const copia = grupo.clone(true);
+        copia.traverse((o) => { if (o.isMesh) { o.material = soloSombra; o.castShadow = true; } });
+        v.raiz.add(copia); v.capasSol.push(copia);
+        continue;
+      }
+      const nuevas = [];
+      grupo.traverse((o) => {
+        if (!o.isMesh) return;
+        const spec = tabla[o.material.name] || {};
+        if (pasa(spec)) return;
+        o.userData.daSombra = true;
+        if (spec.emite || spec.luz === false || spec.metal > 0.5) return;
+        const capa = new THREE.Mesh(o.geometry, lambert(o, { blending: THREE.AdditiveBlending, transparent: true, depthWrite: false,
+          polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -2 }));
+        capa.receiveShadow = true; capa.renderOrder = 2;
+        nuevas.push([o, capa]);
+      });
+      for (const [o, capa] of nuevas) { o.add(capa); v.capasSol.push(capa); }
+    }
+  }
+  for (const c of v.capasSol || []) c.visible = con;
+  v.raiz.traverse((o) => { if (o.isMesh && o.userData.daSombra) o.castShadow = con; });
+}
+
+const horaTexto = (min) => `${Math.floor(min / 60)}:${String(Math.round(min % 60)).padStart(2, "0")}`;
+function ponerSol() {
+  const s = estado.sol;
+  if (!s || !v) return;
+  const { az, alt } = posicionSol(s.dia, s.min / 60);
+  const [dx, dz] = haciaRumbo(az), ca = Math.cos(alt * RAD), sa = Math.sin(alt * RAD);
+  const fuerza = Math.min(1, Math.max(0, alt / 12));                  // cerca del horizonte el sol casi no alumbra
+  luzSol.target.position.set(CENTRO.x, 0, CENTRO.z + 0.6);
+  luzSol.position.set(CENTRO.x + dx * ca * 95, Math.max(0.03, sa) * 95, CENTRO.z + 0.6 + dz * ca * 95);
+  // adentro el sol se SUMA a la luz horneada: va más suave y dorado, para que la mancha se distinga sin quemarse
+  luzSol.color.copy(SOL_BAJO).lerp(v.cfg.exterior ? SOL_ALTO : SOL_ADENTRO, fuerza);
+  luzSol.intensity = (v.cfg.exterior ? 3.5 : 1.5) * fuerza;
+  luzCielo.intensity = v.cfg.exterior ? 0.4 + 0.5 * fuerza : 0;
+  luzSol.shadow.needsUpdate = true;
+  $("sol-hora").value = Math.round(s.min); $("sol-hora-v").textContent = horaTexto(s.min);
+  for (const b of document.querySelectorAll("#sol-fechas button")) b.classList.toggle("activo", Number(b.dataset.dia) === s.dia);
+  const cuando = `${horaTexto(s.min)} · ${FECHAS_SOL[s.dia]}`;
+  if (alt <= 0) {
+    $("sol-texto").textContent = `${cuando} · ${s.min < 720 ? "el sol todavía no sale" : "el sol ya se ocultó"}`;
+    $("sol-caras").textContent = "";
+    return;
+  }
+  $("sol-texto").textContent = `${cuando} · el sol viene del ${RUMBOS[Math.round(az / 45) % 8]}, a ${Math.round(alt)}° de altura`;
+  const dan = CARAS.map(([mira, nombre, afuera, adentro]) => [ca * Math.cos((az - mira) * RAD), nombre, v.cfg.exterior ? afuera : adentro])
+    .filter((c) => c[0] > 0.14).sort((a, b) => b[0] - a[0])
+    .map(([f, nombre, que]) => `${nombre} (${que})${f > 0.55 ? ", de lleno" : ", de refilón"}`);
+  $("sol-caras").textContent = dan.length ? "Sol directo en la cara " + dan.join(" y en la ") + "."
+    : "El sol está casi encima: da en el techo y apenas roza las fachadas.";
+}
+
+function modoSol(activo) {
+  activo = !!(activo && v && v.cfg.sol);
+  if (activo === !!estado.sol) return;
+  if (activo) { estado.sol = { dia: 172, min: 630, anda: false }; vestirSol(true); } else { vestirSol(false); estado.sol = null; }
+  $("sol-caja").hidden = !activo || estado.modo === "paseo";
+  $("btn-sol").classList.toggle("activo", activo); $("btn-sol").setAttribute("aria-pressed", activo);
+  luzSol.visible = activo; luzCielo.visible = activo && !!v.cfg.exterior;
+  ponerSol();
 }
 
 // ── materiales: la tabla viene de Blender (materiales.json); la luz ya está horneada
@@ -279,7 +409,8 @@ async function cargarVersion(id) {
     }
   }
   if (paseo) prepararPaseo(paseo);
-  return { id, cfg, datos, tabla, paseo, literatura, actual, raiz: gltf.scene, grupos, tapas, basura, mapa: new Mapa(datos) };
+  return { id, cfg, datos, tabla, paseo, literatura, actual, raiz: gltf.scene, grupos, tapas, basura, mapa: new Mapa(datos),
+    matSol: new Map(), capasSol: null };
 }
 
 function descartar(ver) {
@@ -304,6 +435,7 @@ async function ponerVersion(id) {
   $("carga").classList.remove("listo");
   try {
     const nueva = await cargarVersion(id);
+    modoSol(false);
     if (v) descartar(v);
     v = nueva;
     escena.add(v.raiz); escena.add(v.tapas);
@@ -339,6 +471,7 @@ function vestirInterfaz() {
   if ($("btn-fuentes")) { $("btn-fuentes").hidden = !(v.literatura || v.actual); $("btn-fuentes").textContent = v.actual ? "Notas" : "Fuentes"; }
   $("gal-rotulo").textContent = SOLO ? "Renders del modelo" : "Renders del modelo · " + v.cfg.nombre;
   $("btn-lista").firstChild.nodeValue = (v.cfg.exterior ? "Lugares" : "Ambientes") + " ";
+  $("btn-sol").hidden = !v.cfg.sol;
   $("plano-pie").textContent = v.cfg.exterior ? "Toque el plano para acercarse a esa parte del conjunto"
     : "Usted está aquí · toque el plano para ir a un ambiente";
   crearEtiquetas();
@@ -447,6 +580,7 @@ function ponerModo(modo, inmediato) {
   estado.ambiente = -2;
   $("paseo-caja").hidden = modo !== "paseo";
   $("ficha-botones").hidden = modo === "paseo";
+  $("sol-caja").hidden = !estado.sol || modo === "paseo";
   $("ficha").classList.toggle("en-paseo", modo === "paseo");
   if (modo === "paseo") $("lista").hidden = true;
   if (modo === "maqueta") {
@@ -638,6 +772,11 @@ function cuadro(ahora) {
   if (lienzo.width !== Math.floor(w * render.getPixelRatio()) || lienzo.height !== Math.floor(h * render.getPixelRatio())) {
     render.setSize(w, h, false); camara.aspect = w / h; camara.updateProjectionMatrix();
   }
+  if (estado.sol && estado.sol.anda) {                 // «ver pasar el día»: de 6:00 a 18:30 en unos 15 segundos
+    estado.sol.min = Math.min(1110, estado.sol.min + dt * 50);
+    if (estado.sol.min >= 1110) { estado.sol.anda = false; $("sol-dia").textContent = "▶ Ver pasar el día"; }
+    ponerSol();
+  }
   const an = estado.anim;
   if (an) {
     an.t = Math.min(1, an.t + dt / an.seg);
@@ -748,6 +887,16 @@ addEventListener("resize", () => {                         // al girar el teléf
   tarjetaPlano.style.width = Math.round(Math.min(max, Math.max(min, r.width))) + "px";
 });
 $("plano").addEventListener("click", (e) => { if (v && v.plano) irA(...v.plano.aMetros(e)); });
+$("btn-sol").onclick = () => { modoSol(!estado.sol); $("lista").hidden = true; };
+$("sol-hora").oninput = (e) => { if (!estado.sol) return; estado.sol.anda = false; $("sol-dia").textContent = "▶ Ver pasar el día"; estado.sol.min = Number(e.target.value); ponerSol(); };
+for (const b of document.querySelectorAll("#sol-fechas button")) b.onclick = () => { if (estado.sol) { estado.sol.dia = Number(b.dataset.dia); ponerSol(); } };
+$("sol-dia").onclick = () => {
+  const s = estado.sol;
+  if (!s) return;
+  s.anda = !s.anda;
+  if (s.anda && s.min >= 1105) s.min = 360;
+  $("sol-dia").textContent = s.anda ? "❚❚ Pausa" : "▶ Ver pasar el día";
+};
 $("btn-lista").onclick = () => { $("lista").hidden = !$("lista").hidden; };
 $("paseo-ant").onclick = () => estado.paseo && irParada(estado.paseo.i - 1);
 $("paseo-sig").onclick = () => estado.paseo && irParada(estado.paseo.i + (estado.paseo.fase === "caminar" ? 0 : 1));
@@ -925,7 +1074,7 @@ async function iniciar() {
   requestAnimationFrame(cuadro);
   if (SOLO) document.documentElement.classList.add("una-version");
   await ponerVersion(versionInicial());
-  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, enfocar, irParada, render, escena, orbita,
+  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, enfocar, irParada, render, escena, orbita, modoSol, ponerSol, posicionSol,
     get caminante() { return caminante; }, get version() { return v; } };
 }
 

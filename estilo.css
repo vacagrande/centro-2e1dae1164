@@ -32,6 +32,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .etiqueta.etiqueta-centro::after { background: var(--naranja); width: 2px; }
 .etiqueta.etiqueta-centro:hover { background: #ffa64a; }
 .exterior .modos { display: none; }
+/* prueba de sol: botón y tablero dentro de la ficha */
+.ficha-botones { flex-wrap: wrap; }
+.ficha-botones #btn-lista { flex: 1 1 0; min-width: 6.5em; }
+.ficha-botones .btn-lista.btn-sol { flex: 0 0 100%; justify-content: center; }      /* en su propia fila, a todo el ancho */
+.btn-sol.activo { background: var(--naranja); border-color: var(--naranja); color: #1c1206; }
+.sol { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(11,23,34,.12); }
+.sol-texto { margin: 0 0 8px; font-size: 13px; font-weight: 700; line-height: 1.35; }
+.sol-fila { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 12px; font-weight: 700; }
+.sol-fila input[type="range"] { flex: 1 1 auto; min-width: 0; accent-color: var(--naranja); height: 26px; }
+.sol-fila output { min-width: 40px; text-align: right; font-variant-numeric: tabular-nums; }
+.sol-fechas { flex-wrap: wrap; gap: 6px; }
+.sol-fechas button { border: 1px solid rgba(11,23,34,.18); background: #fff; border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+.sol-fechas button.activo { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.sol-fechas .sol-ver { margin-left: auto; background: var(--azul-covs); border-color: var(--azul-covs); color: #fff; }
+.sol-nota { margin: 0; font-size: 12px; line-height: 1.4; color: rgba(11,23,34,.78); }
 
 /* ── carga ── */
 #carga { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: radial-gradient(1200px 700px at 50% 40%, #1f5aa6, #10305c 70%); color: #fff; transition: opacity .7s ease, visibility .7s; }

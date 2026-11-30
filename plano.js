@@ -154,6 +154,17 @@ export class Plano {
       const [x, y] = this.px((r[0] + r[2]) / 2, (r[1] + r[3]) / 2);
       g.fillText(t, x, y);
     }
+    // norte: flecha en la esquina de abajo a la derecha (ui.norte = rumbo, en grados, hacia donde apunta la IZQUIERDA del plano)
+    if (d.ui && d.ui.norte !== undefined) {
+      const a = (0 - d.ui.norte) * Math.PI / 180, ux = -Math.cos(a), uy = -Math.sin(a);
+      const cx = c.width - 30, cy = c.height - 26, L = 15;
+      g.strokeStyle = g.fillStyle = "rgba(255,255,255,.95)"; g.lineWidth = 2; g.lineCap = "round";
+      g.beginPath(); g.moveTo(cx - ux * L, cy - uy * L); g.lineTo(cx + ux * L, cy + uy * L); g.stroke();
+      g.beginPath(); g.moveTo(cx + ux * L, cy + uy * L);
+      g.lineTo(cx + ux * (L - 8) - uy * 5, cy + uy * (L - 8) + ux * 5); g.lineTo(cx + ux * (L - 8) + uy * 5, cy + uy * (L - 8) - ux * 5); g.closePath(); g.fill();
+      g.font = "800 12px Raleway, sans-serif"; g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillText("N", cx + ux * (L + 9), cy + uy * (L + 9));
+    }
     return c;
   }
 
