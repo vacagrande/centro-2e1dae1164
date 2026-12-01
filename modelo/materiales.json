@@ -1,5 +1,5 @@
 {
- "k": 0.6292016775995161,
+ "k": 0.7499999776482589,
  "materiales": {
   "pared": {
    "color": "#F3EEE4",
@@ -44,10 +44,6 @@
    "mapa": "terrazo.jpg",
    "tam": 1.2
   },
-  "piso_base": {
-   "color": "#CFC8BA",
-   "rug": 0.5
-  },
   "zocalo": {
    "color": "#E6DDCB",
    "rug": 0.3
@@ -56,12 +52,8 @@
    "color": "#FAF8F3",
    "rug": 0.95
   },
-  "columna": {
-   "color": "#E9E5DC",
-   "rug": 0.9
-  },
-  "aluminio": {
-   "color": "#3B3F45",
+  "aluminio_gris": {
+   "color": "#8C9298",
    "rug": 0.4,
    "metal": 0.8
   },
@@ -398,5 +390,5 @@
    "luz": false
   }
  },
- "k_lm": 0.6144192756047157
+ "k_lm": 0.6016102593937057
 }

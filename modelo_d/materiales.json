@@ -44,10 +44,6 @@
    "mapa": "terrazo.jpg",
    "tam": 1.2
   },
-  "piso_base": {
-   "color": "#CFC8BA",
-   "rug": 0.5
-  },
   "zocalo": {
    "color": "#E6DDCB",
    "rug": 0.3
@@ -55,15 +51,6 @@
   "techo": {
    "color": "#FAF8F3",
    "rug": 0.95
-  },
-  "columna": {
-   "color": "#E9E5DC",
-   "rug": 0.9
-  },
-  "aluminio": {
-   "color": "#3B3F45",
-   "rug": 0.4,
-   "metal": 0.8
   },
   "aluminio_gris": {
    "color": "#8C9298",
@@ -81,10 +68,6 @@
    "rug": 0.6,
    "alfa": 0.55,
    "luz": false
-  },
-  "vidrio_negro": {
-   "color": "#0D0E11",
-   "rug": 0.08
   },
   "exterior": {
    "color": "#B9BEC0",
@@ -259,10 +242,6 @@
    "color": "#4A3A2C",
    "rug": 0.9
   },
-  "flor": {
-   "color": "#F0C23A",
-   "rug": 0.7
-  },
   "flor_roja": {
    "color": "#D4584B",
    "rug": 0.7
@@ -352,26 +331,10 @@
    ],
    "luz": false
   },
-  "salida_verde": {
-   "color": "#1FA35C",
-   "rug": 0.5,
-   "emite": [
-    "#22B366",
-    3.0
-   ],
-   "luz": false
-  },
   "arte_ojos": {
    "color": "#FFFFFF",
    "rug": 0.6,
    "mapa": "ojos.jpg",
-   "tam": 1.0,
-   "unico": true
-  },
-  "arte_snellen": {
-   "color": "#FFFFFF",
-   "rug": 0.4,
-   "mapa": "snellen.jpg",
    "tam": 1.0,
    "unico": true
   },
@@ -415,186 +378,6 @@
    ],
    "luz": false
   },
-  "guia_azul": {
-   "color": "#1976C2",
-   "rug": 0.6
-  },
-  "guia_verde": {
-   "color": "#2E9A6A",
-   "rug": 0.6
-  },
-  "guia_naranja": {
-   "color": "#F08A24",
-   "rug": 0.6
-  },
-  "rot_c1": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_c1.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_c2": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_c2.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_c3": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_c3.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_c4": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_c4.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_c5": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_c5.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "ban_1": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "ban_1.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "ban_2": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "ban_2.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "ban_3": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "ban_3.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "ban_4": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "ban_4.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "ban_5": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "ban_5.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_examenes": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_examenes.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_preconsulta": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_preconsulta.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_cirugia": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_cirugia.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_banos": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_banos.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
   "arte_iris_a": {
    "color": "#FFFFFF",
    "rug": 0.6,
@@ -623,137 +406,10 @@
    "tam": 1.0,
    "unico": true
   },
-  "arte_retrato": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "retrato.jpg",
-   "tam": 1.0,
-   "unico": true
-  },
-  "placa_1": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_1.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_2": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_2.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_3": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_3.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_4": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_4.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_5": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_5.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_admin": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_admin.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_sala": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_sala.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
   "placa_bano": {
    "color": "#FFFFFF",
    "rug": 0.6,
    "mapa": "placa_bano.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_archivo": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_archivo.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "placa_lisa": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "placa_lisa.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
-  "rot_zona": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "zona_gris.jpg",
    "tam": 1.0,
    "unico": true,
    "emite": [

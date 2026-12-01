@@ -1,5 +1,5 @@
 {
- "k": 0.6292502915172512,
+ "k": 0.7331742457037731,
  "materiales": {
   "pared": {
    "color": "#F3EEE4",
@@ -44,10 +44,6 @@
    "mapa": "terrazo.jpg",
    "tam": 1.2
   },
-  "piso_base": {
-   "color": "#CFC8BA",
-   "rug": 0.5
-  },
   "zocalo": {
    "color": "#E6DDCB",
    "rug": 0.3
@@ -56,12 +52,8 @@
    "color": "#FAF8F3",
    "rug": 0.95
   },
-  "columna": {
-   "color": "#E9E5DC",
-   "rug": 0.9
-  },
-  "aluminio": {
-   "color": "#3B3F45",
+  "aluminio_gris": {
+   "color": "#8C9298",
    "rug": 0.4,
    "metal": 0.8
   },
@@ -350,13 +342,6 @@
    "tam": 1.0,
    "unico": true
   },
-  "arte_snellen": {
-   "color": "#FFFFFF",
-   "rug": 0.4,
-   "mapa": "snellen.jpg",
-   "tam": 1.0,
-   "unico": true
-  },
   "arte_iris": {
    "color": "#FFFFFF",
    "rug": 0.6,
@@ -541,18 +526,6 @@
    ],
    "luz": false
   },
-  "rot_preconsulta": {
-   "color": "#FFFFFF",
-   "rug": 0.6,
-   "mapa": "rot_preconsulta.jpg",
-   "tam": 1.0,
-   "unico": true,
-   "emite": [
-    "#FFFFFF",
-    1.0
-   ],
-   "luz": false
-  },
   "rot_cirugia": {
    "color": "#FFFFFF",
    "rug": 0.6,
@@ -578,5 +551,5 @@
    "luz": false
   }
  },
- "k_lm": 0.6150937975718168
+ "k_lm": 0.609137813686323
 }
