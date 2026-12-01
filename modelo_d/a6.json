@@ -76,12 +76,12 @@
   {
    "marca": "familia",
    "titulo": "Circulación: los horarios y quién va a dónde",
-   "texto": "Lo contó la familia: los pacientes van de 8 a 13 y de 14 a 16; el personal entra a las 8; los médicos, Natalia y el optómetra de exámenes van al comedor a la 1; se opera los martes de 9 a 12 y los viernes de 14 a 16; recepción casi siempre se queda, pero a veces va a los consultorios; el optómetra entra al consultorio del Dr. VT unas tres veces al día. También confirmó los consultorios: el Dr. VT en el 3 y el Dr. VP en el 4 y el 5. Cuántas citas hay y a qué hora sale de la agenda de la clínica, sin datos de pacientes: el día «Real 1 dic» es la agenda de ese martes tal cual."
+   "texto": "Lo contó la familia: los pacientes van de 8 a 13 y de 14 a 16; el personal entra a las 8; los médicos, Natalia y el optómetra de exámenes van al comedor a la 1; se opera los martes de 9 a 12 y los viernes de 14 a 16; recepción casi siempre se queda, pero a veces va a los consultorios; el optómetra entra al consultorio del Dr. VT unas tres veces al día. También confirmó los consultorios (el Dr. VT en el 3 y el Dr. VP en el 4 y el 5) y que al salir se paga en recepción, no en el cuarto que el A6 llama «Administración y caja». Cuántas citas hay y a qué hora sale de la agenda de la clínica, sin datos de pacientes: el día «Real 1 dic» es la agenda de ese martes tal cual."
   },
   {
    "marca": "a6_mio",
    "titulo": "Circulación: lo que supuse",
-   "texto": "Que el Dr. VP pasa del consultorio 4 al 5 por el pasillo privado, que las doctoras atienden en el 2 y, la de la tarde, en el 1, cuánto dura cada paso que la agenda no trae, cuántos pacientes pasan antes por exámenes, que se paga en «Administración y caja» y el recorrido del instrumental. No están simulados enfermería, anestesia, la óptica ni la limpieza. Lo «medido» depende de estos supuestos."
+   "texto": "Que el Dr. VP pasa del consultorio 4 al 5 por el pasillo privado, que las doctoras atienden en el 2 y, la de la tarde, en el 1, cuánto dura cada paso que la agenda no trae, cuántos pacientes pasan antes por exámenes y el recorrido del instrumental. No están simulados enfermería, anestesia, la óptica ni la limpieza. Lo «medido» depende de estos supuestos."
   },
   {
    "marca": "revisar",
@@ -96,7 +96,7 @@
   "¿Cuántos puestos hacen falta en pre y post operatorio? Puse tres sillones y dos camillas.",
   "La Expansión: ¿se amuebla como auditorio o se deja vacía por ahora?",
   "¿En qué piso del edificio va el centro? Arriba nada le da sombra; en planta baja, las palmas y los otros edificios sí.",
-  "En «Circulación»: ¿en qué consultorio atenderían las doctoras (las puse en el 2 y, la de la tarde, en el 1)? ¿Se paga en «Administración y caja»?"
+  "En «Circulación»: ¿en qué consultorio atenderían las doctoras? Las puse en el 2 y, la de la tarde, en el 1."
  ],
  "comparacion": [
   {
