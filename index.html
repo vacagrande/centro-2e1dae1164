@@ -72,6 +72,7 @@
     <!-- quitar-si-solo --><button id="btn-fuentes" class="btn-lista btn-fuentes" hidden>Fuentes</button><!-- /quitar-si-solo -->
     <button id="btn-imagenes" class="btn-lista btn-imagenes">Imágenes</button>
     <button id="btn-sol" class="btn-lista btn-sol" hidden aria-pressed="false" title="Prueba de sol: cómo pega el sol según la hora y la fecha">☀ Prueba de sol</button>
+    <button id="btn-circ" class="btn-lista btn-circ" hidden aria-pressed="false" title="Circulación: pacientes y personal moviéndose por la planta según el día y la hora">Circulación</button>
   </div>
   <div id="sol-caja" class="sol" hidden>
     <p id="sol-texto" class="sol-texto"></p>
@@ -84,6 +85,31 @@
   </div>
   <nav id="lista" class="lista" hidden></nav>
 </aside>
+
+<section id="circ-caja" class="circ" hidden aria-label="Circulación de personas">
+  <div class="circ-fila circ-arriba">
+    <strong class="circ-rotulo">Circulación</strong>
+    <div id="circ-dias" class="circ-dias" role="group" aria-label="Qué día se simula"></div>
+    <button id="circ-play" class="circ-play" type="button" aria-label="Pausar o seguir" title="Pausar o seguir">❚❚</button>
+    <input id="circ-hora" type="range" min="26100" max="62100" step="60" value="31800" aria-label="Hora del día">
+    <output id="circ-hora-v">8:50</output>
+    <span id="circ-vel" class="circ-vel" role="group" aria-label="Velocidad"><button type="button" data-v="6">Lento</button><button type="button" data-v="24">Normal</button><button type="button" data-v="120">Rápido</button></span>
+    <button id="circ-cerrar" class="circ-cerrar" type="button" aria-label="Cerrar la circulación" title="Cerrar la circulación">✕</button>
+  </div>
+  <div class="circ-fila">
+    <div id="circ-grupos" class="circ-grupos" role="group" aria-label="Quiénes se ven"></div>
+    <button id="circ-rec" type="button" aria-pressed="false" title="Dibuja en el piso por dónde camina cada grupo ese día">Recorridos</button>
+  </div>
+  <div class="circ-fila circ-abajo">
+    <span id="circ-titulo" class="circ-titulo"></span>
+    <button id="circ-ver-medido" type="button" aria-expanded="false" aria-controls="circ-medido-caja" title="Cuántos son y cuánto camina cada grupo ese día">Lo medido ▾</button>
+    <span id="circ-saltos" class="circ-saltos" role="group" aria-label="Saltar a una hora"></span>
+  </div>
+  <div id="circ-medido-caja" class="circ-medido" hidden>
+    <ul id="circ-medido"></ul>
+    <p class="circ-nota">Las horas salen de la agenda y de lo que contó la familia. Son supuestos: qué consultorio usa cada médico (VT el 3; VP el 4 y el 5; la doctora el 2), cuánto dura cada paso y el recorrido del instrumental.</p>
+  </div>
+</section>
 
 <div id="modos" class="modos" role="tablist">
   <button id="modo-maqueta" class="activo" role="tab">Maqueta</button>

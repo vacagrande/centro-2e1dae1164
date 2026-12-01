@@ -15,6 +15,8 @@ export class Plano {
     this.g = lienzo.getContext("2d");
     const [, , ancho, alto] = datos.limites;
     this.margen = 14;
+    this.puntos = null;                               // circulación: x, y, grupo de cada persona (los pone app.js)
+    this.colores = [];
     this.esc = (lienzo.width - this.margen * 2) / ancho;
     lienzo.height = Math.round(alto * this.esc + this.margen * 2);
     this.base = this.dibujarBase();
@@ -191,6 +193,15 @@ export class Plano {
         g.fillStyle = i < hecha ? "rgba(240,138,36,.95)" : i === hecha ? "#fff" : "rgba(255,255,255,.55)";
         g.beginPath(); g.arc(a, b, i === hecha ? 4.5 : 2.6, 0, 7); g.fill();
       });
+    }
+    if (this.puntos) {                                 // circulación: una bolita por persona, del color de su grupo
+      const P = this.puntos;
+      g.lineWidth = 1.2; g.strokeStyle = "rgba(255,255,255,.92)";
+      for (let i = 0; i < P.length; i += 3) {
+        const [a, b] = this.px(P[i], P[i + 1]);
+        g.fillStyle = this.colores[P[i + 2]];
+        g.beginPath(); g.arc(a, b, 4, 0, 7); g.fill(); g.stroke();
+      }
     }
     if (!pos) return;
     const [x, y] = this.px(pos.x, pos.y);

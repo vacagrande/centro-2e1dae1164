@@ -72,6 +72,21 @@
    "marca": "a6",
    "titulo": "Dónde queda el norte",
    "texto": "El A6 pone el norte a la izquierda del plano, y la ubicación lo confirma: el terreno queda entre Aires del Batán (al norte) y Laguna del Sol (al sur), con la Av. Samborondón al oeste. Las ventanas de arriba del plano miran al este (sol de la mañana) y las de abajo al oeste (sol de la tarde): se ve con el botón «Prueba de sol». En las otras tres pestañas llamé «norte» al lado de arriba: ese rótulo está mal y falta corregirlo. La maqueta no cambia: solo los nombres."
+  },
+  {
+   "marca": "familia",
+   "titulo": "Circulación: los horarios y quién va a dónde",
+   "texto": "Lo contó la familia: los pacientes van de 8 a 13 y de 14 a 16; el personal entra a las 8; los médicos, Natalia y el optómetra de exámenes van al comedor a la 1; se opera los martes de 9 a 12 y los viernes de 14 a 16; recepción casi siempre se queda, pero a veces va a los consultorios; el optómetra entra al consultorio del Dr. VT unas tres veces al día. Cuántas citas hay y a qué hora sale de la agenda de la clínica, sin datos de pacientes: el día «Real 1 dic» es la agenda de ese martes tal cual."
+  },
+  {
+   "marca": "a6_mio",
+   "titulo": "Circulación: lo que supuse",
+   "texto": "Qué consultorio usa cada médico (VT el 3; VP el 4 y el 5, pasando de uno a otro por el pasillo privado; la doctora el 2), cuánto dura cada paso que la agenda no trae, cuántos pacientes pasan antes por exámenes, que se paga en «Administración y caja» y el recorrido del instrumental. No están simulados enfermería, anestesia, la óptica ni la limpieza. Lo «medido» depende de estos supuestos."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "El instrumental usado pasa por el corredor limpio",
+   "texto": "En el A6, «Sucio y lavado» abre al mismo corredor limpio que los quirófanos: la bandeja usada recorre 8,7 m desde el quirófano 1 y 12,8 m desde el 2, por delante de las puertas de Insumos estériles y Esterilización. Los desechos sí salen por otro lado, al pasillo de servicio. Se ve en «Circulación», con «Recorridos» y dejando solo el grupo «Esterilización y sucio». No revisé la norma: conviene que lo vea el arquitecto."
   }
  ],
  "preguntas": [
@@ -80,7 +95,8 @@
   "La ventanilla de esterilización: ¿a qué altura y de qué ancho la quieren? ¿Con vidrio corredizo o abierta?",
   "¿Cuántos puestos hacen falta en pre y post operatorio? Puse tres sillones y dos camillas.",
   "La Expansión: ¿se amuebla como auditorio o se deja vacía por ahora?",
-  "¿En qué piso del edificio va el centro? Arriba nada le da sombra; en planta baja, las palmas y los otros edificios sí."
+  "¿En qué piso del edificio va el centro? Arriba nada le da sombra; en planta baja, las palmas y los otros edificios sí.",
+  "¿En qué consultorio atiende cada médico en el centro nuevo? En «Circulación» puse a VT en el 3 y a VP en el 4 y el 5."
  ],
  "comparacion": [
   {

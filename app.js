@@ -7,6 +7,7 @@ import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { Reflector } from "three/addons/objects/Reflector.js";
 import { Plano } from "./plano.js";
 import { Mapa, Caminante } from "./caminar.js";
+import { Circulacion } from "./circulacion.js";
 
 const $ = (id) => document.getElementById(id);
 const lienzo = $("lienzo");
@@ -55,7 +56,7 @@ const VERSIONES = {
       ["21-cuarto-de-preparacion", "Cuarto de preparación, enfrente de la recepción"], ["19-recuperacion", "Recuperación"]],
   },
   d: {
-    nombre: "Contrapropuesta A6", dir: "modelo_d", img: "img_d", notas: "a6.json", sol: true, resumen: "Esquema A6 a escala · mismo contorno, 41,5 × 20,9 m",
+    nombre: "Contrapropuesta A6", dir: "modelo_d", img: "img_d", notas: "a6.json", sol: true, circ: "circulacion.json", resumen: "Esquema A6 a escala · mismo contorno, 41,5 × 20,9 m",
     imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-otra-esquina", "Maqueta desde la otra esquina"],
       ["03-llegada", "Llegada: hall de acceso, con la recepción al fondo"], ["04-sala", "Recepción y sala de espera"],
       ["05-sala-abierta", "La sala, abierta al pasillo público"], ["06-pasillo-publico", "Pasillo público"],
@@ -128,7 +129,7 @@ orbita.target.copy(CENTRO);
 const VISTA_MAQUETA = new THREE.Vector3(20.7, 35, 44.5);
 camara.position.copy(VISTA_MAQUETA);
 
-const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1, sol: null };
+const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1, sol: null, circ: null };
 let v = null;                         // la planta que se está viendo: { id, cfg, datos, tabla, raiz, grupos, tapas, mapa, plano, paseo, … }
 let caminante = null, entorno = null, espejo = null;
 const texBase = new Map();            // texturas de materiales (se comparten entre las dos plantas)
@@ -285,6 +286,7 @@ function ponerSol() {
 function modoSol(activo) {
   activo = !!(activo && v && v.cfg.sol);
   if (activo === !!estado.sol) return;
+  if (activo) modoCirc(false);                           // el sol y la circulación no van a la vez: no caben los dos tableros
   if (activo) { estado.sol = { dia: 172, min: 630, anda: false }; vestirSol(true); } else { vestirSol(false); estado.sol = null; }
   $("sol-caja").hidden = !activo || estado.modo === "paseo";
   $("btn-sol").classList.toggle("activo", activo); $("btn-sol").setAttribute("aria-pressed", activo);
@@ -367,9 +369,10 @@ const avance = (p, texto) => { $("carga-pct").textContent = Math.round(p); if (t
 async function cargarVersion(id) {
   const cfg = VERSIONES[id], dir = cfg.dir;
   avance(2, `Cargando «${cfg.nombre}»…`);
-  const [tabla, datos, paseo, literatura, actual] = await Promise.all([leerJson(`${dir}/materiales.json`), leerJson(`${dir}/planta.json`),
+  const [tabla, datos, paseo, literatura, actual, circDatos] = await Promise.all([leerJson(`${dir}/materiales.json`), leerJson(`${dir}/planta.json`),
     cfg.exterior ? null : leerJson(`${dir}/paseo.json`).catch(() => null), id === "b" ? leerJson(`${dir}/literatura.json`).catch(() => null) : null,
-    cfg.notas ? leerJson(`${dir}/${cfg.notas}`).catch(() => null) : null]);
+    cfg.notas ? leerJson(`${dir}/${cfg.notas}`).catch(() => null) : null,
+    cfg.circ ? leerJson(`${dir}/${cfg.circ}`).catch(() => null) : null]);
   const basura = [], lm = {};
   const faltan = [...new Set(Object.values(tabla.materiales).map((m) => m.mapa).filter(Boolean))].filter((f) => !texBase.has(f));
   let hechas = 0;
@@ -412,10 +415,11 @@ async function cargarVersion(id) {
   }
   if (paseo) prepararPaseo(paseo);
   return { id, cfg, datos, tabla, paseo, literatura, actual, raiz: gltf.scene, grupos, tapas, basura, mapa: new Mapa(datos),
-    matSol: new Map(), capasSol: null };
+    matSol: new Map(), capasSol: null, circDatos, circ: null };
 }
 
 function descartar(ver) {
+  if (ver.circ) ver.circ.liberar();
   escena.remove(ver.raiz); escena.remove(ver.tapas);
   for (const raiz of [ver.raiz, ver.tapas]) raiz.traverse((o) => { if (o.isMesh) o.geometry.dispose(); });
   for (const b of ver.basura) b.dispose();
@@ -437,7 +441,7 @@ async function ponerVersion(id) {
   $("carga").classList.remove("listo");
   try {
     const nueva = await cargarVersion(id);
-    modoSol(false);
+    modoSol(false); modoCirc(false);
     if (v) descartar(v);
     v = nueva;
     escena.add(v.raiz); escena.add(v.tapas);
@@ -474,6 +478,7 @@ function vestirInterfaz() {
   $("gal-rotulo").textContent = SOLO ? "Renders del modelo" : "Renders del modelo · " + v.cfg.nombre;
   $("btn-lista").firstChild.nodeValue = (v.cfg.exterior ? "Lugares" : "Ambientes") + " ";
   $("btn-sol").hidden = !v.cfg.sol;
+  $("btn-circ").hidden = !v.circDatos;
   $("plano-pie").textContent = v.cfg.exterior ? "Toque el plano para acercarse a esa parte del conjunto"
     : "Usted está aquí · toque el plano para ir a un ambiente";
   crearEtiquetas();
@@ -583,6 +588,8 @@ function ponerModo(modo, inmediato) {
   $("paseo-caja").hidden = modo !== "paseo";
   $("ficha-botones").hidden = modo === "paseo";
   $("sol-caja").hidden = !estado.sol || modo === "paseo";
+  $("circ-caja").hidden = !estado.circ || modo === "paseo";
+  document.documentElement.classList.toggle("con-circ", !!estado.circ && modo !== "paseo");   // en el paseo manda la ficha
   $("ficha").classList.toggle("en-paseo", modo === "paseo");
   if (modo === "paseo") $("lista").hidden = true;
   if (modo === "maqueta") {
@@ -790,6 +797,7 @@ function cuadro(ahora) {
   } else if (estado.modo === "maqueta") orbita.update();
   else if (estado.modo === "caminar") caminante.actualizar(dt);
   else if (estado.paseo) avanzarPaseo(dt);
+  if (estado.circ) avanzarCirc(dt);
 
   const adentro = camara.position.y < 2.66;
   for (const n of SOLO_ADENTRO) if (v.grupos[n]) v.grupos[n].visible = adentro;
@@ -883,6 +891,83 @@ asaPlano.addEventListener("pointerdown", (e) => {
   addEventListener("pointermove", moverPlano); addEventListener("pointerup", soltarPlano); addEventListener("pointercancel", soltarPlano);
 });
 asaPlano.addEventListener("click", (e) => e.stopPropagation());
+// ── Circulación (pestañas con `circ`): personas que se mueven por la planta según el día y la hora. Los recorridos de
+// cada quien los calcula herramientas/circulacion.py; aquí solo se mueve el reloj y se dibuja (web/circulacion.js).
+const VEL_CIRC = 24;                                     // «Normal»: 1 segundo de pantalla = 24 de simulación
+const horaCirc = (s) => Math.floor(s / 3600) + ":" + String(Math.floor((s % 3600) / 60)).padStart(2, "0");      // segundos → «9:05»
+const boton = (texto, alTocar) => { const b = document.createElement("button"); b.type = "button"; b.textContent = texto; b.onclick = alTocar; return b; };
+
+function modoCirc(activo) {
+  activo = !!(activo && v && v.circDatos);
+  if (activo === !!estado.circ) return;
+  if (activo) {
+    modoSol(false);
+    if (!v.circ) v.circ = new Circulacion(v.circDatos, innerWidth < 760);
+    escena.add(v.circ.objeto);
+    estado.circ = { t: 8 * 3600 + 50 * 60, anda: true, vel: VEL_CIRC, min: -1 };
+    vestirCirc();
+    ponerDiaCirc(v.circ.dia.id);
+  } else {
+    if (v && v.circ) v.circ.objeto.removeFromParent();
+    if (v && v.plano) v.plano.puntos = null;
+    estado.circ = null;
+  }
+  $("circ-caja").hidden = !activo || estado.modo === "paseo";
+  document.documentElement.classList.toggle("con-circ", activo && estado.modo !== "paseo");      // en el teléfono la barra ocupa el lugar de la ficha
+  $("btn-circ").classList.toggle("activo", activo); $("btn-circ").setAttribute("aria-pressed", activo);
+}
+
+function vestirCirc() {                                  // botones de días y de grupos, según lo que traiga el archivo
+  const d = v.circDatos, c = v.circ;
+  $("circ-dias").replaceChildren(...d.dias.map((x) => { const b = boton(x.nombre, () => ponerDiaCirc(x.id)); b.dataset.dia = x.id; return b; }));
+  $("circ-grupos").replaceChildren(...d.grupos.map((g, i) => {
+    const b = boton("", () => { const seVe = c.ocultos.has(i); c.ocultar(i, !seVe); b.setAttribute("aria-pressed", seVe); });
+    b.className = "circ-grupo"; b.title = g.nombre + ": tocar para ocultar o mostrar"; b.style.setProperty("--c", g.color);
+    b.setAttribute("aria-pressed", !c.ocultos.has(i));
+    b.append(document.createElement("i"), g.corto + " ", document.createElement("b"));
+    return b;
+  }));
+  $("circ-hora").min = d.ventana[0]; $("circ-hora").max = d.ventana[1];
+  $("circ-play").textContent = "❚❚";
+  $("circ-rec").setAttribute("aria-pressed", c.cintas.visible);
+  for (const o of document.querySelectorAll("#circ-vel button")) o.classList.toggle("activo", Number(o.dataset.v) === estado.circ.vel);
+  if (v.plano) v.plano.colores = d.grupos.map((g) => g.color);
+}
+
+function ponerDiaCirc(id) {
+  const c = v.circ, grupos = v.circDatos.grupos;
+  c.ponerDia(id);
+  for (const b of $("circ-dias").children) b.classList.toggle("activo", b.dataset.dia === c.dia.id);
+  $("circ-titulo").textContent = c.dia.titulo;
+  $("circ-saltos").replaceChildren(...c.dia.saltos.map(([nombre, t]) => boton(nombre + " " + horaCirc(t), () => { estado.circ.t = t; estado.circ.min = -1; })));
+  $("circ-medido").replaceChildren(...c.dia.medido.map(([g, texto]) => {
+    const li = document.createElement("li"), n = document.createElement("b");
+    n.textContent = grupos[g].nombre + ": "; n.style.color = grupos[g].color;
+    li.append(n, texto);
+    return li;
+  }));
+  [...$("circ-grupos").children].forEach((b, i) => b.classList.toggle("vacio", !c.dia.personas.some((p) => p.g === i)));
+  estado.circ.min = -1;
+}
+
+function avanzarCirc(dt) {
+  const ci = estado.circ, c = v.circ, fin = v.circDatos.ventana[1];
+  if (ci.anda) {
+    ci.t += dt * ci.vel;
+    if (ci.t >= fin) { ci.t = fin; ci.anda = false; $("circ-play").textContent = "▶"; }
+  }
+  // en la maqueta, de lejos, las fichas se agrandan para que se sigan viendo (como los alfileres de un mapa)
+  c.escala = estado.modo === "maqueta" ? Math.min(2.6, Math.max(1, camara.position.distanceTo(orbita.target) / 34)) : 1;
+  c.poner(ci.t);
+  if (v.plano) v.plano.puntos = c.puntos;
+  const min = Math.floor(ci.t / 60);
+  if (min !== ci.min) {                                   // el reloj y los contadores, una vez por minuto simulado
+    ci.min = min;
+    $("circ-hora").value = ci.t; $("circ-hora-v").textContent = horaCirc(ci.t);
+    [...$("circ-grupos").children].forEach((b, i) => { b.lastChild.textContent = c.cuenta[i] || ""; });
+  }
+}
+
 addEventListener("resize", () => {                         // al girar el teléfono o achicar la ventana, que no se salga
   if (!tarjetaPlano.style.width) return;
   const r = tarjetaPlano.getBoundingClientRect(), [min, max] = limitesPlano(r.width / r.height);
@@ -890,6 +975,31 @@ addEventListener("resize", () => {                         // al girar el teléf
 });
 $("plano").addEventListener("click", (e) => { if (v && v.plano) irA(...v.plano.aMetros(e)); });
 $("btn-sol").onclick = () => { modoSol(!estado.sol); $("lista").hidden = true; };
+$("btn-circ").onclick = () => { modoCirc(!estado.circ); $("lista").hidden = true; };
+$("circ-cerrar").onclick = () => modoCirc(false);
+$("circ-ver-medido").onclick = () => {
+  const abrir = $("circ-medido-caja").hidden;
+  $("circ-medido-caja").hidden = !abrir;
+  $("circ-ver-medido").setAttribute("aria-expanded", abrir); $("circ-ver-medido").textContent = abrir ? "Lo medido ▴" : "Lo medido ▾";
+};
+$("circ-play").onclick = () => {
+  const c = estado.circ;
+  if (!c) return;
+  c.anda = !c.anda;
+  if (c.anda && c.t >= v.circDatos.ventana[1] - 60) c.t = v.circ.dia.saltos[0][1];      // al final del día: vuelve a empezar
+  $("circ-play").textContent = c.anda ? "❚❚" : "▶";
+};
+$("circ-hora").oninput = (e) => { if (estado.circ) { estado.circ.t = Number(e.target.value); estado.circ.min = -1; } };
+$("circ-rec").onclick = () => {
+  if (!estado.circ) return;
+  const ver = $("circ-rec").getAttribute("aria-pressed") !== "true";
+  v.circ.recorridos(ver); $("circ-rec").setAttribute("aria-pressed", ver);
+};
+for (const b of document.querySelectorAll("#circ-vel button")) b.onclick = () => {
+  if (!estado.circ) return;
+  estado.circ.vel = Number(b.dataset.v);
+  for (const o of document.querySelectorAll("#circ-vel button")) o.classList.toggle("activo", o === b);
+};
 $("sol-hora").oninput = (e) => { if (!estado.sol) return; estado.sol.anda = false; $("sol-dia").textContent = "▶ Ver pasar el día"; estado.sol.min = Number(e.target.value); ponerSol(); };
 for (const b of document.querySelectorAll("#sol-fechas button")) b.onclick = () => { if (estado.sol) { estado.sol.dia = Number(b.dataset.dia); ponerSol(); } };
 $("sol-dia").onclick = () => {
@@ -1076,7 +1186,7 @@ async function iniciar() {
   requestAnimationFrame(cuadro);
   if (SOLO) document.documentElement.classList.add("una-version");
   await ponerVersion(versionInicial());
-  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, enfocar, irParada, render, escena, orbita, modoSol, ponerSol, posicionSol,
+  window.__centro = { camara, estado, ponerModo, ponerVersion, irA, enfocar, irParada, render, escena, orbita, modoSol, ponerSol, posicionSol, modoCirc,
     get caminante() { return caminante; }, get version() { return v; } };
 }
 

@@ -35,7 +35,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* prueba de sol: botón y tablero dentro de la ficha */
 .ficha-botones { flex-wrap: wrap; }
 .ficha-botones #btn-lista { flex: 1 1 0; min-width: 6.5em; }
-.ficha-botones .btn-lista.btn-sol { flex: 0 0 100%; justify-content: center; }      /* en su propia fila, a todo el ancho */
+.ficha-botones .btn-lista.btn-sol, .ficha-botones .btn-lista.btn-circ { flex: 1 1 40%; justify-content: center; }   /* en su propia fila; si están los dos, mitad y mitad */
 .btn-sol.activo { background: var(--naranja); border-color: var(--naranja); color: #1c1206; }
 .sol { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(11,23,34,.12); }
 .sol-texto { margin: 0 0 8px; font-size: 13px; font-weight: 700; line-height: 1.35; }
@@ -47,6 +47,63 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sol-fechas button.activo { background: var(--tinta); border-color: var(--tinta); color: #fff; }
 .sol-fechas .sol-ver { margin-left: auto; background: var(--azul-covs); border-color: var(--azul-covs); color: #fff; }
 .sol-nota { margin: 0; font-size: 12px; line-height: 1.4; color: rgba(11,23,34,.78); }
+
+/* circulación: botón en la ficha y barra propia abajo (como un reproductor), para no tapar la maqueta */
+.btn-circ.activo { background: var(--azul-plano); border-color: var(--azul-plano); color: #fff; }
+.circ { position: fixed; left: 50%; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 10; box-sizing: border-box;
+  width: min(1080px, calc(100vw - 40px)); padding: 10px 14px 8px; border-radius: 10px; background: rgba(247,246,242,.93);
+  backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); box-shadow: var(--sombra); border: 1px solid rgba(255,255,255,.7); }
+.circ[hidden] { display: none; }
+.circ-fila { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 7px; }
+.circ-arriba { flex-wrap: nowrap; }
+.circ-rotulo { font-size: 10.5px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--azul-covs); }
+.circ button { border: 1px solid rgba(11,23,34,.18); background: #fff; color: var(--tinta); border-radius: 999px; padding: 5px 10px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.circ-dias, .circ-vel { display: inline-flex; flex: none; gap: 4px; }
+.circ-dias button.activo, .circ-vel button.activo, #circ-rec[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.circ-arriba input[type="range"] { flex: 1 1 120px; min-width: 60px; accent-color: var(--azul-covs); height: 26px; }
+.circ-arriba output { min-width: 46px; text-align: right; font-size: 17px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.circ .circ-play { flex: none; width: 36px; padding: 5px 0; text-align: center; background: var(--azul-covs); border-color: var(--azul-covs); color: #fff; }
+.circ .circ-cerrar { flex: none; width: 30px; padding: 5px 0; text-align: center; border-color: transparent; background: transparent; font-size: 14px; }
+.circ .circ-cerrar:hover { background: rgba(11,23,34,.08); }
+.circ-grupos { display: flex; flex: 1 1 auto; flex-wrap: wrap; gap: 5px; }
+.circ .circ-grupo { display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; font-size: 11.5px; }
+.circ-grupo i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
+.circ-grupo b { min-width: 1ch; font-variant-numeric: tabular-nums; color: rgba(11,23,34,.6); }
+.circ-grupo[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+.circ-grupo.vacio { opacity: .35; }
+.circ-abajo { margin-bottom: 2px; }
+.circ-abajo .circ-saltos { margin-left: auto; }
+.circ #circ-ver-medido { padding: 2px 8px; font-size: 11.5px; font-weight: 600; }
+.circ #circ-ver-medido[aria-expanded="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.circ-titulo { font-size: 12px; font-weight: 700; }
+.circ-saltos { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.circ .circ-saltos button { padding: 2px 8px; font-size: 11.5px; font-weight: 600; }
+.circ-medido { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(11,23,34,.12); font-size: 12px; line-height: 1.4; }
+.circ-medido[hidden] { display: none; }
+.circ-medido ul { margin: 0 0 6px; padding-left: 16px; columns: 2 320px; }
+.circ-medido li { margin-bottom: 3px; break-inside: avoid; }
+.circ-nota { margin: 0; color: rgba(11,23,34,.72); }
+@media (max-width: 760px) {                 /* teléfono: la barra ocupa el lugar de la ficha mientras está abierta */
+  .circ { left: calc(10px + env(safe-area-inset-left, 0px)); right: calc(10px + env(safe-area-inset-right, 0px)); width: auto; transform: none;
+    bottom: calc(70px + env(safe-area-inset-bottom, 0px)); padding: 9px 10px 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 5px; }
+  .con-circ .ficha { display: none; }
+  .circ-fila { display: contents; }           /* todo en una sola rejilla, para acomodar las piezas en menos renglones */
+  .circ-rotulo, .circ-titulo { display: none; }
+  .circ-dias { order: 1; flex: 1 1 auto; }
+  .circ .circ-cerrar { order: 2; }
+  .circ .circ-play { order: 3; }
+  .circ-arriba input[type="range"] { order: 4; flex: 1 1 60%; }
+  .circ-arriba output { order: 5; }
+  .circ-grupos { order: 6; flex: 1 1 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .circ .circ-grupo { min-width: 0; padding: 3px 5px; gap: 3px; font-size: 10.5px; white-space: nowrap; overflow: hidden; }
+  .circ-grupo i { width: 8px; height: 8px; }
+  #circ-rec { order: 7; } #circ-ver-medido { order: 8; } .circ-vel { order: 9; margin-left: auto; gap: 3px; }
+  .circ #circ-rec, .circ #circ-ver-medido, .circ .circ-vel button { padding: 4px 7px; font-size: 11px; }
+  .circ-abajo .circ-saltos { order: 10; flex: 1 1 100%; margin-left: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .circ .circ-saltos button { min-width: 0; padding: 2px 3px; font-size: 10.5px; white-space: nowrap; overflow: hidden; }
+  .circ-medido { order: 11; flex: 1 1 100%; margin-top: 0; }
+  .circ-medido ul { columns: 1; max-height: 26vh; overflow: auto; }
+}
 
 /* ── carga ── */
 #carga { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: radial-gradient(1200px 700px at 50% 40%, #1f5aa6, #10305c 70%); color: #fff; transition: opacity .7s ease, visibility .7s; }
