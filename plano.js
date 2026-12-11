@@ -88,6 +88,11 @@ export class Plano {
     for (const m of d.muros) if (m[4] !== "N") this.rect(g, m);
     for (const k of d.columnas) this.rect(g, k);
     g.fill();
+    for (const pol of d.prismas || []) {             // muros en diagonal
+      g.beginPath();
+      pol.forEach(([x, y], i) => { const [a, b] = this.px(x, y); if (i) g.lineTo(a, b); else g.moveTo(a, b); });
+      g.closePath(); g.fill();
+    }
     g.fillStyle = "rgba(255,255,255,.5)";
     g.beginPath();
     for (const m of d.muros) if (m[4] === "N") this.rect(g, m);

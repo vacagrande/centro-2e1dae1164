@@ -10,8 +10,8 @@ export class Mapa {
     this.w = Math.ceil(d.limites[2] / RES) + 2;
     this.h = Math.ceil(d.limites[3] / RES) + 2;
     this.solido = new Uint8Array(this.w * this.h).fill(1);
-    for (const r of HUELLA) this.llenar(r, 0);
-    for (const m of d.muros) this.llenar(m, 1);
+    for (const r of d.huella_int || HUELLA) this.llenar(r, 0);      // una planta puede traer su propio contorno
+    for (const m of d.muros.concat(d.bloqueos || [])) this.llenar(m, 1);
     for (const m of d.columnas.concat(d.fachadas, d.mamparas)) this.llenar(m, 1);
     for (const v of d.vanos.concat(d.pasos)) this.llenar(v, 0);
     for (const p of d.puertas) {          // las puertas cerradas no se atraviesan

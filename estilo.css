@@ -287,7 +287,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* el plano agrandado baja para no quedar debajo de las pestañas */
 .tarjeta-plano.grande { top: calc(66px + env(safe-area-inset-top, 0px)); }
 
-@media (max-width: 1180px) {
+/* con seis pestañas la barra mide ~790 px: en pantallas de menos de 1680 las tarjetas bajan para no quedar debajo */
+@media (max-width: 1680px) {
   .versiones { top: calc(10px + env(safe-area-inset-top, 0px)); }
   .tarjeta-plano, .ficha { top: calc(62px + env(safe-area-inset-top, 0px)); }
 }

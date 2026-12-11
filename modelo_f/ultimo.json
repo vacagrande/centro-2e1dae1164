@@ -1,0 +1,150 @@
+{
+ "titulo": "El último plano del arquitecto, en 3D",
+ "entrada": "El plano del 10/dic/2026 levantado a escala, con la misma estética de las otras pestañas. Cada cosa dice de dónde sale: del plano, mía, o del plano pero conviene confirmarla.",
+ "titulos": [
+  "Qué cambió respecto al plano del 26/nov",
+  "De dónde sale cada cosa",
+  "Preguntas para el arquitecto"
+ ],
+ "columnas": [
+  "Plano 26/nov",
+  "Último plano"
+ ],
+ "comparacion": [
+  {
+   "que": "Casco (cuerpo principal)",
+   "celdas": [
+    "38,70 × 20,85 m, medido sobre foto",
+    "38,80 × 21,00 m, leído del PDF"
+   ]
+  },
+  {
+   "que": "Consultorios",
+   "celdas": [
+    "5 · 74 m² en total",
+    "6 · 110 m² en total"
+   ]
+  },
+  {
+   "que": "Consultorios con ventana",
+   "celdas": [
+    "1 de 5",
+    "6 de 6"
+   ]
+  },
+  {
+   "que": "Sala de espera",
+   "celdas": [
+    "75 m²",
+    "56 m²"
+   ]
+  },
+  {
+   "que": "Exámenes especiales",
+   "celdas": [
+    "23 m², al este",
+    "31 m², junto al consultorio 1"
+   ]
+  },
+  {
+   "que": "Quirófano 1",
+   "celdas": [
+    "23 m²",
+    "26 m²"
+   ]
+  },
+  {
+   "que": "Quirófano 2",
+   "celdas": [
+    "23 m²",
+    "22 m²"
+   ]
+  },
+  {
+   "que": "Natalia",
+   "celdas": [
+    "16 m², en la fila norte",
+    "12 m², al centro, con baño y clóset"
+   ]
+  },
+  {
+   "que": "Administración",
+   "celdas": [
+    "16 m², en el ala",
+    "14 m², junto a Natalia"
+   ]
+  },
+  {
+   "que": "Estar médico",
+   "celdas": [
+    "17 m², junto a la óptica",
+    "20 m², en la punta del ala"
+   ]
+  },
+  {
+   "que": "Baños para el público, por el pasillo oeste",
+   "celdas": [
+    "2",
+    "1, de 1,00 × 2,70 m"
+   ]
+  }
+ ],
+ "metodo": "Áreas libres, de cara a cara de muro, medidas en mis dos trazados. El del 26/nov se hizo sobre una foto del plano (puede tener 5 a 10 cm de error por medida); el del 10/dic sale del PDF.",
+ "origen": [
+  {
+   "marca": "pdf",
+   "titulo": "De dónde sale esta planta",
+   "texto": "Del PDF «CENTRO OFTÁLMICO – PLANTA», escala 1:100, del 10/dic/2026. Es un archivo de dibujo, no una foto: los muros se leyeron directamente de él (297 tramos) y cada puerta va donde está dibujada, con su bisagra y hacia el lado que abre. No hubo que estimar medidas."
+  },
+  {
+   "marca": "pdf",
+   "titulo": "El casco mide un poco distinto que en las otras pestañas",
+   "texto": "En el PDF el cuerpo principal mide 38,80 × 21,00 m, el ala llega a 41,53 m y las columnas de fachada van cada 4,50 m. Las otras pestañas usan 38,70 × 20,85 m y 4,475 m, que medí sobre una foto del plano anterior. La diferencia es de 10 a 15 cm; aquí mandan las medidas del PDF."
+  },
+  {
+   "marca": "pdf",
+   "titulo": "Los consultorios pasan al ventanal",
+   "texto": "En el plano del 26/nov el pasillo iba pegado a la fachada norte y los consultorios 2 a 5 quedaban sin ventana. Ahora los consultorios (seis, no cinco) están contra el ventanal y el pasillo corre por el medio, entre ellos y las oficinas."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "Un paso entre consultorios, junto a la ventana",
+   "texto": "Los tabiques entre los consultorios 2 a 6 se detienen a 1,25 m del ventanal, y en ese extremo hay nichos con lavamanos. Queda un paso continuo por dentro, del 2 al 6. Sirve para que el médico vaya del 3 al 4 y al 5 sin salir al pasillo, pero también une el sonido y la vista de los cinco cuartos. Lo dejé como está dibujado."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "Líneas punteadas: las leí como pasos abiertos",
+   "texto": "El plano dibuja con línea punteada tres huecos: sala → pasillo de consultorios (1,30 m), insumos → corredor limpio (1,00 m) y el paso entre las dos mitades de insumos y esterilización. Los modelé como pasos sin puerta, con dintel a 2,10 m. Si alguno es una ventanilla o lleva puerta, cambia el recorrido."
+  },
+  {
+   "marca": "revisar",
+   "titulo": "El frente de vidrio de la óptica",
+   "texto": "El plano lo deja como pregunta: «confirmar si es factible poner vidrio en todo el frente de la óptica». En la maqueta está con vidrio de piso a techo y puerta doble."
+  },
+  {
+   "marca": "pdf",
+   "titulo": "Muebles que sí están en el plano",
+   "texto": "Mostrador de recepción con dos puestos, doce asientos de la sala, escritorios de Natalia y administración, lavamanos, inodoros, camillas con sus cortinas, mesa, microscopio y carros de los dos quirófanos, lavado quirúrgico, sofás, mesa redonda y mesón del estar médico, vitrinas y mesa de la óptica, casilleros."
+  },
+  {
+   "marca": "pdf_mio",
+   "titulo": "Lo que puse yo",
+   "texto": "Muebles de los consultorios, equipos de exámenes especiales y de ojo seco, mesón del laboratorio, autoclaves y estanterías de esterilización, casilleros de los vestidores, estanterías del archivo, cuadros, luces, alturas (2,70 m de piso a cielo raso; el plano no trae alturas) y acabados."
+  },
+  {
+   "marca": "pdf_mio",
+   "titulo": "El núcleo del edificio va simplificado",
+   "texto": "Escalera, ascensores, ductos y baños del piso no son parte de la clínica: van como bloques, igual que en las otras pestañas. Las puertas que el plano dibuja cerradas (baño del pasillo oeste, los dos cuartos de A/A, rack) están cerradas en la maqueta."
+  }
+ ],
+ "preguntas": [
+  "¿El paso junto al ventanal entre los consultorios 2 a 6 es intencional (circulación del médico) o falta dibujar el cierre?",
+  "¿Qué va en el cuarto de 6,75 × 2,50 m sin rótulo, entre el pre y el post operatorio?",
+  "¿Qué baño usa el paciente que espera en la sala? El plano anterior tenía dos por el pasillo oeste; aquí queda uno, de 1,00 × 2,70 m, detrás de la puerta doble del hall (además de los baños del piso).",
+  "Los huecos en línea punteada (sala → pasillo, insumos → corredor limpio): ¿abiertos, con puerta o ventanilla?",
+  "El corredor limpio queda abierto, sin puerta, hacia el pasillo este. ¿Es así o falta una puerta?",
+  "El lavado quirúrgico está dibujado dentro del quirófano 2. ¿Se queda ahí?",
+  "¿Se confirma el vidrio en todo el frente de la óptica?",
+  "Alturas de cielo raso, de puertas y tipo de ventanal: el plano no las trae."
+ ]
+}

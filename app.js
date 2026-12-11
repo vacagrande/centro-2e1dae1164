@@ -69,6 +69,19 @@ const VERSIONES = {
       ["20-expansion", "Expansión, armada como auditorio"], ["21-optica", "Óptica"], ["22-taller", "Taller y bodega · JMV"],
       ["23-pasillo-fondo", "Pasillo público, desde el fondo"]],
   },
+  // «Último plano»: el PDF del arquitecto del 10/dic/2026 (plano/planta_f.py). Trae su propio contorno (38,80 × 21,00 m)
+  f: {
+    nombre: "Último plano", dir: "modelo_f", img: "img_f", notas: "ultimo.json", sol: true, resumen: "Plano del 10/dic/2026 · 41,5 × 21,0 m",
+    imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-otra-esquina", "Maqueta desde la otra esquina"],
+      ["03-llegada", "Llegada por el hall de ascensores"], ["04-sala", "Sala de espera"], ["05-recepcion", "Recepción"],
+      ["06-pasillo-consultorios", "Pasillo de consultorios"], ["07-consultorio", "Consultorio 3 · JMV"],
+      ["08-paso-ventanal", "El paso junto al ventanal, entre los consultorios 2 a 6"],
+      ["09-examenes-especiales", "Exámenes especiales"], ["10-ojo-seco", "Consultorio 1 · Ojo seco"],
+      ["11-natalia", "Natalia"], ["12-administracion", "Administración"], ["13-estar-medico", "Estar médico"],
+      ["14-pre-operatorio", "Ingreso a cirugía y pre operatorio"], ["15-quirofano-1", "Quirófano 1"], ["16-quirofano-2", "Quirófano 2"],
+      ["17-corredor-limpio", "Corredor limpio"], ["18-esterilizacion", "Insumos y esterilización"],
+      ["19-pasillo-sur", "Pasillo sur, junto al ventanal"], ["20-optica", "Óptica"]],
+  },
   // «Exteriores»: maqueta del conjunto (plano/planta_e.py, blender/exterior.py). Solo se mira desde afuera: no se
   // camina ni tiene paseo; al tocar un nombre o el plano la cámara se acerca a esa parte.
   e: {
@@ -103,6 +116,8 @@ Object.assign(MARCA, { video: ["Así se ve en el video de hoy", "plano"], ajuste
 // planta «Contrapropuesta A6»: qué viene del esquema, qué se ajustó y qué conviene revisar
 Object.assign(MARCA, { a6: ["Así está en el esquema A6", "plano"], a6_ajuste: ["Del A6, ajustado al contorno", "mixto"],
   a6_mio: ["No está en el A6: lo puse yo", "mio"], revisar: ["Para revisar", "revisar"] });
+// planta «Último plano»: qué está dibujado en el PDF del 10/dic/2026 y qué no
+Object.assign(MARCA, { pdf: ["Así está en el plano del 10/dic", "plano"], pdf_mio: ["No está en el plano: lo puse yo", "mio"] });
 // maqueta de «Exteriores»: qué viene de las láminas del conjunto, qué estimé y qué es deducción
 Object.assign(MARCA, { lamina: ["Así está en la lámina del conjunto", "plano"], lamina_ajuste: ["De las láminas, simplificado", "mixto"],
   estimado: ["Estimado por mí", "mio"], deducido: ["Deducción mía, por confirmar", "revisar"],
@@ -827,10 +842,10 @@ $("modo-caminar").onclick = () => ponerModo("caminar");
 $("modo-paseo").onclick = () => ponerModo("paseo");
 let versionInicial = () => SOLO || "a";
 // [quitar-si-solo]
-// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual, #a6, #exteriores), para poder mandar el enlace de cualquiera
-const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual", d: "a6", e: "exteriores" };
+// cada pestaña tiene su nombre en la dirección (#planos, #literatura, #actual, #a6, #ultimo, #exteriores), para poder mandar el enlace de cualquiera
+const NOMBRE_EN_ENLACE = { a: "planos", b: "literatura", c: "actual", d: "a6", e: "exteriores", f: "ultimo" };
 const plantaDelEnlace = () => ({ "#literatura": "b", "#b": "b", "#planos": "a", "#actual": "c", "#hoy": "c", "#c": "c",
-  "#a6": "d", "#contrapropuesta": "d", "#d": "d", "#exteriores": "e", "#exterior": "e", "#e": "e" })[location.hash];
+  "#a6": "d", "#contrapropuesta": "d", "#d": "d", "#exteriores": "e", "#exterior": "e", "#e": "e", "#ultimo": "f", "#ultimo-plano": "f", "#f": "f" })[location.hash];
 versionInicial = () => plantaDelEnlace() || "a";
 function elegirVersion(id) {
   ponerVersion(id);
@@ -841,6 +856,7 @@ $("ver-b").onclick = () => elegirVersion("b");
 $("ver-c").onclick = () => elegirVersion("c");
 $("ver-d").onclick = () => elegirVersion("d");
 $("ver-e").onclick = () => elegirVersion("e");
+$("ver-f").onclick = () => elegirVersion("f");
 addEventListener("hashchange", () => { const id = plantaDelEnlace(); if (id) ponerVersion(id); });
 // [/quitar-si-solo]
 // tarjeta del plano azul: agrandar / achicar y minimizar / mostrar (en el teléfono tapa buena parte de la maqueta)
