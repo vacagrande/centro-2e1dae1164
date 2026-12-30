@@ -8,6 +8,7 @@ import { Reflector } from "three/addons/objects/Reflector.js";
 import { Plano } from "./plano.js";
 import { Mapa, Caminante } from "./caminar.js";
 import { Circulacion } from "./circulacion.js";
+import { Materia, paisaje } from "./materia.js";
 
 const $ = (id) => document.getElementById(id);
 const lienzo = $("lienzo");
@@ -71,10 +72,11 @@ const VERSIONES = {
   },
   // «Último plano»: el PDF del arquitecto del 10/dic/2026 (plano/planta_f.py). Trae su propio contorno (38,80 × 21,00 m)
   f: {
-    nombre: "Último plano", dir: "modelo_f", img: "img_f", notas: "ultimo.json", sol: true, resumen: "Plano del 10/dic/2026 · 41,5 × 21,0 m",
+    nombre: "Último plano", dir: "modelo_f", img: "img_f", notas: "ultimo.json", sol: true, fino: true, resumen: "Plano del 10/dic/2026 · 41,5 × 21,0 m",
     imagenes: [["01-maqueta", "Maqueta"], ["02-maqueta-otra-esquina", "Maqueta desde la otra esquina"],
       ["03-llegada", "Llegada por el hall de ascensores"], ["04-sala", "Sala de espera"], ["05-recepcion", "Recepción"],
-      ["06-pasillo-consultorios", "Pasillo de consultorios"], ["07-consultorio", "Consultorio 3 · JMV"],
+      ["06-pasillo-consultorios", "Pasillo de consultorios"], ["07-consultorio", "Consultorio 3 · JMV, desde la puerta"],
+      ["21-consultorio-librero", "Consultorio 3 · el escritorio y el librero"], ["22-consultorio-equipos", "Consultorio 3 · los equipos"],
       ["08-paso-ventanal", "El paso junto al ventanal, entre los consultorios 2 a 6"],
       ["09-examenes-especiales", "Exámenes especiales"], ["10-ojo-seco", "Consultorio 1 · Ojo seco"],
       ["11-natalia", "Natalia"], ["12-administracion", "Administración"], ["13-estar-medico", "Estar médico"],
@@ -129,7 +131,8 @@ const ESTADO_FUENTE = { leido: "leída", resumen: "solo vi un resumen", memoria:
 // [/quitar-si-solo]
 
 const render = new THREE.WebGLRenderer({ canvas: lienzo, antialias: true, powerPreference: "high-performance" });
-render.setPixelRatio(Math.min(devicePixelRatio, LIVIANO ? 1.5 : 2));
+const NITIDEZ = LIVIANO ? 1.5 : 2;
+render.setPixelRatio(Math.min(devicePixelRatio, NITIDEZ));
 render.toneMapping = THREE.AgXToneMapping;
 render.toneMappingExposure = 1.0;
 const escena = new THREE.Scene();
@@ -146,7 +149,7 @@ camara.position.copy(VISTA_MAQUETA);
 
 const estado = { modo: "maqueta", ambiente: -2, anim: null, paseo: null, panel: false, cargando: false, foco: -1, sol: null, circ: null };
 let v = null;                         // la planta que se está viendo: { id, cfg, datos, tabla, raiz, grupos, tapas, mapa, plano, paseo, … }
-let caminante = null, entorno = null, espejo = null;
+let caminante = null, entorno = null, espejo = null, cielo = null;
 const texBase = new Map();            // texturas de materiales (se comparten entre las dos plantas)
 const etiquetas = [];
 
@@ -157,7 +160,7 @@ function fondo() {
   [[0, "#7fb2e6"], [0.42, "#cfe4f6"], [0.5, "#eef3f6"], [0.52, "#e3e4e1"], [1, "#c9cdd0"]].forEach(([p, col]) => grad.addColorStop(p, col));
   g.fillStyle = grad; g.fillRect(0, 0, 4, 512);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
-  const cielo = new THREE.Mesh(new THREE.SphereGeometry(450, 24, 16), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, toneMapped: false, depthWrite: false }));
+  cielo = new THREE.Mesh(new THREE.SphereGeometry(450, 24, 16), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, toneMapped: false, depthWrite: false }));
   cielo.position.set(20, 0, 10);
   escena.add(cielo);
   const s = document.createElement("canvas"); s.width = s.height = 256;
@@ -239,6 +242,13 @@ function vestirSol(con) {
   if (con && !v.capasSol) {
     v.capasSol = [];
     const soloSombra = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false }); v.basura.push(soloSombra);
+    // la sombra se mide desde la cara de ARRIBA de la losa: la tolerancia (bias) equivale a ~9 cm y desde abajo dejaba una franja de sol
+    const sombraLosa = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, shadowSide: THREE.FrontSide }); v.basura.push(sombraLosa);
+    if (v.fina) for (const r of v.datos.huella || []) {          // losa entera: el cielo raso no cubre el grueso de los muros y el sol se colaba por ahí
+      const losa = new THREE.Mesh(new THREE.BoxGeometry(r[2] - r[0], 0.3, r[3] - r[1]), sombraLosa);
+      losa.position.set((r[0] + r[2]) / 2, (v.datos.alto || 2.7) + 0.14, (r[1] + r[3]) / 2);
+      losa.castShadow = true; v.raiz.add(losa); v.capasSol.push(losa); v.basura.push(losa.geometry);
+    }
     for (const [nombre, grupo] of Object.entries(v.grupos)) {
       if (nombre === "vidrios") continue;
       if (SOLO_ADENTRO.has(nombre)) {
@@ -310,12 +320,12 @@ function modoSol(activo) {
 }
 
 // ── materiales: la tabla viene de Blender (materiales.json); la luz ya está horneada
-function materiales(tabla, k, kLm, lm, basura) {
+function materiales(tabla, k, kLm, lm, basura, fina) {
   const cache = new Map();
   const mapa2 = (spec) => {
     if (!spec.mapa) return null;
     const t = texBase.get(spec.mapa).clone();
-    t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8;
+    t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = fina ? 16 : 8;
     if (!spec.unico) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1 / spec.tam, 1 / spec.tam); }
     t.needsUpdate = true;
     basura.push(t);
@@ -327,7 +337,17 @@ function materiales(tabla, k, kLm, lm, basura) {
     const spec = tabla[nombre] || { color: "#ff00ff" };
     const color = new THREE.Color(spec.color);
     let m;
-    if (spec.alfa !== undefined && spec.alfa < 1) {
+    if (fina && spec.alfa !== undefined && spec.alfa < 1) {
+      m = fina.vidrio(spec);
+    } else if (fina && spec.emite) {
+      m = new THREE.MeshBasicMaterial({ color: new THREE.Color(spec.emite[0]).lerp(new THREE.Color(1, 1, 1), spec.mapa || nombre.startsWith("luz_") === false ? 0 : 0.6).multiplyScalar(spec.mapa ? 1.1 : 3.4), map: mapa2(spec) });
+    } else if (fina && spec.metal > 0.5) {
+      m = fina.crear(spec, "metal", { map: mapa2(spec) });
+    } else if (fina && spec.luz !== false) {
+      const enTextura = CON_LUZ_TEXTURA.has(grupo);
+      m = fina.crear(spec, enTextura ? "textura" : "vertice", { map: mapa2(spec), piso: grupo === "pisos",
+        lightMap: enTextura ? lm["lm_" + grupo] : null, lightMapIntensity: Math.PI / kLm });
+    } else if (spec.alfa !== undefined && spec.alfa < 1) {
       m = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: spec.alfa, depthWrite: false, side: THREE.DoubleSide });
     } else if (spec.emite) {
       m = new THREE.MeshBasicMaterial({ color: new THREE.Color(spec.emite[0]).multiplyScalar(spec.mapa ? 1.15 : 1.9), map: mapa2(spec) });
@@ -396,13 +416,22 @@ async function cargarVersion(id) {
   const paso = () => avance(8 + 40 * ++hechas / total, "Cargando texturas y luz…");
   await Promise.all([
     ...faltan.map((f) => cargarTextura("tex/" + f).then((t) => { texBase.set(f, t); paso(); })),
-    ...luces.map((n) => cargarTextura(`${dir}/lm_${n}.webp`).then((t) => {
+    ...luces.map((n) => cargarTextura(`${dir}/lm_${n}${cfg.fino && LIVIANO && n === "muros" ? "_m" : ""}.webp`).then((t) => {
       t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.channel = 1; t.generateMipmaps = false;
       t.minFilter = THREE.LinearFilter; t.needsUpdate = true;
       lm["lm_" + n] = t; basura.push(t); paso();
     })),
   ]);
-  const mat = materiales(tabla.materiales, tabla.k, tabla.k_lm || tabla.k, lm, basura);
+  let fina = null, afuera = null;
+  if (cfg.fino) {                                  // materiales con reflejos y paisaje por las ventanas (materia.js)
+    fina = new Materia(render, escena, espejo, entorno);
+    fina.u.uKLuz.value = 1 / tabla.k; fina.u.uLuzRef.value = tabla.luz_ref || 0.55 / tabla.k;
+    if (tabla.tinte) fina.u.uTinte.value.fromArray(tabla.tinte);
+    afuera = paisaje(await cargarTextura(LIVIANO ? "tex/afuera_m.jpg" : "tex/afuera.jpg"), 1.25);
+    afuera.visible = false;
+    basura.push(afuera.geometry, afuera.material, afuera.material.uniforms.t.value, { dispose: () => fina.soltar() });
+  }
+  const mat = materiales(tabla.materiales, tabla.k, tabla.k_lm || tabla.k, lm, basura, fina);
   const gltf = await cargarModelo(`${dir}/${ARCHIVO_MODELO}`, (f) => avance(50 + 46 * Math.min(0.99, f), "Cargando el modelo…"));
   const grupos = {};
   for (const hijo of [...gltf.scene.children]) {
@@ -417,6 +446,8 @@ async function cargarVersion(id) {
       if (grupo === "pisos") o.renderOrder = 1;
     });
   }
+  // el cielo raso baja unos milímetros: tapa la franja de pared iluminada por arriba, que se veía como una línea blanca
+  if (fina) for (const n of SOLO_ADENTRO) if (grupos[n]) grupos[n].position.y -= 0.008;
   // ductos cerrados del edificio: en la maqueta se tapan como el resto del núcleo (si no, se ven como huecos negros)
   const tapas = new THREE.Group();
   const matTapa = new THREE.MeshBasicMaterial({ color: new THREE.Color((tabla.materiales.corte || { color: "#8a8f94" }).color) });
@@ -430,12 +461,13 @@ async function cargarVersion(id) {
   }
   if (paseo) prepararPaseo(paseo);
   return { id, cfg, datos, tabla, paseo, literatura, actual, raiz: gltf.scene, grupos, tapas, basura, mapa: new Mapa(datos),
-    matSol: new Map(), capasSol: null, circDatos, circ: null };
+    fina, afuera, matSol: new Map(), capasSol: null, circDatos, circ: null };
 }
 
 function descartar(ver) {
   if (ver.circ) ver.circ.liberar();
   escena.remove(ver.raiz); escena.remove(ver.tapas);
+  if (ver.afuera) escena.remove(ver.afuera);
   for (const raiz of [ver.raiz, ver.tapas]) raiz.traverse((o) => { if (o.isMesh) o.geometry.dispose(); });
   for (const b of ver.basura) b.dispose();
 }
@@ -460,8 +492,12 @@ async function ponerVersion(id) {
     if (v) descartar(v);
     v = nueva;
     escena.add(v.raiz); escena.add(v.tapas);
+    if (v.afuera) escena.add(v.afuera);
+    render.toneMapping = v.fina ? THREE.NeutralToneMapping : THREE.AgXToneMapping;
+    cielo.visible = true;
+    Object.assign(ritmo, { suma: 0, n: 0, nivel: 0, espera: 60 }); render.setPixelRatio(Math.min(devicePixelRatio, NITIDEZ));
     document.documentElement.classList.toggle("exterior", !!v.cfg.exterior);      // la maqueta de exteriores no se camina
-    if (espejo) espejo.visible = !v.cfg.exterior;
+    if (espejo) espejo.visible = !v.cfg.exterior && !v.fina;      // con materiales finos el reflejo va dentro del piso
     orbita.target.copy(CENTRO); orbita.minDistance = v.cfg.exterior ? 4.5 : 9;
     estado.foco = -1;
     if (!caminante) caminante = new Caminante(camara, lienzo, v.mapa); else caminante.mapa = v.mapa;
@@ -834,7 +870,40 @@ function cuadro(ahora) {
   moverEtiquetas(estado.modo === "maqueta" && !an);
   if (estado.modo === "paseo") v.plano.dibujar(amb, pos, v.paseo.linea, v.paseo.paradas, ps ? ps.i : 0);
   else v.plano.dibujar(amb, pos, null);
+  if (v.fina) prepararFina(adentro, amb);
   render.render(escena, camara);
+  medirRitmo(dt);
+}
+
+// plantas con materiales finos: foto 360° del ambiente, reflejo del piso y paisaje, antes de dibujar el cuadro
+function prepararFina(adentro, amb) {
+  const { fina, afuera, grupos } = v;
+  cielo.visible = !adentro; afuera.visible = adentro; afuera.position.copy(camara.position);
+  if (!adentro) fina.ubicar(null);
+  else if (amb >= 0) {
+    fina.ubicar(v.datos.ambientes[amb], camara.position.x, camara.position.z, v.datos.alto || 2.7, () => {
+      const antes = [...SOLO_ADENTRO].map((n) => [grupos[n], grupos[n] && grupos[n].visible]);
+      for (const [g] of antes) if (g) g.visible = true;
+      const p = afuera.position.clone(); afuera.position.set(camara.position.x, 1.45, camara.position.z);
+      return () => { for (const [g, si] of antes) if (g) g.visible = si; afuera.position.copy(p); };
+    });
+  }
+  const f = ritmo.nivel >= 2 ? 0.4 : 0.6;
+  fina.reflejar(camara, grupos.pisos, Math.round(lienzo.width * f), Math.round(lienzo.height * f), adentro && ritmo.nivel < 3);
+}
+
+// si la máquina no alcanza a dibujar fluido, baja la nitidez de a poco (y al final quita el reflejo del piso)
+const ritmo = { suma: 0, n: 0, nivel: 0, espera: 60 };
+function medirRitmo(dt) {
+  if (!v.fina || estado.modo === "maqueta" || document.hidden) return;
+  if (ritmo.espera > 0) { ritmo.espera--; return; }
+  ritmo.suma += dt; ritmo.n++;
+  if (ritmo.n < 45) return;
+  const medio = ritmo.suma / ritmo.n; ritmo.suma = 0; ritmo.n = 0;
+  if (medio > 0.030 && ritmo.nivel < 4) {
+    ritmo.nivel++; ritmo.espera = 40;
+    render.setPixelRatio(Math.min(devicePixelRatio, NITIDEZ) * [1, 0.85, 0.72, 0.72, 0.6][ritmo.nivel]);
+  }
 }
 
 $("modo-maqueta").onclick = () => ponerModo("maqueta");
@@ -1035,11 +1104,24 @@ const galeria = { actual: 0 };
 function verImagen(i) {
   const lista = v.cfg.imagenes;
   galeria.actual = (i + lista.length) % lista.length;
+  acercar(null);
   const [archivo, nombre] = lista[galeria.actual];
   $("gal-img").src = `${v.cfg.img}/${archivo}.jpg`; $("gal-img").alt = nombre;
   $("gal-titulo").textContent = `${nombre} · ${galeria.actual + 1} de ${lista.length}`;
   $("gal-visor").hidden = false;
 }
+// tocar la imagen la muestra a tamaño real alrededor de ese punto; moviendo el mouse o el dedo se recorre
+function acercar(e) {
+  const im = $("gal-img"), ya = im.classList.contains("cerca");
+  if (!e || (ya && e.type === "click")) { im.classList.remove("cerca"); im.style.transform = ""; return; }
+  if (!ya && e.type !== "click") return;
+  const caja = acercar.caja = ya ? acercar.caja : im.getBoundingClientRect();
+  const p = (a, b, n) => Math.min(100, Math.max(0, (a - b) / n * 100));
+  im.style.transformOrigin = `${p(e.clientX, caja.left, caja.width)}% ${p(e.clientY, caja.top, caja.height)}%`;
+  im.style.transform = `scale(${Math.max(1.8, im.naturalWidth / caja.width / Math.min(2, devicePixelRatio)).toFixed(2)})`;
+  im.classList.add("cerca");
+}
+$("gal-img").onclick = acercar; $("gal-img").onpointermove = acercar;
 function armarGaleria() {
   const grilla = $("gal-grilla");
   grilla.replaceChildren();

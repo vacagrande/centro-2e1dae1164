@@ -1,9 +1,15 @@
 {
- "k": 0.7248274641656344,
+ "k": 0.6461926964410906,
+ "luz_ref": 0.5375162959098816,
+ "tinte": [
+  1.08,
+  1.237,
+  1.406
+ ],
  "materiales": {
   "pared": {
-   "color": "#F3EEE4",
-   "rug": 0.9
+   "color": "#F1ECE1",
+   "rug": 0.6
   },
   "pared_humeda": {
    "color": "#EFEAE0",
@@ -24,13 +30,13 @@
   },
   "piso": {
    "color": "#FFFFFF",
-   "rug": 0.18,
-   "mapa": "terrazo.jpg",
-   "tam": 1.2
+   "rug": 0.08,
+   "mapa": "piso_fino.jpg",
+   "tam": 2.4
   },
   "piso_qx": {
-   "color": "#E9E9E1",
-   "rug": 0.25
+   "color": "#E9E8DF",
+   "rug": 0.14
   },
   "piso_optica": {
    "color": "#FFFFFF",
@@ -39,13 +45,13 @@
    "tam": 2.4
   },
   "piso_comun": {
-   "color": "#D9D4C9",
-   "rug": 0.3,
-   "mapa": "terrazo.jpg",
-   "tam": 1.2
+   "color": "#E4E0D8",
+   "rug": 0.12,
+   "mapa": "piso_fino.jpg",
+   "tam": 2.4
   },
   "zocalo": {
-   "color": "#E6DDCB",
+   "color": "#DDD2BA",
    "rug": 0.3
   },
   "techo": {
@@ -74,88 +80,82 @@
    "rug": 0.9
   },
   "cerezo": {
-   "color": "#B4673A",
+   "color": "#9C5430",
    "rug": 0.35,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "caoba": {
-   "color": "#6E3423",
+   "color": "#7A3B27",
    "rug": 0.4,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "nogal": {
-   "color": "#4A3327",
+   "color": "#5E3F2E",
    "rug": 0.45,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "roble": {
    "color": "#D2B48A",
    "rug": 0.5,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "haya": {
    "color": "#D9A45F",
    "rug": 0.4,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "arce": {
    "color": "#E3D0B4",
    "rug": 0.5,
-   "mapa": "veta.jpg",
-   "tam": 1.1
+   "mapa": "madera_fina.jpg",
+   "tam": 1.2
   },
   "tela_naranja": {
-   "color": "#B4572A",
+   "color": "#B25428",
    "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "tela_cafe": {
-   "color": "#7A4E36",
+   "color": "#8A5638",
    "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "tela_beige": {
-   "color": "#B9AC8E",
+   "color": "#A99C7C",
    "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
-  },
-  "tela_gris": {
-   "color": "#8D9095",
-   "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "tela_negra": {
    "color": "#25272B",
    "rug": 0.9,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "tela_blanca": {
    "color": "#F2F0EA",
    "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "tela_azul": {
    "color": "#2B5E86",
    "rug": 0.95,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "cortina": {
    "color": "#DCE6EA",
    "rug": 0.9,
-   "mapa": "tela.jpg",
-   "tam": 0.25
+   "mapa": "tela_fina.jpg",
+   "tam": 0.32
   },
   "cromo": {
    "color": "#D9DCDF",
@@ -209,11 +209,13 @@
    "rug": 0.5
   },
   "marmol": {
-   "color": "#EDE4D0",
-   "rug": 0.15
+   "color": "#FFFFFF",
+   "rug": 0.12,
+   "mapa": "marmol.jpg",
+   "tam": 1.5
   },
   "oliva": {
-   "color": "#B7B56B",
+   "color": "#B4B277",
    "rug": 0.5
   },
   "amarillo": {
@@ -229,22 +231,18 @@
    "rug": 0.12
   },
   "espejo": {
-   "color": "#C9D3D8",
+   "color": "#DCE3E6",
    "rug": 0.05,
    "metal": 1.0,
    "luz": false
   },
   "hoja": {
-   "color": "#3F6B3A",
-   "rug": 0.7
+   "color": "#2F5A2C",
+   "rug": 0.45
   },
   "tierra": {
    "color": "#4A3A2C",
    "rug": 0.9
-  },
-  "flor_roja": {
-   "color": "#D4584B",
-   "rug": 0.7
   },
   "pantalla": {
    "color": "#FFFFFF",
@@ -271,12 +269,95 @@
    "color": "#9FC3DA",
    "rug": 0.8
   },
+  "perforado": {
+   "color": "#C6C8CA",
+   "rug": 0.32,
+   "metal": 0.9,
+   "mapa": "perforado.jpg",
+   "tam": 0.072,
+   "luz": false
+  },
+  "cuero_negro": {
+   "color": "#1D1D1F",
+   "rug": 0.42
+  },
+  "cuero_beige": {
+   "color": "#C2B08C",
+   "rug": 0.45
+  },
+  "hoja_clara": {
+   "color": "#4F7F38",
+   "rug": 0.45
+  },
+  "petalo": {
+   "color": "#F4F1E8",
+   "rug": 0.6
+  },
+  "petalo_amarillo": {
+   "color": "#F2C62E",
+   "rug": 0.6
+  },
+  "petalo_rojo": {
+   "color": "#D65A4E",
+   "rug": 0.6
+  },
+  "lavanda": {
+   "color": "#75609C",
+   "rug": 0.8
+  },
+  "papel": {
+   "color": "#F1EDE2",
+   "rug": 0.85
+  },
+  "pantalla_off": {
+   "color": "#0B0C0F",
+   "rug": 0.06
+  },
+  "libro_rojo": {
+   "color": "#8E2A24",
+   "rug": 0.55
+  },
+  "libro_vino": {
+   "color": "#5B1F2A",
+   "rug": 0.55
+  },
+  "libro_azul": {
+   "color": "#22365E",
+   "rug": 0.55
+  },
+  "libro_verde": {
+   "color": "#23503F",
+   "rug": 0.55
+  },
+  "libro_negro": {
+   "color": "#222327",
+   "rug": 0.55
+  },
+  "libro_crema": {
+   "color": "#D9CFB6",
+   "rug": 0.55
+  },
+  "libro_gris": {
+   "color": "#74777B",
+   "rug": 0.55
+  },
+  "libro_naranja": {
+   "color": "#B5642B",
+   "rug": 0.55
+  },
+  "arte_diploma": {
+   "color": "#FFFFFF",
+   "rug": 0.3,
+   "mapa": "diploma.jpg",
+   "tam": 1.0,
+   "unico": true
+  },
   "luz_calida": {
-   "color": "#FFE9C4",
+   "color": "#FFF1DA",
    "rug": 0.5,
    "emite": [
-    "#FFE2B8",
-    2.5
+    "#FFEBCB",
+    9.0
    ],
    "luz": false
   },
@@ -284,8 +365,8 @@
    "color": "#F2F8FF",
    "rug": 0.5,
    "emite": [
-    "#EAF3FF",
-    3.0
+    "#EEF5FF",
+    5.0
    ],
    "luz": false
   },
@@ -293,8 +374,8 @@
    "color": "#FFE7C2",
    "rug": 0.5,
    "emite": [
-    "#FFDDAA",
-    11.0
+    "#FFE3B8",
+    9.0
    ],
    "luz": false
   },
@@ -302,8 +383,8 @@
    "color": "#FFE08A",
    "rug": 0.6,
    "emite": [
-    "#FFD466",
-    4.0
+    "#FFD24A",
+    3.2
    ],
    "luz": false
   },
@@ -400,6 +481,73 @@
    "tam": 1.0,
    "unico": true
   },
+  "arte_retrato": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "retrato.jpg",
+   "tam": 1.0,
+   "unico": true
+  },
+  "placa_d_c2": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "placa_d_c2.jpg",
+   "tam": 1.0,
+   "unico": true,
+   "emite": [
+    "#FFFFFF",
+    1.0
+   ],
+   "luz": false
+  },
+  "placa_d_c3": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "placa_d_c3.jpg",
+   "tam": 1.0,
+   "unico": true,
+   "emite": [
+    "#FFFFFF",
+    1.0
+   ],
+   "luz": false
+  },
+  "placa_d_c4": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "placa_d_c4.jpg",
+   "tam": 1.0,
+   "unico": true,
+   "emite": [
+    "#FFFFFF",
+    1.0
+   ],
+   "luz": false
+  },
+  "placa_d_c5": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "placa_d_c5.jpg",
+   "tam": 1.0,
+   "unico": true,
+   "emite": [
+    "#FFFFFF",
+    1.0
+   ],
+   "luz": false
+  },
+  "placa_d_admin": {
+   "color": "#FFFFFF",
+   "rug": 0.6,
+   "mapa": "placa_d_admin.jpg",
+   "tam": 1.0,
+   "unico": true,
+   "emite": [
+    "#FFFFFF",
+    1.0
+   ],
+   "luz": false
+  },
   "led_verde": {
    "color": "#35D07F",
    "rug": 0.5,
@@ -410,5 +558,5 @@
    "luz": false
   }
  },
- "k_lm": 0.6163271357809573
+ "k_lm": 0.5386874522790774
 }
